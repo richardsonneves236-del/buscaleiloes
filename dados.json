@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-29 17:34",
+ "atualizadoEm": "2026-11-30 22:15",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -79958,7 +79958,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442922247623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de verificação de segurança (CAPTCHA) e não contém nenhuma informação sobre o imóvel ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -79980,7 +79988,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442850771023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Ele não contém detalhes específicos sobre o imóvel ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "O texto fornecido é uma página de CAPTCHA, não contendo detalhes do imóvel.",
+     "Não é possível analisar a oportunidade de leilão sem as informações do imóvel."
+    ],
+    "veredito": "Não é possível fornecer um veredito sobre a oportunidade de leilão, pois o texto da página é apenas uma verificação de segurança e não apresenta dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -80002,7 +80021,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442700429323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não há informações disponíveis sobre o imóvel ou a natureza da oportunidade neste texto. A página exibe apenas uma verificação de segurança da Caixa Econômica Federal.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80024,7 +80051,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771113617723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel não pôde ser acessada, exibindo apenas um CAPTCHA de segurança.",
+     "Informações cruciais sobre o imóvel, como estado de conservação, dívidas e condições de venda, não estão disponíveis."
+    ],
+    "veredito": "Não é possível fornecer um veredito sobre a oportunidade, pois o texto da página oficial do imóvel consiste apenas em uma verificação de segurança CAPTCHA."
+   }
   },
   {
    "cat": "imovel",
@@ -80046,7 +80084,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440307692823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não foi possível obter informações sobre o imóvel ou a oportunidade, pois o texto fornecido é uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Não há dados disponíveis para análise.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Não foi possível acessar as informações detalhadas do imóvel devido a um CAPTCHA.",
+     "Ausência total de dados sobre o imóvel para qualquer tipo de análise ou tomada de decisão."
+    ],
+    "veredito": "Não informado, pois não há dados do imóvel para análise e, portanto, não é possível determinar para quem essa oportunidade faria sentido."
+   }
   },
   {
    "cat": "imovel",
@@ -80068,7 +80117,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440566609923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado. O texto fornecido é uma página de verificação de segurança (CAPTCHA) e não contém detalhes sobre o imóvel ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [],
+    "veredito": "Não informado. O texto não contém dados suficientes para avaliar a oportunidade e determinar para quem ela faria sentido."
+   }
   },
   {
    "cat": "imovel",
@@ -80090,7 +80147,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441537940823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não foi possível obter informações sobre o imóvel ou a oportunidade de leilão. A página apresentada é uma verificação de segurança (CAPTCHA), que impede o acesso aos detalhes do apartamento.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Acesso aos detalhes do imóvel bloqueado por CAPTCHA."
+    ],
+    "veredito": "Não é possível determinar para quem esta oportunidade faz sentido, pois os detalhes do imóvel não foram acessados devido à página de CAPTCHA."
+   }
   },
   {
    "cat": "imovel",
@@ -80112,7 +80179,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442654882623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de CAPTCHA da Caixa Econômica Federal. Não há informações sobre o imóvel ou a oportunidade de leilão disponíveis neste conteúdo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Não foi possível acessar as informações detalhadas do imóvel devido a um CAPTCHA na página oficial."
+    ],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80134,7 +80211,20 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441403192023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "A página oficial do imóvel apresenta apenas uma verificação de segurança (CAPTCHA) e não contém nenhuma informação sobre o imóvel ou a oportunidade de compra. Portanto, não é possível descrever o imóvel com base no conteúdo da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel não pôde ser acessada, exibindo apenas um CAPTCHA.",
+     "Não há informações disponíveis sobre o estado de conservação, documentação ou situação jurídica do imóvel.",
+     "A situação de ocupação (ocupado/desocupado) é completamente desconhecida.",
+     "Não há dados sobre possíveis dívidas de IPTU, condomínio ou outros ônus associados ao imóvel."
+    ],
+    "veredito": "Esta 'oportunidade' não faz sentido para nenhum comprador, pois a página oficial do imóvel não apresenta detalhes para embasar qualquer decisão de investimento."
+   }
   },
   {
    "cat": "imovel",
@@ -80156,7 +80246,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442420687123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Uma casa de 2 quartos e 51 m² com 1 vaga em Luziânia/GO, Parque Estrela Dalva IX, está disponível por R$ 60.067,06. O valor de avaliação é de R$ 130.000,00, indicando uma oportunidade de compra com um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80178,7 +80276,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442558028923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não há informações detalhadas sobre o imóvel ou a oportunidade de leilão no texto fornecido. A página exibiu apenas uma verificação de segurança CAPTCHA, impedindo o acesso aos dados.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [],
+    "veredito": "Não é possível determinar para quem esta oportunidade faz sentido, pois as informações essenciais do imóvel não foram disponibilizadas no texto da página."
+   }
   },
   {
    "cat": "imovel",
@@ -80200,7 +80306,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442730086023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado. O texto fornecido é uma página de verificação de segurança (CAPTCHA) e não contém informações sobre o imóvel ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [],
+    "veredito": "Não informado. O texto não contém dados suficientes para avaliar a oportunidade ou para quem ela faria sentido."
+   }
   },
   {
    "cat": "imovel",
@@ -80222,7 +80336,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551259602923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "A página oficial do imóvel apresenta um desafio de segurança (CAPTCHA) e não fornece detalhes sobre a propriedade. As informações essenciais para análise não estão disponíveis neste momento.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Acesso aos detalhes do imóvel bloqueado por CAPTCHA."
+    ],
+    "veredito": "Não é possível analisar a oportunidade ou para quem ela faz sentido, pois os detalhes do imóvel não foram fornecidos na página."
+   }
   },
   {
    "cat": "imovel",
@@ -80244,7 +80368,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770713176023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "A página fornecida é um CAPTCHA da Caixa Econômica Federal, impedindo o acesso aos detalhes do imóvel. Consequentemente, não há informações disponíveis sobre o apartamento, sua condição ou a natureza da oportunidade de leilão. É impossível analisar o imóvel com base neste texto.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página do imóvel não pôde ser acessada, impedindo a coleta de informações cruciais sobre o bem."
+    ],
+    "veredito": "Não é possível determinar para quem esta oportunidade faz sentido, pois o texto fornecido é apenas uma página de segurança (CAPTCHA) e não contém nenhuma informação sobre o imóvel ou as condições do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -80266,7 +80400,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442768042623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações sobre o imóvel ou a oportunidade de compra neste conteúdo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Detalhes do imóvel não estão disponíveis devido a uma página de CAPTCHA.",
+     "Impossibilidade de analisar a oportunidade sem acesso às informações completas do imóvel."
+    ],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80288,7 +80433,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440566923323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações sobre o imóvel, suas características ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel não pôde ser acessada, exibindo um CAPTCHA.",
+     "Nenhuma informação sobre o imóvel, seu estado ou condições de venda está disponível no texto fornecido."
+    ],
+    "veredito": "Não é possível avaliar esta oportunidade, pois o texto fornecido não contém detalhes do imóvel ou das condições de venda, sendo apenas uma página de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -80310,7 +80466,20 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551393470023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Esta é uma casa de 2 quartos, 59 m² com 1 vaga em Luziânia/GO, oferecida pela Caixa. O preço de R$ 55.744,84 representa um desconto substancial em relação à avaliação de R$ 120.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página detalhada do imóvel não pôde ser acessada, impedindo a obtenção de informações cruciais.",
+     "Status de ocupação do imóvel não informado.",
+     "Inexistência de informações sobre dívidas de IPTU, condomínio ou outros ônus.",
+     "Condições de financiamento e uso de FGTS não especificadas."
+    ],
+    "veredito": "Esta oportunidade pode ser interessante para compradores ou investidores que buscam um imóvel com grande desconto e estão dispostos a investigar a fundo, dada a ausência de informações detalhadas no momento."
+   }
   },
   {
    "cat": "imovel",
@@ -80332,7 +80501,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770117994923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado. O texto fornecido é uma página de verificação de segurança (CAPTCHA) e não contém detalhes sobre o imóvel ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [],
+    "veredito": "Não informado. O texto fornecido é uma página de CAPTCHA e não oferece informações suficientes para avaliar a oportunidade ou para quem ela faria sentido."
+   }
   },
   {
    "cat": "imovel",
@@ -80354,7 +80531,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770563126923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não contém detalhes sobre o imóvel, suas características ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "O texto apresentado é uma página de CAPTCHA e não oferece informações sobre riscos específicos do imóvel."
+    ],
+    "veredito": "Não é possível fornecer um veredito, pois o texto da página não contém informações sobre o imóvel ou a oportunidade."
+   }
   },
   {
    "cat": "imovel",
@@ -80376,7 +80563,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770676098423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "A página apresentada é uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre o apartamento, sua localização, características ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página exibida é um CAPTCHA, impedindo o acesso às informações completas do imóvel.",
+     "Não há dados disponíveis sobre o estado do imóvel, condições de venda ou quaisquer ônus."
+    ],
+    "veredito": "Não é possível emitir um veredito, pois o conteúdo da página é apenas uma verificação de segurança e não apresenta informações sobre o imóvel ou a oportunidade."
+   }
   },
   {
    "cat": "imovel",
@@ -80398,7 +80596,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770700967023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "A página fornecida é um CAPTCHA da Caixa Econômica Federal e não contém informações sobre o apartamento, seus detalhes ou a oportunidade de leilão. Não é possível analisar o imóvel com base neste texto.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página de detalhes do imóvel não pôde ser acessada devido a um CAPTCHA, impedindo a obtenção de informações cruciais para análise."
+    ],
+    "veredito": "Não é possível emitir um veredito sobre esta oportunidade, pois o texto fornecido é apenas uma página de segurança (CAPTCHA) e não contém dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -80420,7 +80628,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770722237423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações sobre o imóvel ou a oportunidade de leilão neste conteúdo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Não informado"
+    ],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80442,7 +80660,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770746666423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de CAPTCHA da Caixa Econômica Federal e não contém informações sobre o imóvel ou a oportunidade de leilão. Não é possível analisar o imóvel com base neste conteúdo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "O acesso aos detalhes do imóvel está bloqueado por uma verificação de segurança (CAPTCHA)."
+    ],
+    "veredito": "Não é possível fornecer um veredito, pois o texto da página não apresenta informações sobre o imóvel ou a oportunidade de leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -80464,7 +80692,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855550512133923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado. O texto fornecido é uma página de verificação de segurança (CAPTCHA) e não contém detalhes sobre o imóvel ou a oportunidade de leilão da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página do imóvel não pôde ser acessada, exibindo um CAPTCHA em vez dos detalhes."
+    ],
+    "veredito": "Não informado. Não há dados suficientes para avaliar a oportunidade, pois a página do imóvel não foi carregada corretamente."
+   }
   },
   {
    "cat": "imovel",
@@ -80486,7 +80724,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551942861023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações sobre o imóvel ou a oportunidade de leilão disponíveis neste conteúdo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "O texto é uma página de CAPTCHA, impedindo o acesso a qualquer informação sobre o imóvel.",
+     "Não há dados disponíveis para avaliar riscos específicos do imóvel ou do processo de leilão."
+    ],
+    "veredito": "Não é possível avaliar a oportunidade, pois o texto fornecido é uma página de segurança e não contém detalhes do imóvel ou do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -80508,7 +80757,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440058552023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "A página oficial do imóvel exibe apenas uma verificação de segurança (CAPTCHA), impedindo o acesso a quaisquer detalhes sobre o imóvel ou a oportunidade de compra.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Não há informações disponíveis sobre o imóvel ou suas condições devido à página de CAPTCHA."
+    ],
+    "veredito": "Não é possível avaliar esta oportunidade ou recomendar para qualquer perfil de comprador, pois nenhuma informação sobre o imóvel foi fornecida na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -80530,7 +80789,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551578372523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado. O texto fornecido é uma página de verificação de segurança (CAPTCHA) e não contém detalhes sobre o imóvel ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página fornecida é um CAPTCHA, impedindo o acesso às informações detalhadas do imóvel.",
+     "Não há dados do imóvel disponíveis para análise de riscos específicos."
+    ],
+    "veredito": "Não é possível emitir um veredito, pois o texto fornecido não contém informações sobre o imóvel ou a oportunidade de leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -80552,7 +80822,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440465011323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial do imóvel é um CAPTCHA, impedindo o acesso a qualquer informação detalhada. Não é possível gerar um resumo sobre o imóvel ou a oportunidade de compra com base neste conteúdo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Acesso à página do imóvel bloqueado por CAPTCHA, impedindo a obtenção de informações detalhadas.",
+     "Ausência total de dados cruciais sobre o imóvel, como ocupação, dívidas e condições de financiamento."
+    ],
+    "veredito": "Não é possível avaliar a oportunidade ou determinar para quem ela faz sentido, pois a página oficial não fornece dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -80574,7 +80855,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770762821423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "A página fornecida é um CAPTCHA da Caixa Econômica Federal e não contém informações sobre o imóvel ou a oportunidade de leilão. Não é possível analisar o imóvel com base neste texto. O acesso aos detalhes do imóvel está bloqueado por uma verificação de segurança.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Acesso à página de detalhes do imóvel bloqueado por CAPTCHA, impedindo a obtenção de informações cruciais."
+    ],
+    "veredito": "Não é possível fornecer um veredito, pois o texto da página não contém nenhuma informação sobre o imóvel ou a oportunidade de leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -80596,7 +80887,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440019088623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "A página fornecida é um CAPTCHA da Caixa Econômica Federal e não contém detalhes sobre o imóvel ou a oportunidade de leilão. Não é possível analisar o imóvel com base neste texto.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página fornecida é um CAPTCHA, impedindo o acesso a qualquer informação sobre o imóvel."
+    ],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80618,7 +80919,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443131802723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Este é um apartamento de 2 quartos, 57 m² e 1 vaga em Luziânia/GO, ofertado por R$ 62.936,37, valor bem abaixo da avaliação de R$ 134.000,00. A página oficial do imóvel, no entanto, não apresenta detalhes, exibindo apenas um CAPTCHA.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel não pôde ser acessada, exibindo apenas um CAPTCHA.",
+     "Não há informações sobre a ocupação do imóvel, dívidas ou condições de financiamento.",
+     "A ausência de dados detalhados impede uma análise completa da oportunidade."
+    ],
+    "veredito": "Esta oportunidade é para investidores com alta tolerância a risco e dispostos a investigar profundamente, pois a falta de informações essenciais impede qualquer análise concreta."
+   }
   },
   {
    "cat": "imovel",
@@ -80640,7 +80953,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440377326223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80662,7 +80983,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440372372923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Trata-se de uma casa com 2 quartos, 59 m² e 1 vaga, localizada em Luziânia/GO. O imóvel está sendo ofertado pela Caixa por R$ 63.406,03, um valor significativamente abaixo da avaliação de R$ 135.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página fornecida é um CAPTCHA, o que impede o acesso a informações detalhadas e essenciais sobre o imóvel.",
+     "Não há informações sobre a ocupação do imóvel.",
+     "Não há informações sobre possíveis dívidas ou ônus."
+    ],
+    "veredito": "Esta oportunidade não faz sentido para ninguém no momento, pois a página fornecida é um CAPTCHA e não contém informações suficientes para uma análise."
+   }
   },
   {
    "cat": "imovel",
@@ -80684,7 +81017,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442181815923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de CAPTCHA da Caixa Econômica Federal e não contém nenhuma informação sobre o imóvel ou a oportunidade de leilão. Não é possível extrair detalhes relevantes sobre o apartamento ou as condições de venda a partir desta página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80706,7 +81047,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855550526534923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Não informado"
+    ],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80728,7 +81079,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770405680523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado. A página oficial do imóvel exibe apenas um CAPTCHA, sem detalhes sobre o bem ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel apresenta apenas um CAPTCHA, impossibilitando o acesso a qualquer informação detalhada sobre o bem, como estado de conservação, localização exata ou histórico."
+    ],
+    "veredito": "Não é possível emitir um veredito, pois a ausência total de informações sobre o imóvel na página oficial impede qualquer análise ou recomendação."
+   }
   },
   {
    "cat": "imovel",
@@ -80750,7 +81111,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770207229323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não é possível fornecer um resumo sobre o imóvel ou a oportunidade, pois o texto disponibilizado é uma página de verificação de segurança (CAPTCHA) e não contém detalhes sobre a propriedade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página fornecida é um CAPTCHA, impedindo o acesso a qualquer informação detalhada sobre o imóvel e seus riscos específicos."
+    ],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -80772,7 +81143,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771244357023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido é uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Ele não contém informações sobre o imóvel, suas características ou a oportunidade de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Acesso bloqueado por CAPTCHA, impedindo a visualização dos detalhes do imóvel.",
+     "Ausência total de informações sobre o imóvel, seu estado, localização ou condições de venda."
+    ],
+    "veredito": "Não é possível analisar a oportunidade, pois o acesso à página do imóvel está bloqueado por uma verificação de segurança e nenhuma informação relevante foi fornecida."
+   }
   },
   {
    "cat": "imovel",
@@ -80794,7 +81176,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440285977523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "As informações detalhadas sobre o imóvel e a oportunidade de leilão não estão disponíveis no texto fornecido. O texto é uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal, impedindo o acesso aos dados do imóvel.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [],
+    "veredito": "Não é possível fornecer um veredito sobre esta oportunidade, pois as informações essenciais do imóvel não foram disponibilizadas no texto analisado."
+   }
   },
   {
    "cat": "imovel",
@@ -80816,7 +81206,15 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442193599623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Não informado",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -537957,5 +538355,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-11-29 17:34"
+ "iaAtualizadoEm": "2026-11-30 22:15"
 }

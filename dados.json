@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-06 17:44",
+ "atualizadoEm": "2026-12-07 22:40",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -86545,7 +86545,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440336002223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido da página oficial contém apenas uma tela de bloqueio de segurança por CAPTCHA da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição física, estado de conservação ou condições específicas do imóvel no texto da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à falta de dados no texto da página."
+   }
   },
   {
    "cat": "imovel",
@@ -86567,7 +86578,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443532879523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que consta no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA",
+     "Impossibilidade de verificar os dados oficiais diretamente no site da Caixa"
+    ],
+    "veredito": "Esta oportunidade exige cautela e nova tentativa de acesso ao site da Caixa para desbloquear o CAPTCHA antes de tomar qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -86589,7 +86611,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855550901082523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Com base apenas no cabeçalho, trata-se de uma casa com 2 quartos, 55 m² e 1 vaga em Luziânia/GO, com preço de R$ 71.915,43 frente a uma avaliação de R$ 137.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA), impedindo a leitura dos dados completos do edital.",
+     "Ausência de informações sobre ocupação e dívidas pendentes no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação direta no site oficial da Caixa após a resolução do CAPTCHA, pois o texto atual não permite confirmar a regularidade e os custos adicionais do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -86611,7 +86644,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440119116923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a casa de 2 quartos e 56 m² em Luziânia/GO além do preço e avaliação informados no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impedindo a verificação de detalhes do edital",
+     "Falta de informações cruciais sobre o estado de ocupação e dívidas do imóvel"
+    ],
+    "veredito": "Essa oportunidade só faz sentido após a resolução do CAPTCHA na página oficial para confirmar todas as condições reais do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -86633,7 +86677,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441895574423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 54 m² e 1 vaga de garagem, localizado no Parque Estrela Dalva IX, em Luziânia/GO. O preço de venda anunciado é de R$ 67.715,99, com valor de avaliação de R$ 129.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Texto da página oficial contém apenas um bloqueio de CAPTCHA/segurança",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa os detalhes completos do edital, visto que a página fornecida exibe apenas uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -86655,7 +86710,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442869876023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou jurídicas do imóvel além do cabeçalho fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-robô (CAPTCHA)",
+     "Falta de dados descritivos no texto fornecido"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada com segurança devido à ausência de dados no texto da página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -86677,7 +86743,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770538786423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, 53 m² e 1 vaga localizado em Luziânia/GO, no Parque Estrela Dalva IX. O preço de venda é de R$ 68.240,92 frente a uma avaliação de R$ 130.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial da Caixa apresenta um bloqueio de segurança (CAPTCHA/Bot Manager) impedindo o acesso aos detalhes completos do edital",
+     "Falta de informações cruciais sobre ocupação e dívidas pendentes"
+    ],
+    "veredito": "A oportunidade exige cautela e a consulta prévia do edital completo diretamente no site da Caixa após a resolução do bloqueio de segurança para verificar a viabilidade da compra."
+   }
   },
   {
    "cat": "imovel",
@@ -86699,7 +86776,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442552599723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho da consulta.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência de dados essenciais no texto oficial sobre o estado de conservação e situação jurídica do bem"
+    ],
+    "veredito": "Esta oportunidade exige cautela e nova consulta posterior, pois o acesso aos detalhes oficiais do imóvel está atualmente bloqueado por segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -86721,7 +86809,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770910465423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou comerciais do imóvel no texto fornecido, exceto pelos dados básicos de que se trata de um apartamento em Luziânia/GO.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados descritivos no texto fornecido sobre a situação legal e física do bem"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta direta ao site da Caixa, pois o texto atual da página não exibe os dados necessários para análise."
+   }
   },
   {
    "cat": "imovel",
@@ -86743,7 +86842,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771097745323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de bloqueio de segurança CAPTCHA da Caixa Econômica Federal. Não há informações detalhadas sobre as características, estado ou condições comerciais específicas do imóvel no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência de dados descritivos e editais no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à ausência de dados textuais e ao bloqueio de acesso na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -86765,7 +86875,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771145261323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial da página fornecido não contém informações sobre o imóvel, pois apresenta apenas uma página de verificação de segurança CAPTCHA da Caixa. Dessa forma, não é possível detalhar as características ou a oportunidade do apartamento.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de segurança CAPTCHA",
+     "Ausência de dados descritivos reais no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque o texto disponível é apenas uma tela de bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -86787,7 +86908,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771183656023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 57 m² com 2 quartos e 1 vaga de garagem, localizado na Fazenda Saia Velha, Luziânia/GO. O preço ofertado é de R$ 68.765,85 frente a uma avaliação de R$ 131.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre a ocupação e dívidas do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa os detalhes do edital, devido à escassez de dados no texto."
+   }
   },
   {
    "cat": "imovel",
@@ -86809,7 +86941,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771269014323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa contém apenas uma tela de bloqueio de segurança (CAPTCHA) e não apresenta os detalhes descritivos do apartamento. Portanto, não é possível avaliar a oportunidade de compra com base apenas nas informações contidas na página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência total de informações detalhadas sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser analisada agora, pois o texto disponível não fornece dados reais do imóvel devido a um bloqueio de segurança na página."
+   }
   },
   {
    "cat": "imovel",
@@ -86831,7 +86974,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771272723323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além dos dados básicos do cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio CAPTCHA, impedindo o acesso aos dados completos do imóvel",
+     "Ausência de informações detalhadas sobre a situação jurídica e física do bem"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o link oficial exige a resolução de um bloqueio de segurança para exibir os dados reais do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -86853,7 +87007,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771336342123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não fornece detalhes descritivos sobre o imóvel. Portanto, não é possível avaliar as características do apartamento com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados descritivos e editais do leilão no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido ao bloqueio da página por verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -86875,7 +87040,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771348522523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, com 57 m² e 1 vaga de garagem, localizado em Fazenda Saia Velha, Luziânia/GO. O preço de venda é R$ 68.765,85, enquanto o valor de avaliação é de R$ 131.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma verificação de segurança (CAPTCHA/Bot Manager), impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações detalhadas sobre o status de ocupação e eventuais dívidas do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade pode fazer sentido para investidores com capital à vista dispostos a verificar os detalhes diretamente no site da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -86897,7 +87073,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551457330123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 61 m² e 1 vaga de garagem, localizada no Parque Industrial Mingone, em Luziânia/GO. O preço anunciado é de R$ 44.224,80, enquanto o valor de avaliação é de R$ 84.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Informações detalhadas sobre o estado do imóvel e ocupação bloqueadas por CAPTCHA na página oficial",
+     "Possíveis débitos de IPTU e condomínio não especificados",
+     "Necessidade de verificação presencial e documental prévia"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com capital à vista dispostos a arcar com eventuais custos de regularização e desocupação, dado o alto desconto sobre o valor de avaliação."
+   }
   },
   {
    "cat": "imovel",
@@ -86919,7 +87107,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440208146423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes sobre as características físicas do imóvel, exibindo apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Trata-se de um acesso bloqueado que impede a visualização das informações completas da propriedade no momento.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-bot da Caixa",
+     "Ausência de dados essenciais sobre o imóvel devido ao CAPTCHA"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página oficial exige verificação de segurança, sendo necessário acessar o site da Caixa diretamente por um navegador comum para liberar os dados."
+   }
   },
   {
    "cat": "imovel",
@@ -86941,7 +87140,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442939090523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 52 m² e 1 vaga de garagem localizada em Luziânia/GO, no bairro Mansões de Recreio Estrela Dalva IV. O preço de venda anunciado é de R$ 43.698,31, frente a uma avaliação de R$ 83.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial exibe uma tela de bloqueio CAPTCHA de segurança, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações detalhadas sobre a situação de ocupação e eventuais dívidas pendentes no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com alta tolerância a riscos e disponibilidade de capital, que possam verificar presencialmente a situação legal e física do imóvel antes de realizar qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -86963,7 +87173,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442828766323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho do prompt.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-bot (CAPTCHA)",
+     "Falta de informações detalhadas sobre o estado e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta à página oficial sem bloqueio de segurança para verificar a real situação do imóvel antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -86985,7 +87206,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440164031123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes sobre a descrição física ou características do imóvel, pois exibe apenas uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível avaliar a oportunidade de compra com base nas informações fornecidas.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto disponível refere-se apenas a uma verificação de segurança da página e não contém os dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -87007,7 +87239,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442949380123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz descrições detalhadas sobre o imóvel, apresentando apenas uma página de verificação de segurança (CAPTCHA) da Caixa. Portanto, não é possível detalhar as características da unidade com base estritamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Presença de bloqueio de segurança (CAPTCHA) na página oficial",
+     "Falta de informações detalhadas sobre o estado e situação jurídica do imóvel no texto"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à ausência de dados no texto fornecido e à necessidade de resolver a verificação de segurança na página da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -87029,7 +87272,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443017879523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz descrições detalhadas do apartamento, limitando-se a uma mensagem de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. No entanto, o imóvel possui um preço atrativo de R$ 79.037,50 frente a uma avaliação de R$ 150.000,00, localizado em Luziânia/GO.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA",
+     "Ausência de dados detalhados sobre o estado de conservação e ocupação do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com apetite a risco que consigam acessar os detalhes completos do imóvel diretamente no site da Caixa após a verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -87051,7 +87305,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443450675423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há dados descritivos sobre o imóvel ou sua oportunidade no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados detalhados sobre o imóvel e sua situação jurídica no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página oficial exibe apenas uma verificação de segurança, exigindo acesso direto para consulta dos dados."
+   }
   },
   {
    "cat": "imovel",
@@ -87073,7 +87338,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443477333723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além dos dados fornecidos no cabeçalho. Trata-se de um apartamento de 2 quartos em Luziânia/GO com preço de R$ 80.091,34.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA",
+     "Ausência de dados descritivos do imóvel no texto da página",
+     "Desconhecimento da situação jurídica e física do bem"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada agora, pois o acesso à página oficial está bloqueado por segurança e faltam informações cruciais."
+   }
   },
   {
    "cat": "imovel",
@@ -87095,7 +87372,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442843836023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Consta apenas o link de acesso para o detalhe do imóvel sob o número 8444428438360.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados descritivos no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente com base apenas no texto fornecido, sendo necessário acessar a página oficial sem barreiras de segurança para verificar as condições reais do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -87117,7 +87405,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442166015623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido não contém informações detalhadas sobre o imóvel, pois foi interceptado por uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Com base apenas nos metadados disponíveis, trata-se de uma casa com 2 quartos, 79 m² e 1 vaga em Luziânia/GO, avaliada em R$ 141.000,00 e ofertada por R$ 74.295,25.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados essenciais sobre o estado do imóvel e regularidade no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento, pois o texto da página não traz informações detalhadas devido a um bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -87139,7 +87438,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442228234123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características, estado ou condições do imóvel no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA), impedindo o acesso aos dados reais do imóvel.",
+     "Ausência de informações sobre ocupação, dívidas e regularização no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de dados na página oficial, exigindo nova tentativa de acesso para consulta segura."
+   }
   },
   {
    "cat": "imovel",
@@ -87161,7 +87471,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442364211223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança CAPTCHA da Caixa. No entanto, o anúncio indica um apartamento de 2 quartos e 54 m² em Luziânia/GO, com preço de R$ 79.564,41 frente a uma avaliação de R$ 151.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA, impedindo a leitura direta dos dados completos.",
+     "Ausência de informações detalhadas sobre a situação jurídica e física do imóvel no texto fornecido."
+    ],
+    "veredito": "Essa oportunidade faz sentido apenas para investidores com disposição para verificar os dados diretamente no portal da Caixa após a resolução do CAPTCHA e que compreendam os riscos inerentes a leilões e venda direta de imóveis da instituição."
+   }
   },
   {
    "cat": "imovel",
@@ -87183,7 +87504,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442637921823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características, estado ou condições comerciais específicas deste imóvel na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Presença de CAPTCHA impedindo o acesso aos dados oficiais",
+     "Falta de informações sobre dívidas de IPTU e condomínio",
+     "Situação de ocupação desconhecida"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois a página oficial exige verificação de segurança e não exibe os dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -87205,7 +87538,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442817903823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, 61 m² e 1 vaga em Luziânia/GO, no Parque Estrela Dalva IX. O preço anunciado é de R$ 77.983,66 frente a uma avaliação de R$ 148.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Texto da página apresenta bloqueio de segurança (CAPTCHA) da Caixa",
+     "Falta de informações detalhadas sobre ocupação e dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com cautela, após a verificação completa dos dados oficiais do imóvel diretamente no site da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -87227,7 +87571,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442950364523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou comerciais do imóvel na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de dados essenciais do edital e do imóvel no texto"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento devido ao bloqueio da página oficial por CAPTCHA."
+   }
   },
   {
    "cat": "imovel",
@@ -87249,7 +87604,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442978962023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 56 m² localizado no Parque Estrela Dalva IX, em Luziânia/GO, com 2 quartos e 1 vaga de garagem. O preço anunciado é de R$ 79.564,41 frente a uma avaliação de R$ 151.000,00, indicando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial contém um bloqueio de segurança CAPTCHA da Caixa, impedindo a leitura completa dos detalhes do edital",
+     "Falta de informações cruciais sobre ocupação e dívidas anteriores no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes que consigam acessar a página oficial da Caixa para verificar o edital completo e auditar eventuais riscos e custos ocultos."
+   }
   },
   {
    "cat": "imovel",
@@ -87271,7 +87637,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443007628323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 57 m² e 1 vaga de garagem localizado no Jardim Zuleika, em Luziânia/GO. O preço anunciado é de R$ 81.672,09 frente a uma avaliação de R$ 155.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Informações detalhadas do edital não disponíveis no texto da página devido a bloqueio de segurança (CAPTCHA)",
+     "Status de ocupação e eventuais dívidas não informados no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade pode fazer sentido para investidores com capital à vista dispostos a verificar o edital completo no site oficial da Caixa, devido ao desconto expressivo entre o preço e a avaliação."
+   }
   },
   {
    "cat": "imovel",
@@ -87293,7 +87670,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443143548123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido não contém informações detalhadas sobre o imóvel, pois foi interceptado por uma verificação de segurança CAPTCHA da Caixa. No entanto, os dados básicos indicam um apartamento de 2 quartos e 63 m² em Luziânia/GO, avaliado em R$ 153.000,00 e ofertado por R$ 80.618,25. Trata-se de um desconto expressivo, porém sem acesso à descrição oficial no momento.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de dados oficiais sobre a situação jurídica e física do imóvel"
+    ],
+    "veredito": "Esta oportunidade exige cautela e nova consulta direta no site da Caixa após a resolução do CAPTCHA para confirmar a regularidade e os custos adicionais."
+   }
   },
   {
    "cat": "imovel",
@@ -87315,7 +87703,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771291028323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, 48 m² e 1 vaga de garagem localizado no bairro Jardim Zuleika, em Luziânia/GO. O preço anunciado é de R$ 77.983,66, representando um desconto significativo em relação ao valor de avaliação de R$ 148.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA), impedindo a leitura completa dos detalhes do edital.",
+     "Ausência de informações sobre a ocupação atual do imóvel.",
+     "Falta de dados sobre possíveis débitos de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Essa oportunidade faz sentido apenas para investidores com capital à vista dispostos a verificar o edital completo diretamente no site da Caixa e assumir possíveis riscos de ocupação e regularização."
+   }
   },
   {
    "cat": "imovel",
@@ -87337,7 +87737,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771342967823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. A única informação acessível é o link com o número de identificação do bem no sistema de vendas da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados oficiais detalhados sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à restrição de acesso na página oficial, exigindo nova consulta após a resolução da verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -87359,7 +87770,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771345039123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 48 m² e 1 vaga de garagem localizado em Jardim Zuleika, Luziânia/GO. O preço ofertado é de R$ 77.983,66, frente a uma avaliação de R$ 148.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Informações detalhadas indisponíveis devido a bloqueio de segurança (CAPTCHA) na página oficial",
+     "Situação de ocupação e dívidas pendentes não verificadas"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a liberação do site oficial para checar a edital, matrícula e reais condições do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -87381,7 +87803,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771391021023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido contém apenas um bloqueio de segurança CAPTCHA da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel além do cabeçalho básico. Portanto, não é possível avaliar a oportunidade de forma aprofundada com base estritamente no conteúdo textual da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA, impedindo o acesso aos dados completos do imóvel",
+     "Ausência de informações detalhadas sobre a situação jurídica e física do bem no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser recomendada no momento devido à falta de dados acessíveis na página informada."
+   }
   },
   {
    "cat": "imovel",
@@ -87403,7 +87836,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443219205123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa e não fornece detalhes sobre o imóvel. As únicas informações disponíveis sobre o bem são que se trata de um apartamento de 2 quartos, 56 m² e 1 vaga em Luziânia/GO, com preço de R$ 59.199,74 e avaliação de R$ 112.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de CAPTCHA",
+     "Falta de informações detalhadas sobre o imóvel no texto fornecido",
+     "Ausência de dados sobre a situação jurídica e ocupacional"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento devido à falta de dados no texto da página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -540144,5 +540589,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-06 17:44"
+ "iaAtualizadoEm": "2026-12-07 22:40"
 }

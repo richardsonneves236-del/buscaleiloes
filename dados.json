@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-11 02:27",
+ "atualizadoEm": "2026-12-12 02:19",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -89924,7 +89924,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443121265223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-bot",
+     "Ausência de dados oficiais detalhados no texto da página"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de acesso à página oficial do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -90443,7 +90454,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442738805923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não fornece detalhes sobre o imóvel. Portanto, não é possível avaliar as características ou a oportunidade com base exclusivamente no conteúdo apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema anti-bot (CAPTCHA)",
+     "Ausência de informações detalhadas sobre o estado e documentação do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à ausência de dados na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -90499,7 +90521,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440986786223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal e não exibe os detalhes do imóvel. Com base nas informações fornecidas no cabeçalho, trata-se de uma casa com 2 quartos, 56 m² e 1 vaga em Luziânia/GO, ofertada por R$ 46.884,09 com avaliação de R$ 85.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um CAPTCHA de segurança",
+     "Ausência de dados oficiais detalhados sobre o estado e a documentação do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar manualmente a regularidade e a situação física do imóvel diretamente nos canais oficiais da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -90521,7 +90554,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001021836923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, estado ou situação jurídica do terreno no Jardim Europa em Luziânia/GO, além do preço e valor de avaliação mencionados no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados oficiais detalhados sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente com base apenas no texto fornecido, sendo necessário acessar a página oficial sem bloqueios para verificar o edital e as condições completas."
+   }
   },
   {
    "cat": "imovel",
@@ -90543,7 +90587,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442755144823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características, estado ou condições comerciais específicas do imóvel no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso à página oficial do imóvel está bloqueado por uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -90565,7 +90620,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440734826423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio CAPTCHA de segurança da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas do imóvel, exceto pelos dados gerais fornecidos na introdução da consulta.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de CAPTCHA de segurança (Radware Bot Manager)",
+     "Impossibilidade de acessar os detalhes oficiais do edital e do imóvel no momento"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de acesso à página oficial da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -97451,7 +97517,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442809872023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido da página não contém informações detalhadas sobre o imóvel, pois foi bloqueado por uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível descrever as características completas ou avaliar a oportunidade com base apenas no conteúdo apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema CAPTCHA de segurança",
+     "Ausência de dados descritivos sobre o estado, ocupação e situação jurídica do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso aos detalhes do imóvel foi bloqueado por uma verificação de segurança da página."
+   }
   },
   {
    "cat": "imovel",
@@ -97473,7 +97550,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443009899623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 77 m² e 1 vaga de garagem, localizado no Loteamento Lunabel 3A, em Novo Gama/GO. O preço ofertado é de R$ 72.129,04, enquanto o valor de avaliação consta como R$ 154.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) da Caixa, impedindo a leitura detalhada das regras do edital.",
+     "Falta de informações sobre a ocupação atual do imóvel.",
+     "Ausência de dados sobre eventuais dívidas de IPTU, condomínio e ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar o edital completo diretamente no site da Caixa após a resolução do bloqueio de segurança, visando avaliar a margem de desconto frente aos riscos ocultos."
+   }
   },
   {
    "cat": "imovel",
@@ -97495,7 +97584,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442841916023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página com bloqueio de segurança CAPTCHA",
+     "Falta de dados detalhados no texto oficial da página",
+     "Impossibilidade de verificar o edital e as condições de venda pelo link fornecido"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada adequadamente neste momento devido ao bloqueio de segurança na página oficial, exigindo nova consulta posterior."
+   }
   },
   {
    "cat": "imovel",
@@ -97517,7 +97618,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442227223023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou comerciais do imóvel no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência de dados descritivos e edital no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso à página oficial está bloqueado por uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -97539,7 +97651,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443285046623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não contém informações detalhadas sobre o imóvel, pois apresentou uma página de bloqueio CAPTCHA de segurança (Radware Bot Manager). Constam apenas dados básicos como o endereço em Novo Gama/GO e o valor promocional em relação à avaliação original.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o acesso à página oficial foi bloqueado por uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -97561,7 +97684,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553301083023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou comerciais do imóvel além do cabeçalho fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impedindo a verificação dos dados reais do imóvel",
+     "Ausência de informações sobre ocupação, dívidas e editais"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de acesso aos dados oficiais no link da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -97957,7 +98091,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551910566723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 70 m² e 1 vaga situada em Ouro Verde, Padre Bernardo/GO. A página oficial da Caixa não apresenta a descrição detalhada do bem devido a uma barreira de segurança (CAPTCHA).",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados detalhados sobre o estado de conservação",
+     "Falta de informações sobre ocupação e eventuais dívidas"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta posterior do edital completo da Caixa, pois a página atual não fornece informações essenciais para a tomada de decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -97979,7 +98125,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855550423129723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Portanto, não é possível extrair informações completas sobre as características da casa a partir da página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA",
+     "Ausência de dados descritivos e textuais oficiais no link fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o acesso aos detalhes do imóvel na página da Caixa está bloqueado por verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -98001,7 +98158,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551357834223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, estado de conservação ou condições específicas do imóvel além do anúncio base. Trata-se de um bem localizado em Padre Bernardo (GO) com preço de leilão abaixo da avaliação.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados textuais detalhados sobre o edital, situação jurídica e estado do imóvel"
+    ],
+    "veredito": "Esta oportunidade só faz sentido após desbloquear a página oficial e consultar o edital completo da Caixa para verificar eventuais dívidas e a real situação jurídica do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -98023,7 +98191,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551934441623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 70 m² localizada em Ouro Verde, Padre Bernardo/GO, ofertada por R$ 56.775,34, valor significativamente abaixo da avaliação de R$ 137.000,0. Contudo, o texto fornecido da página oficial contém apenas uma mensagem de verificação de segurança (CAPTCHA) e não detalha características físicas adicionais do bem.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança (CAPTCHA), impedindo o acesso aos detalhes completos do imóvel.",
+     "Ausência de informações detalhadas sobre a situação jurídica, ocupacional e de dívidas do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar manualmente o edital completo no site da Caixa após a resolução do bloqueio de segurança, devido ao alto desconto em relação ao valor de avaliação."
+   }
   },
   {
    "cat": "imovel",
@@ -98045,7 +98224,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855550330241723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o imóvel, apresentando apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. O imóvel anunciado é uma casa de 2 quartos com 70 m² localizada em Padre Bernardo/GO, com preço de R$ 54.351,22 frente a uma avaliação de R$ 117.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema de verificação (CAPTCHA)",
+     "Ausência de dados completos sobre o estado de conservação e ocupação do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site oficial da Caixa a regularidade e os dados completos do bem, superando a barreira de segurança atual."
+   }
   },
   {
    "cat": "imovel",
@@ -98067,7 +98257,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855550883510323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "A página oficial do imóvel apresenta um bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal, impedindo o acesso aos detalhes completos da venda. Com base apenas no título extraído, trata-se de uma casa com 3 quartos e 70 m² localizada em Padre Bernardo (GO), avaliada em R$ 128.000,00 e com preço de leilão de R$ 61.886,51.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Presença de bloqueio de segurança CAPTCHA na página oficial, impedindo a verificação de editais e regras",
+     "Falta de informações cruciais sobre ocupação, dívidas e estado de conservação no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova tentativa de acesso à página da Caixa para desbloquear o edital antes de qualquer tomada de decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -98089,7 +98290,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551868795623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que consta no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos detalhados no texto fornecido"
+    ],
+    "veredito": "A oportunidade não pode ser validada com segurança devido à ausência de informações no texto e ao bloqueio de acesso da página."
+   }
   },
   {
    "cat": "imovel",
@@ -98111,7 +98323,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440816775123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos e 67 m² situada no Centro de Padre Bernardo (GO), oferecida por R$ 65.512,57, valor consideravelmente abaixo da avaliação de R$ 135.499,80. No entanto, o texto oficial fornecido contém apenas uma página de verificação de segurança (CAPTCHA) da Caixa, sem dados detalhados da negociação.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impedindo a leitura dos dados completos do edital",
+     "Ausência de informações sobre a situação de ocupação do imóvel",
+     "Falta de dados sobre eventuais dívidas de IPTU e condomínio"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta direta ao site oficial da Caixa sem bloqueios para verificar o edital completo antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -98133,7 +98357,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551300612823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não fornece detalhes sobre o imóvel em si. Portanto, não é possível avaliar a oportunidade com base exclusivamente nas informações fornecidas.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados descritivos reais sobre a situação legal e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso aos detalhes do imóvel está bloqueado por uma página de verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -98155,7 +98390,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F810402010002023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Casa com 2 quartos e 69 m² localizada em Padre Bernardo/GO (Ouro Verde), ofertada por R$ 68.535,81 frente a uma avaliação de R$ 140.182,43. No entanto, o texto oficial da página contém apenas um bloqueio de segurança CAPTCHA da Caixa, impedindo a leitura dos detalhes da venda.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema de verificação (CAPTCHA)",
+     "Ausência de dados completos sobre o edital e estado do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta à página oficial da Caixa sem bloqueio de CAPTCHA para confirmar a regularidade e os custos adicionais antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -98177,7 +98423,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551298125923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de verificação de segurança (CAPTCHA) do bot manager da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, estado de conservação ou localização exata do imóvel além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados detalhados sobre o edital e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a nova consulta direta ao site da Caixa após a resolução do CAPTCHA para validar todas as informações do edital."
+   }
   },
   {
    "cat": "imovel",
@@ -98199,7 +98456,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551283566023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 70 m² localizada em Ouro Verde, Padre Bernardo/GO. O preço de venda é R$ 62.360,83, com valor de avaliação de R$ 124.700,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa após a resolução do bloqueio de segurança, devido à falta de dados essenciais no texto atual."
+   }
   },
   {
    "cat": "imovel",
@@ -98221,7 +98489,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551302440123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos e 70 m² localizada em Ouro Verde, Padre Bernardo/GO, com preço de venda de R$ 47.273,71 e avaliação de R$ 92.000,00. No entanto, a página oficial da Caixa Econômica Federal apresentou uma tela de bloqueio CAPTCHA de segurança (Radware Bot Manager), impedindo o acesso aos detalhes completos da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA",
+     "Ausência de dados detalhados sobre o edital, estado de conservação e situação jurídica do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento devido ao bloqueio de acesso à página oficial da Caixa, exigindo nova tentativa de consulta assim que o sistema estiver liberado."
+   }
   },
   {
    "cat": "imovel",
@@ -98243,7 +98522,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442663759423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 61 m² de área privativa localizada no Centro de Padre Bernardo, GO, com preço de venda de R$ 57.957,25 e avaliação de R$ 112.000,00. No entanto, o texto oficial da página fornecido contém apenas uma mensagem de bloqueio CAPTCHA de segurança, sem detalhes adicionais sobre o estado do bem.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados sobre ocupação",
+     "Falta de informações sobre dívidas de IPTU e condomínio"
+    ],
+    "veredito": "A oportunidade exige cautela e nova consulta direta ao site da Caixa, pois o texto disponível não traz dados suficientes para análise segura."
+   }
   },
   {
    "cat": "imovel",
@@ -98265,7 +98556,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442632421923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de bloqueio de segurança (CAPTCHA) do bot manager da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que já foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a verificação dos detalhes do edital",
+     "Falta de informações oficiais sobre o estado de ocupação e dívidas do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta direta ao edital oficial da Caixa desbravando o bloqueio do site para confirmar as condições reais do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -98287,7 +98589,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442657729023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 62 m² e 1 vaga de garagem localizada em Vila Divineia, Padre Bernardo/GO. O preço de venda anunciado é de R$ 41.065,89, frente a uma avaliação de R$ 78.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "O texto da página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa, impossibilitando a leitura de edital e regras adicionais.",
+     "Ausência de informações sobre a situação de ocupação e eventuais dívidas do imóvel."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a investigar presencialmente a situação do imóvel e eventuais pendências jurídicas, devido à falta de dados detalhados na página."
+   }
   },
   {
    "cat": "imovel",
@@ -98309,7 +98622,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440929457923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 57 m² com 2 quartos e 1 vaga de garagem, localizada em Vila Divineia, Padre Bernardo/GO. O preço de venda anunciado é de R$ 56.561,43, frente a um valor de avaliação de R$ 106.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Texto da página indica bloqueio por CAPTCHA/bot da Caixa",
+     "Falta de informações detalhadas sobre ocupação e dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar os detalhes diretamente no site oficial da Caixa após contornar a restrição de acesso."
+   }
   },
   {
    "cat": "imovel",
@@ -98331,7 +98655,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440626755423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o imóvel, pois foi interceptado por uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Consta apenas o identificador da tentativa de acesso ao sistema de venda de imóveis da instituição.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o link de acesso está bloqueado por uma verificação de segurança do site da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -98353,7 +98688,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855550081628223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 70 m² localizada em Ouro Verde, Padre Bernardo/GO. O preço de venda anunciado é de R$ 63.442,57, enquanto a avaliação é de R$ 116.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA (Radware Bot Manager)",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com cautela que consigam acessar diretamente o portal oficial da Caixa para verificar a regularidade e os custos adicionais do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -98375,7 +98721,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855550402899823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel mencionado. Portanto, não é possível avaliar a oportunidade com base nas informações fornecidas.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados descritivos reais no texto fornecido"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada no momento, pois o texto da página contém apenas um bloqueio de segurança e nenhuma informação sobre o imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -98617,7 +98974,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441962740823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além dos dados básicos do cabeçalho. Portanto, é impossível avaliar a oportunidade de compra com base apenas no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel na fonte fornecida"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada no momento, pois a página oficial do imóvel está inacessível e exige verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -98639,7 +99007,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442992377623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois foi interceptado por uma verificação de segurança (CAPTCHA) da Caixa. Apenas constam dados básicos externos indicando uma casa de 2 quartos em Planaltina/GO com preço de leilão bem abaixo da avaliação.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados oficiais detalhados sobre o edital e estado do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento devido à falha no acesso à página oficial do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -98661,7 +99040,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440673423323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos e 65 m² localizada no Setor Oeste, em Planaltina/GO, anunciada por R$ 34.614,53, com valor de avaliação estipulado em R$ 138.700,00. No entanto, o texto da página oficial obtido refere-se apenas a uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, os dados detalhados da venda não puderam ser extraídos da fonte fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial acessada exibe um bloqueio de segurança (CAPTCHA), impedindo a visualização dos dados completos do imóvel.",
+     "Ausência de confirmação sobre a situação de ocupação e pendências financeiras do imóvel."
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta direta ao site oficial da Caixa após a resolução do CAPTCHA, pois o texto atual não contém os dados necessários para análise."
+   }
   },
   {
    "cat": "imovel",
@@ -98683,7 +99073,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442111293023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além dos dados básicos informados no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impedindo a leitura dos detalhes e do edital",
+     "Ausência de informações sobre a situação jurídica e física do imóvel"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada no momento devido ao bloqueio de acesso à página oficial do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -98705,7 +99106,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442209176723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial do imóvel não contém detalhes descritivos sobre a casa, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. No entanto, o cabeçalho indica uma casa de 2 quartos, 64 m², com 1 vaga no Setor Aeroporto (Mutirao), Planaltina/GO, avaliada em R$ 96.000,00 e ofertada por R$ 31.806,88.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança (CAPTCHA), impedindo a leitura dos dados completos do edital",
+     "Ausência de informações oficiais sobre o estado de ocupação e eventuais dívidas do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar o edital completo diretamente no site da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -98727,7 +99139,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442193617823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 64 m² localizada no Setor Aeroporto (Mutirao), em Planaltina/GO, ofertada por R$ 45.088,74 com avaliação de R$ 136.000,00. No entanto, a página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa Econômica Federal. Não há detalhes adicionais sobre o estado do imóvel no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança CAPTCHA",
+     "Ausência de dados descritivos detalhados no texto da página",
+     "Possíveis custos adicionais e situação de ocupação desconhecidos"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a resolução do CAPTCHA na página oficial para verificar a real disponibilidade e os dados completos do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -98749,7 +99173,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553945702023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 46 m² e 1 vaga de garagem localizado em Chácaras Santa Maria, Planaltina/GO. O preço ofertado é de R$ 43.338,88 frente a uma avaliação de R$ 118.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA (Radware Bot Manager), impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre ocupação, dívidas de condomínio ou IPTU no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação direta no site oficial da Caixa após a resolução do CAPTCHA, pois os dados fornecidos na página estão limitados a uma mensagem de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -98771,7 +99206,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442572376423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança (CAPTCHA). A oportunidade refere-se a um terreno com 2 quartos localizado no Setor Aeroporto (Mutirão), em Planaltina/GO. O preço de venda anunciado é de R$ 25.238,58, frente a uma avaliação de R$ 63.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta bloqueio por CAPTCHA, impedindo a leitura completa do edital e regras do imóvel.",
+     "Falta de informações sobre a situação de ocupação e eventuais dívidas de IPTU ou condomínio no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores que consigam acessar o edital completo da Caixa para verificar eventuais ônus, despesas de regularização e a real situação jurídica do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -541458,5 +541904,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-11 02:27"
+ "iaAtualizadoEm": "2026-12-12 02:19"
 }

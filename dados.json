@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-12 02:19",
+ "atualizadoEm": "2026-12-13 01:01",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -99239,7 +99239,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770559319723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz informações sobre as características do apartamento de 2 quartos em Planaltina/GO, pois foi bloqueado por uma verificação de segurança CAPTCHA da Caixa. No entanto, o imóvel possui preço de venda de R$ 49.901,09 frente a uma avaliação de R$ 120.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de detalhes sobre o estado de ocupação e dívidas do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar manualmente a situação legal e física do imóvel diretamente no site da Caixa após a resolução do bloqueio CAPTCHA."
+   }
   },
   {
    "cat": "imovel",
@@ -99261,7 +99272,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551218130923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz informações sobre as características do imóvel, contendo apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa. A análise fica comprometida pela falta de dados acessíveis no link fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-robô (CAPTCHA)",
+     "Impossibilidade de verificar as condições reais do imóvel no edital pela fonte fornecida"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento, pois a página oficial exige verificação humana (CAPTCHA) e não exibe os dados do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -99283,7 +99305,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442936802023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não contém informações detalhadas sobre o imóvel, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa. Portanto, não é possível descrever as características específicas ou avaliar a oportunidade com base nos dados fornecidos.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso à página oficial do imóvel está bloqueado por uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -99305,7 +99338,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442897981623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 3 quartos e 69 m² localizada no Setor Aeroporto (Mutirão), em Planaltina/GO. O preço ofertado é de R$ 78.544,08 frente a uma avaliação de R$ 173.500,00, representando um desconto expressivo. No entanto, o texto oficial da página contém apenas um bloqueio de segurança CAPTCHA da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um CAPTCHA de segurança e não exibe os detalhes do edital",
+     "Falta de informações sobre a situação de ocupação do imóvel",
+     "Ausência de dados sobre eventuais dívidas de IPTU, condomínio ou ônus"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a normalização da página oficial e a leitura completa do edital para verificar a real viabilidade e os custos ocultos."
+   }
   },
   {
    "cat": "imovel",
@@ -99327,7 +99372,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442936488223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, exibindo apenas uma página de verificação de segurança (CAPTCHA) da Caixa. Portanto, as informações sobre características físicas e valores baseiam-se apenas nos metadados fornecidos na instrução.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impedindo a leitura dos dados completos do imóvel",
+     "Falta de informações sobre a situação de ocupação e dívidas pendentes"
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada sem antes acessar a página oficial sem bloqueios para verificar o edital completo e a situação jurídica do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -99349,7 +99405,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442944634023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página do imóvel não contém detalhes sobre as características físicas da casa, pois foi bloqueado por uma verificação de segurança CAPTCHA da Caixa. Consta apenas o acesso à página de detalhes do imóvel de código 8444429446340 em Planaltina/GO.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a verificação direta das informações do edital.",
+     "Ausência de dados sobre a situação jurídica, ocupacional e física do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança neste momento porque o texto fornecido contém apenas uma página de bloqueio de segurança (CAPTCHA) da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -99371,7 +99438,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442696615623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel devido a um bloqueio de segurança (CAPTCHA). Constam apenas os dados básicos de que se trata de uma casa com 2 quartos e 78 m² em Planaltina/GO, ofertada por R$ 81.961,99 frente a uma avaliação de R$ 170.400,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Presença de bloqueio de segurança (CAPTCHA) na página oficial impedindo a leitura dos detalhes e edital",
+     "Falta de informações sobre a ocupação atual do imóvel",
+     "Ausência de dados sobre eventuais dívidas de IPTU, condomínio ou ônus"
+    ],
+    "veredito": "Esta oportunidade só faz sentido após a resolução do CAPTCHA e a leitura completa do edital oficial da Caixa para verificar a situação jurídica e física do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -99393,7 +99472,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442891342423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido não contém informações sobre o imóvel além de um erro de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível detalhar características da casa, localização ou a oportunidade de leilão com base exclusivamente no texto apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados descritivos reais sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto da página contém apenas uma mensagem de bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -99415,7 +99505,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442861774423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho da consulta.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Falta de dados oficiais detalhados sobre o estado e situação do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de acesso à página oficial do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -99437,7 +99538,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442612984023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel além do cabeçalho fornecido. Portanto, não é possível avaliar as características ou a oportunidade com base estritamente no conteúdo da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados oficiais detalhados sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido ao bloqueio de segurança na página oficial do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -99459,7 +99571,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443050545123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as condições reais do imóvel além do tipo, metragem e preço informados no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-robô (CAPTCHA)",
+     "Falta de dados sobre a situação jurídica e física do imóvel"
+    ],
+    "veredito": "Esta oportunidade não faz sentido no momento atual devido à impossibilidade de acessar os detalhes oficiais do leilão e verificar eventuais pendências."
+   }
   },
   {
    "cat": "imovel",
@@ -99481,7 +99604,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770381816723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 50 m² e 1 vaga de garagem localizada no Setor Sul, em Planaltina/GO. O preço ofertado é de R$ 61.680,03 frente a uma avaliação de R$ 118.800,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações cruciais sobre a ocupação atual do imóvel.",
+     "Ausência de dados sobre possíveis dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade exige cautela e a verificação manual do edital completo diretamente no site da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -99503,7 +99638,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441387081323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Com base nas informações fornecidas no cabeçalho, trata-se de uma casa com 2 quartos, 60 m² e 1 vaga em Planaltina/GO, avaliada em R$ 137.000,00 e com preço de R$ 71.424,36.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de dados detalhados sobre o estado e ocupação do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a resolução do CAPTCHA na página oficial para confirmar a veracidade e as condições reais do leilão antes de qualquer tomada de decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -99525,7 +99671,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442331600223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos e 46 m² localizado em Chacaras Santa Maria, Planaltina/GO, com 1 vaga de garagem. O preço anunciado é de R$ 75.876,0 frente a uma avaliação de R$ 144.000,0, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Texto da página indica bloqueio de segurança por CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre ocupação e dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar os detalhes diretamente no site oficial da Caixa após contornar a verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -99547,7 +99704,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553837354023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não fornece detalhes descritivos sobre o imóvel. O cabeçalho menciona um apartamento de 2 quartos, 44 m², 1 vaga em Chácaras Santa Maria, Planaltina/GO, com preço de R$ 62.038,14 e avaliação de R$ 117.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados textuais detalhados sobre o edital do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de segurança na página oficial, exigindo nova tentativa de acesso para consulta do edital."
+   }
   },
   {
    "cat": "imovel",
@@ -99569,7 +99737,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553946425523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, com 46 m² e 1 vaga de garagem, localizado no bairro Chácaras Santa Maria, em Planaltina/GO. O preço anunciado é de R$ 72.336,72, enquanto o valor de avaliação é de R$ 135.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial exibe uma verificação de segurança CAPTCHA da Caixa, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre a ocupação atual do imóvel.",
+     "Falta de dados sobre possíveis débitos de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa as condições do edital e eventuais custos ocultos, devido à falta de dados detalhados no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -99591,7 +99771,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442814952023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 43 m² e 1 vaga de garagem, localizado no Setor Oeste, em Planaltina/GO. O preço ofertado é de R$ 72.336,72, enquanto o valor de avaliação é de R$ 135.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA/Bot Manager), impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações cruciais sobre ocupação e dívidas do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com capital à vista e dispostos a assumir riscos inerentes à falta de dados, exigindo verificação prévia diretamente no portal da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -99613,7 +99804,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442179188923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Portanto, não é possível avaliar a oportunidade com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Ausência de dados descritivos do imóvel devido à página de CAPTCHA",
+     "Impossibilidade de verificar a situação legal e física do bem"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso à página oficial do imóvel está bloqueado por uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -99635,7 +99837,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442963742023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 76 m² e 1 vaga em Planaltina/GO, avaliada em R$ 157.000,00 e ofertada por R$ 84.400,94. O texto da página oficial contém apenas uma mensagem de CAPTCHA de segurança, sem detalhes adicionais sobre o estado do imóvel.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de CAPTCHA/segurança, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre a ocupação atual do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar os detalhes diretamente no edital oficial da Caixa, visto que a página web atual está bloqueada por segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -99657,7 +99871,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441194312023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos e 62 m² localizada no bairro Jardim Paqueta, em Planaltina/GO. O preço de venda anunciado é de R$ 115.322,09, com um valor de avaliação superior, fixado em R$ 212.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Informações detalhadas do imóvel indisponíveis devido a bloqueio de segurança (CAPTCHA) na página oficial",
+     "Falta de dados sobre a situação de ocupação e eventuais dívidas pendentes"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes que consigam acessar os dados completos do edital diretamente no portal da Caixa, superando a barreira de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -99679,7 +99904,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553704145423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que consta no cabeçalho fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel no texto da página"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada adequadamente pois a página oficial apresenta bloqueio de segurança, exigindo nova tentativa de acesso."
+   }
   },
   {
    "cat": "imovel",
@@ -100471,7 +100707,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440122505523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 80 m² e 1 vaga de garagem localizada em Santa Rita do Araguaia/GO. O preço de venda anunciado é de R$ 63.670,06, com valor de avaliação de R$ 140.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com apetite a risco que consigam acessar a página oficial para verificar os dados completos do edital."
+   }
   },
   {
    "cat": "imovel",
@@ -100493,7 +100740,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440717080523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou jurídicas do imóvel além do cabeçalho genérico.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Falta de dados essenciais sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à ausência de dados no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -100515,7 +100773,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441108048323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) do bot manager da Caixa Econômica Federal. Não há informações detalhadas sobre o estado de conservação ou características específicas do imóvel além do título fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados oficiais detalhados no texto da página"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada com segurança no momento devido ao bloqueio de acesso por CAPTCHA na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -100537,7 +100806,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442836777223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio CAPTCHA de segurança da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas do imóvel, exceto pelos dados gerais fornecidos na introdução da prompt.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados oficiais detalhados sobre o estado e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento devido ao bloqueio da página oficial por CAPTCHA."
+   }
   },
   {
    "cat": "imovel",
@@ -100559,7 +100839,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441230419923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não há dados detalhados sobre as características físicas reais do imóvel além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-robô (CAPTCHA)",
+     "Falta de informações detalhadas sobre o estado e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à ausência de dados reais na página e à necessidade de contornar a verificação de segurança da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -100581,7 +100872,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442056073523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel devido a uma página de verificação de segurança (CAPTCHA) da Caixa. Portanto, as informações sobre características físicas e localização exata não puderam ser extraídas desta fonte.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de CAPTCHA, impedindo a leitura dos dados reais do imóvel.",
+     "Ausência de informações sobre ocupação, dívidas e edital no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto disponível contém apenas uma página de bloqueio de segurança e nenhuma informação sobre o imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -100603,7 +100905,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440966262423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel ofertado é uma casa com 2 quartos, 56 m² e 1 vaga de garagem localizada no Jardim Ana Beatriz I, em Santo Antônio do Descoberto/GO. O preço anunciado é de R$ 35.769,60, enquanto o valor de avaliação é de R$ 119.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "O texto oficial da página contém apenas uma verificação de segurança CAPTCHA da Caixa, sem detalhes adicionais sobre o estado do imóvel.",
+     "Ausência de informações sobre ocupação, dívidas e formas de pagamento no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela adicional e verificação direta no portal oficial da Caixa para confirmar a situação jurídica e física do imóvel antes de qualquer proposta."
+   }
   },
   {
    "cat": "imovel",
@@ -100625,7 +100938,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442232242423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido não contém informações detalhadas sobre o imóvel, pois apresenta apenas uma tela de verificação de segurança (CAPTCHA) da Caixa. A única referência externa indica uma casa de 2 quartos e 61 m² em Santo Antônio do Descoberto/GO, com preço de R$ 47.409,48 e avaliação de R$ 155.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança (CAPTCHA), impedindo a leitura dos dados completos do imóvel.",
+     "Ausência de informações sobre ocupação, dívidas e estado de conservação no texto fornecido."
+    ],
+    "veredito": "A oportunidade não pode ser avaliada com segurança devido à ausência de dados no texto oficial, sendo necessário acessar a página sem bloqueios para validar as condições do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -100647,7 +100971,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441057852623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 66 m² e 1 vaga de garagem situada em Jardim Ana Beatriz I, Santo Antonio do Descoberto/GO. O preço ofertado é de R$ 50.846,06, enquanto a avaliação é de R$ 164.600,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma tela de bloqueio CAPTCHA da Caixa, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre a ocupação atual do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com alta tolerância a risco e disponibilidade de capital, que consigam verificar presencialmente a situação jurídica e física do imóvel antes de realizar qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -100669,7 +101005,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442241230023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz descrições sobre as características do imóvel, contendo apenas uma mensagem de bloqueio de segurança por CAPTCHA. No entanto, os dados básicos indicam uma casa de 2 quartos e 63 m² em Santo Antônio do Descoberto/GO, com preço de R$ 49.205,29 frente a uma avaliação de R$ 157.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de detalhes oficiais sobre o estado de conservação e ocupação no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes que consigam acessar a página oficial para verificar a viabilidade completa e os custos ocultos do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -100691,7 +101038,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440185654323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 59 m² e 1 vaga de garagem localizada no Jardim Ana Beatriz I, em Santo Antônio do Descoberto/GO. O preço anunciado é de R$ 35.819,05, frente a uma avaliação de R$ 113.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal.",
+     "Ausência de detalhes sobre a situação jurídica, ocupacional e física do imóvel no texto fornecido."
+    ],
+    "veredito": "Não é possível determinar para quem a oportunidade faz sentido, pois o texto da página contém apenas um bloqueio de CAPTCHA sem informações detalhadas do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -100713,7 +101071,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441454696323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto fornecido da página oficial da Caixa não contém informações detalhadas sobre o imóvel, apresentando apenas uma tela de verificação de segurança (CAPTCHA). Portanto, não é possível descrever as características reais da oportunidade com base estritamente no conteúdo exibido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de dados acessíveis na página informada."
+   }
   },
   {
    "cat": "imovel",
@@ -100735,7 +101104,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441120382823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou comerciais do imóvel na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema antibot (CAPTCHA)",
+     "Ausência de dados descritivos e condições de venda no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento, pois o acesso à página oficial está bloqueado por verificação de robô."
+   }
   },
   {
    "cat": "imovel",
@@ -100757,7 +101137,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442595010823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos com 64 m² de área privativa, localizada no bairro Jardim Ana Beatriz II, em Santo Antônio do Descoberto/GO. O preço anunciado é de R$ 51.664,80, enquanto o valor de avaliação é de R$ 157.100,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial contém uma barreira de segurança CAPTCHA da Caixa, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações detalhadas sobre a situação física e jurídica do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar os detalhes diretamente no portal da Caixa após a resolução do CAPTCHA, devido à falta de dados críticos no texto atual."
+   }
   },
   {
    "cat": "imovel",
@@ -100779,7 +101170,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442368728023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel devido a uma barreira de segurança (CAPTCHA). Apenas constam dados básicos externos como tipologia de 2 quartos, 63 m², 1 vaga em Santo Antônio do Descoberto/GO e preço de R$ 45.420,27 com avaliação de R$ 137.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por verificação de segurança (CAPTCHA)",
+     "Ausência de dados essenciais sobre o estado de conservação e situação jurídica do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio da página oficial por CAPTCHA, exigindo nova consulta assim que o acesso for liberado."
+   }
   },
   {
    "cat": "imovel",
@@ -100801,7 +101203,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442624572623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, com 68 m² e 1 vaga de garagem, localizada no Jardim Ana Beatriz I, em Santo Antônio do Descoberto/GO. O preço anunciado é de R$ 48.611,07, enquanto a avaliação é de R$ 145.000,00, representando uma diferença expressiva.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA/Bot Manager) e não traz os detalhes do edital",
+     "Ausência de informações sobre a ocupação atual do imóvel",
+     "Possíveis débitos pendentes de IPTU e condomínio não especificados"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com capital à vista dispostos a verificar o edital completo da Caixa, devido ao baixo preço em relação à avaliação, mas exige cautela pelos riscos ocultos."
+   }
   },
   {
    "cat": "imovel",
@@ -100823,7 +101237,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440227469623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes sobre a descrição física ou características do imóvel, contendo apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Com isso, não é possível avaliar a oportunidade de compra com base nas informações fornecidas.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de dados oficiais sobre o estado do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois a página oficial apresenta apenas um bloqueio de segurança e nenhum dado sobre o imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -100845,7 +101270,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442276845723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) do bot manager da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além das mencionadas no cabeçalho da consulta.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de dados oficiais detalhados no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente devido à falta de informações na página oficial, sendo necessário resolver a verificação de segurança para acessar os dados reais."
+   }
   },
   {
    "cat": "imovel",
@@ -100867,7 +101303,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442068528723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 76 m² e 1 vaga de garagem localizada em Jardim Ana Beatriz I, Santo Antonio do Descoberto/GO. O preço anunciado é de R$ 58.398,77 frente a uma avaliação de R$ 172.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Texto da página refere-se a um bloqueio de segurança CAPTCHA da Caixa",
+     "Ausência de detalhes sobre estado de conservação",
+     "Situação de ocupação e eventuais dívidas não informadas no texto"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar a real situação jurídica e física do imóvel diretamente nos canais oficiais da Caixa, devido à falta de dados no texto."
+   }
   },
   {
    "cat": "imovel",
@@ -541904,5 +542352,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-12 02:19"
+ "iaAtualizadoEm": "2026-12-13 01:01"
 }

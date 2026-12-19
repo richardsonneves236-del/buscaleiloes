@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-18 15:41",
+ "atualizadoEm": "2026-12-19 14:55",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -107982,7 +107982,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443016974523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 63 m² localizada no PQ Estrela Dalva XVI, em Santo Antônio do Descoberto/GO. O preço de venda anunciado é de R$ 67.607,80, enquanto o valor de avaliação é de R$ 128.793,89.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta uma barreira de verificação de segurança (CAPTCHA/Radware Bot Manager), impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações cruciais sobre o estado de ocupação e eventuais dívidas do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta direta ao site da Caixa para desatar o bloqueio de segurança e verificar o edital completo antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -108004,7 +108015,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443317888523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes sobre o imóvel, pois foi bloqueado por uma verificação de segurança (CAPTCHA). Apenas constam dados genéricos externos de que se trata de uma casa com 2 quartos e 70 m² em Santo Antônio do Descoberto/GO, avaliada em R$ 130.000,00 e ofertada por R$ 68.240,92.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por CAPTCHA, impedindo a verificação dos dados reais no site da Caixa.",
+     "Ausência de informações sobre dívidas, estado de ocupação e condições jurídicas do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta prévia e direta no site oficial da Caixa para desbloqueio da página e leitura do edital completo antes de qualquer tomada de decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -108026,7 +108048,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441963598023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos e 63 m² localizada em Santo Antônio do Descoberto, GO, no bairro Jardim Ana Beatriz I. O preço anunciado é de R$ 72.440,36, com valor de avaliação estipulado em R$ 138.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Texto da página restrito a uma verificação de segurança CAPTCHA da Caixa",
+     "Ausência de detalhes sobre o estado de conservação do imóvel",
+     "Falta de informações sobre eventuais dívidas de IPTU ou condomínio e situação de ocupação"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores ou compradores dispostos a investigar presencialmente a situação do imóvel, devido à falta de dados detalhados na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -108048,7 +108082,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441971200423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou jurídicas do imóvel além dos dados básicos do cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de CAPTCHA, impedindo o acesso aos detalhes completos do imóvel.",
+     "Ausência de informações sobre dívidas, ocupação e editais no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova tentativa de acesso ao site da Caixa para consultar o edital completo antes de tomar qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -108070,7 +108115,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442065903023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos e 65 m² localizada no Jardim Ana Beatriz I, em Santo Antônio do Descoberto/GO. O preço ofertado é de R$ 68.240,92 frente a uma avaliação de R$ 130.000,00, representando um desconto expressivo. No entanto, o texto da página oficial contém apenas uma tela de verificação de segurança (CAPTCHA) e não fornece detalhes descritivos adicionais.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma verificação de segurança (CAPTCHA), impedindo o acesso aos detalhes completos do imóvel.",
+     "Ausência de informações sobre a situação de ocupação, dívidas de IPTU, condomínio e ônus.",
+     "Desconhecimento sobre a real condição física do imóvel."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com alta tolerância a riscos que consigam verificar os dados diretamente com a Caixa antes de qualquer lance, devido à falta de informações detalhadas na página."
+   }
   },
   {
    "cat": "imovel",
@@ -108092,7 +108149,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442328622723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal e não exibe os detalhes descritivos do imóvel. Consequentemente, não é possível avaliar as características da casa ou a oportunidade de leilão com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por CAPTCHA sem acesso aos dados oficiais do imóvel",
+     "Ausência de informações sobre dívidas de IPTU, condomínio ou status de ocupação"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois a página oficial exige verificação de segurança e oculta os dados do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -108114,7 +108182,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442359082123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Com base nas informações fornecidas no cabeçalho, trata-se de uma casa com 2 quartos e 70 m² localizada em Santo Antônio do Descoberto/GO, com preço de R$ 66.666,13 e avaliação de R$ 127.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança CAPTCHA, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre a situação de ocupação do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a normalização da página oficial e a verificação completa do edital devido à falta de dados detalhados no momento."
+   }
   },
   {
    "cat": "imovel",
@@ -108136,7 +108216,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442413317323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial da página fornecido contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, estado de conservação ou situação legal do imóvel além do que consta no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema anti-bot (CAPTCHA)",
+     "Ausência de dados descritivos no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente com base apenas no texto fornecido, sendo necessário acessar a página oficial sem bloqueios para verificar o edital."
+   }
   },
   {
    "cat": "imovel",
@@ -108158,7 +108249,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442619091323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Portanto, não é possível avaliar as características físicas ou o potencial comercial da oportunidade a partir da fonte fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô CAPTCHA",
+     "Ausência de informações detalhadas sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de dados no texto oficial acessado."
+   }
   },
   {
    "cat": "imovel",
@@ -108180,7 +108282,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442649818723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 68 m² localizada no Jardim Ana Beatriz I, em Santo Antônio do Descoberto/GO, ofertada por R$ 69.290,78 diante de uma avaliação de R$ 132.000,00. Contudo, a página oficial apresenta apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa, impossibilitando a leitura dos detalhes da venda.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de dados essenciais sobre ocupação, dívidas e formas de pagamento no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o texto disponível contém apenas uma verificação de segurança, exigindo o acesso direto à página oficial para confirmar as condições reais do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -108202,7 +108315,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442728882823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 70 m² localizada no Jardim Ana Beatriz I, em Santo Antônio do Descoberto/GO. O preço anunciado é de R$ 70.865,57, enquanto o valor de avaliação é de R$ 135.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre o estado de conservação",
+     "Ausência de dados sobre a situação de ocupação e dívidas"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com alta tolerância a risco que possam verificar presencialmente a situação do imóvel, visto que a página oficial está bloqueada por segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -108224,7 +108349,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442810010523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial do imóvel contém apenas uma mensagem de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição interna, estado de conservação ou características da casa além dos dados básicos do cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema anti-bot (CAPTCHA)",
+     "Ausência de dados sobre a situação jurídica, ocupacional e de dívidas do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a realização de uma nova consulta direta no site da Caixa para contornar o bloqueio e acessar o edital completo antes de tomar qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -108246,7 +108382,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442988841523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 70 m² localizada no Jardim Ana Beatriz I, em Santo Antônio do Descoberto/GO. O preço de venda é R$ 72.567,45, enquanto a avaliação é de R$ 138.242,10, representando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma verificação de segurança (CAPTCHA/Bot Manager), impedindo o acesso aos detalhes completos do edital",
+     "Falta de informações cruciais sobre o estado de ocupação e eventuais dívidas do imóvel"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes que consigam acessar o edital completo diretamente no site da Caixa e verificar a situação jurídica e física do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -108268,7 +108415,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443041402223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz informações sobre o imóvel, pois apresenta apenas uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível descrever as características ou a oportunidade com base exclusivamente no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à ausência de dados no texto da página, que exibe apenas um bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -108290,7 +108448,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442465606023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 70 m² e 1 vaga de garagem localizada no Jardim Ana Beatriz II, em Santo Antônio do Descoberto/GO. O preço de venda anunciado é de R$ 69.815,71, com valor de avaliação de R$ 133.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre o estado de conservação, ocupação e dívidas do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa os detalhes completos do edital, devido à falta de dados no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -108312,7 +108481,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442837019623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos e 62 m² localizada no Jardim Ana Beatriz II, em Santo Antonio do Descoberto/GO. O preço de venda anunciado é de R$ 66.403,67, com valor de avaliação de R$ 126.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Informações detalhadas indisponíveis devido a bloqueio de segurança (CAPTCHA) na página oficial",
+     "Ausência de dados sobre ocupação, dívidas e estado de conservação do imóvel"
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação direta no site oficial da Caixa para confirmar a regularidade e os custos adicionais antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -108334,7 +108514,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442961919823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido contém apenas uma mensagem de bloqueio CAPTCHA de segurança da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, estado de conservação ou situação jurídica do imóvel no texto da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio CAPTCHA, impedindo o acesso aos dados reais do imóvel.",
+     "Ausência de informações sobre ocupação, dívidas e editais no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto disponível refere-se apenas a uma verificação de segurança da página."
+   }
   },
   {
    "cat": "imovel",
@@ -108356,7 +108547,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442045809423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial da página do imóvel contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas do imóvel no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a leitura dos dados reais do imóvel.",
+     "Ausência de informações sobre ocupação, dívidas e editais no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à falta de dados na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -108378,7 +108580,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442747599723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos reais do imóvel. Portanto, não é possível avaliar a oportunidade com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de CAPTCHA",
+     "Ausência de informações detalhadas sobre o estado e situação do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido ao bloqueio de segurança na página oficial do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -108400,7 +108613,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440321513823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 62 m² e 1 vaga de garagem, localizada no Parque Estrela Dalva XII, em Santo Antônio do Descoberto/GO. O preço anunciado é de R$ 66.141,20, enquanto o valor de avaliação é de R$ 126.000,00, representando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Texto da página contém bloqueio de CAPTCHA da Caixa",
+     "Ausência de detalhes sobre estado de conservação e ocupação",
+     "Falta de informações sobre dívidas de IPTU e condomínio"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores ou compradores de caixa com apetite a risco, dispostos a verificar a situação jurídica e física do imóvel diretamente com a Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -108422,7 +108647,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442834957023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido não contém informações sobre o imóvel, pois apresenta apenas uma tela de bloqueio de segurança CAPTCHA da Caixa. Consta na descrição inicial que se trata de uma casa com 2 quartos e 63 m² em Santo Antônio do Descoberto/GO, avaliada em R$ 127.000,00 e ofertada por R$ 66.666,13. Devido à falta de dados no corpo do texto, não é possível detalhar a oportunidade além dos dados básicos do cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de edital e informações oficiais detalhadas no texto da página"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio da página oficial por CAPTCHA, exigindo nova tentativa de acesso para verificação das condições reais de compra."
+   }
   },
   {
    "cat": "imovel",
@@ -108444,7 +108680,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442875860723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz informações detalhadas sobre o imóvel, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa. Portanto, não é possível descrever as características ou a oportunidade com base estritamente no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Presença de bloqueio de segurança (CAPTCHA) impedindo o acesso aos dados oficiais",
+     "Falta de informações detalhadas sobre o estado e situação jurídica do imóvel no texto"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à ausência de dados no texto oficial do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -108466,7 +108713,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442980681823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança CAPTCHA da Caixa. No entanto, o cabeçalho indica uma casa de 2 quartos e 64 m² em Santo Antônio do Descoberto/GO, com preço de R$ 67.715,99 e avaliação de R$ 129.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio por CAPTCHA, impedindo a leitura dos dados completos e edital do imóvel.",
+     "Falta de informações sobre a situação de ocupação e eventuais dívidas pendentes."
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação direta no site da Caixa após a resolução do CAPTCHA para confirmar a viabilidade e o estado legal do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -108488,7 +108746,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441014395323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, estado de conservação ou situação legal do imóvel na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-bot",
+     "Ausência de dados descritivos e edital na página fornecida"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada com segurança pois a página oficial apresenta um bloqueio de CAPTCHA sem acesso aos dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -108510,7 +108779,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441146649723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 69 m² localizada no Parque Estrela Dalva XI, em Santo Antônio do Descoberto/GO. O preço de venda é de R$ 66.141,20 frente a uma avaliação de R$ 126.000,00, representando um desconto expressivo. No entanto, o texto oficial da página contém apenas um bloqueio de segurança CAPTCHA da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA, impedindo o acesso aos detalhes completos do imóvel.",
+     "Falta de informações cruciais como situação de ocupação, dívidas de IPTU/condomínio e formas de pagamento permitidas no texto fornecido."
+    ],
+    "veredito": "Essa oportunidade exige cautela e verificação direta no site oficial da Caixa após a resolução do CAPTCHA, pois os dados fornecidos no texto atual são insuficientes para uma análise segura."
+   }
   },
   {
    "cat": "imovel",
@@ -108532,7 +108812,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440343770023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 61 m² localizada no Parque Estrela Dalva XVI, em Santo Antônio do Descoberto/GO, ofertada por R$ 73.553,48 frente a uma avaliação de R$ 140.000,00. Contudo, o texto da página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa, sem detalhes adicionais sobre as características da propriedade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por CAPTCHA, impedindo a verificação de detalhes cruciais.",
+     "Ausência de informações sobre a situação de ocupação do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes que consigam acessar a página sem bloqueios e realizar uma auditoria completa da situação jurídica e física do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -108554,7 +108846,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440348506223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel devido a uma barreira de segurança (CAPTCHA). Apenas constam dados básicos de uma casa com 2 quartos e 61 m² em Santo Antônio do Descoberto/GO, com preço de R$ 77.231,16 e avaliação de R$ 147.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por verificação de segurança (CAPTCHA)",
+     "Falta de informações cruciais sobre ocupação e dívidas do imóvel",
+     "Impossibilidade de verificar o edital completo da Caixa pelo texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta direta ao site da Caixa sem bloqueio para verificar o edital e confirmar a viabilidade antes de qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -108576,7 +108880,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440785712623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 64 m² e 1 vaga de garagem, localizada no Parque Santo Antonio em Santo Antonio do Descoberto/GO. O preço anunciado é de R$ 37.906,97, frente a uma avaliação de R$ 72.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre a ocupação e dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar os dados diretamente no site da Caixa após a resolução do CAPTCHA, devido à escassez de informações no texto."
+   }
   },
   {
    "cat": "imovel",
@@ -108598,7 +108913,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551546325923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 62 m² situada em Santo Antonio do Descoberto, GO, no bairro Jardim Ana Beatriz II. O preço de venda anunciado é de R$ 20.580,61, enquanto o valor de avaliação é de R$ 39.090,53, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA/Radware Bot Manager)",
+     "Falta de informações detalhadas sobre a ocupação e dívidas do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com apetite a risco e recursos à vista dispostos a verificar a situação jurídica e física do imóvel diretamente com a Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -108620,7 +108946,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440191554023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Apenas os dados básicos constam no cabeçalho, indicando uma casa de 3 quartos em Santo Antônio do Descoberto/GO.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados detalhados sobre o estado e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a resolução do CAPTCHA no site oficial da Caixa para acessar a veracidade e as condições reais do bem antes de qualquer proposta."
+   }
   },
   {
    "cat": "imovel",
@@ -108642,7 +108979,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440410162423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa e não fornece detalhes sobre o imóvel de 2 quartos em Santo Antônio do Descoberto/GO. Portanto, não é possível avaliar as características ou a oportunidade com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um CAPTCHA de segurança",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque o texto da página contém apenas um bloqueio CAPTCHA e nenhuma informação sobre o imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -108664,7 +109012,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441433615223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes sobre a casa de 2 quartos e 63 m² em Santo Antônio do Descoberto/GO, pois exibe apenas uma tela de verificação de segurança CAPTCHA da Caixa. Portanto, não é possível avaliar as condições reais da oportunidade com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Presença de página de verificação de segurança (CAPTCHA) no lugar dos dados do imóvel",
+     "Ausência de informações sobre estado de conservação e ocupação"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de dados acessíveis na página."
+   }
   },
   {
    "cat": "imovel",
@@ -108686,7 +109045,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442877113123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Com base apenas nos dados fornecidos no cabeçalho, trata-se de uma casa com 2 quartos e 61 m² localizada em Santo Antônio do Descoberto/GO, com preço de R$ 81.672,09 e avaliação de R$ 155.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência de dados detalhados sobre o edital, estado de conservação e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a necessidade de acessar diretamente o portal oficial da Caixa para consultar o edital completo, pois a página atual contém apenas um bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -108708,7 +109078,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440087738523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 63 m² e 1 vaga de garagem localizada no Jardim Ana Beatriz II, em Santo Antônio do Descoberto/GO. O preço de venda é de R$ 57.085,46, enquanto a avaliação é de R$ 108.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial contém um bloqueio de CAPTCHA/segurança da Caixa, impedindo o acesso aos detalhes completos.",
+     "Informações essenciais como ocupação, dívidas e formas de pagamento não estão disponíveis no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com capital à vista dispostos a verificar a situação jurídica e física do imóvel diretamente com a Caixa, devido à falta de dados no texto."
+   }
   },
   {
    "cat": "imovel",
@@ -108730,7 +109111,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442374680523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, apresentando apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível avaliar as características físicas ou o potencial da oportunidade com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados descritivos e editais do leilão no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso à página oficial está bloqueado por segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -108752,7 +109144,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441943826523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impedindo a verificação de editais e regras do leilão",
+     "Ausência de dados cruciais sobre o estado de conservação e situação jurídica do imóvel"
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada sem antes acessar a página oficial sem bloqueios para confirmar todas as condições de venda."
+   }
   },
   {
    "cat": "imovel",
@@ -108774,7 +109177,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551618478723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido refere-se apenas a uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não contém os detalhes descritivos do imóvel mencionado. Portanto, não é possível avaliar a oportunidade com base estritamente no conteúdo da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de segurança (CAPTCHA)",
+     "Ausência de dados sobre o estado do imóvel, ocupação e eventuais dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto da página contém apenas um bloqueio de segurança em vez das informações do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -108796,7 +109210,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443544594523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos e 62 m² localizada no Jardim Ana Beatriz II, em Santo Antônio do Descoberto, GO. O preço de venda é de R$ 61.507,91, enquanto o valor de avaliação é de R$ 116.000,00, indicando um desconto expressivo. No entanto, o texto da página oficial não fornece detalhes adicionais sobre o estado de conservação.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma barreira de segurança (CAPTCHA) e não exibe os detalhes completos do imóvel.",
+     "Ausência de informações sobre a ocupação atual do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com apetite a risco e disponibilidade para verificar a situação jurídica e física do imóvel diretamente na Caixa, devido à falta de dados no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -108818,7 +109244,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442188191823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a casa de 2 quartos em Santo Antônio do Descoberto/GO além do preço base.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente pois o texto fornecido contém apenas um bloqueio de CAPTCHA em vez dos dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -108840,7 +109277,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442828559823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 59 m² e 1 vaga de garagem localizada na Vila Esperança, em Santo Antônio do Descoberto/GO. O preço anunciado é de R$ 82.275,64, enquanto o valor de avaliação é de R$ 155.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "O texto oficial da página contém apenas um bloqueio de segurança CAPTCHA da Caixa, sem detalhes sobre a matrícula, estado de conservação ou situação jurídica do imóvel.",
+     "Ausência de informações sobre ocupação e dívidas pendentes de IPTU ou condomínio."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a investigar a situação real do imóvel diretamente com a Caixa, devido à falta de dados no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -544597,5 +545045,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-18 15:41"
+ "iaAtualizadoEm": "2026-12-19 14:55"
 }

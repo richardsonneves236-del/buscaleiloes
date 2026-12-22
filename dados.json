@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-21 18:47",
+ "atualizadoEm": "2026-12-22 16:35",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -110803,7 +110803,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440397164123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a casa de 2 quartos e 62 m² no Parque Estrela Dalva XII, em Santo Antonio do Descoberto/GO, além do preço de R$ 72.730,45 e avaliação de R$ 135.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA, impedindo a verificação de editais, ônus, situação de ocupação e regras de venda.",
+     "Falta de acesso às informações oficiais da Caixa para validar o estado do imóvel e eventuais dívidas."
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada no momento, pois a página oficial apresenta um bloqueio de segurança que impede a análise completa dos dados do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -115518,7 +115529,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771419923423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa Econômica Federal e não exibe os detalhes do imóvel. Portanto, não é possível avaliar as características ou a oportunidade do apartamento mencionado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema CAPTCHA de segurança",
+     "Ausência de dados descritivos reais sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página oficial exige verificação humana e não exibe os dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -115540,7 +115562,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770342020123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características, estado ou condições comerciais específicas do imóvel além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Presença de bloqueio CAPTCHA na página oficial impedindo o acesso direto aos detalhes",
+     "Falta de informações textuais oficiais sobre o estado de ocupação e dívidas"
+    ],
+    "veredito": "Esta oportunidade exige cautela adicional e verificação direta no site da Caixa após a resolução do CAPTCHA, pois a página oficial não forneceu dados descritivos textuais."
+   }
   },
   {
    "cat": "imovel",
@@ -115562,7 +115595,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770511656923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa, sem fornecer detalhes descritivos sobre o apartamento de 2 quartos em Valparaíso de Goiás. Consequentemente, não é possível analisar as características físicas ou o potencial da oportunidade com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque o texto da página contém apenas um bloqueio de segurança, exigindo novo acesso direto ao site da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -115584,7 +115628,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770636611923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA",
+     "Impossibilidade de verificar os dados diretamente na fonte com base apenas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à ausência de dados na página oficial, exigindo a resolução do bloqueio de segurança para análise."
+   }
   },
   {
    "cat": "imovel",
@@ -115606,7 +115661,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855552307578523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 48 m² e 1 vaga de garagem localizada em Pacaembu, Valparaíso de Goiás/GO. O preço anunciado é de R$ 61.527,34 frente a uma avaliação de R$ 131.000,00, representando um desconto expressivo. No entanto, o texto da página oficial não traz detalhes descritivos adicionais devido a uma página de verificação de segurança (CAPTCHA).",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança (CAPTCHA/Radware Bot Manager), impedindo a leitura dos detalhes completos do imóvel.",
+     "Ausência de informações sobre a situação de ocupação.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade exige cautela e a verificação direta no portal oficial da Caixa para desbloquear os dados completos antes de qualquer decisão de compra."
+   }
   },
   {
    "cat": "imovel",
@@ -115628,7 +115695,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770064292023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido contém apenas um bloqueio de segurança CAPTCHA da Caixa Econômica Federal, sem detalhes descritivos sobre o imóvel. No entanto, as informações básicas indicam um apartamento de 2 quartos e 43 m² em Valparaíso de Goiás/GO, avaliado em R$ 130.000,00 e ofertado por R$ 61.057,66.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA, impedindo a leitura dos editais e condições completas.",
+     "Ausência de informações sobre a situação de ocupação do imóvel."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes dispostos a verificar diretamente na Caixa as condições reais do bem, devido à falta de dados no texto."
+   }
   },
   {
    "cat": "imovel",
@@ -115650,7 +115728,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770784121023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos e 50 m² localizado em Valparaíso de Goiás/GO, oferecido por R$ 60.587,99 frente a uma avaliação de R$ 129.000,0. No entanto, o texto fornecido da página oficial contém apenas uma tela de verificação de segurança (CAPTCHA) e nenhum detalhe descritivo do bem.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA) impedindo o acesso aos dados completos",
+     "Ausência de informações sobre a situação de ocupação do imóvel",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à falta de dados na página oficial, exigindo a resolução do CAPTCHA para acessar as condições reais do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -115672,7 +115762,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771077316523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 45 m² e 1 vaga de garagem localizado no Setor de Chácaras Anhanguera B, em Valparaíso de Goiás/GO. O preço ofertado é de R$ 69.340,62, enquanto a avaliação é de R$ 146.000,00, indicando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel apresenta um bloqueio de segurança CAPTCHA da Caixa, impedindo o acesso aos detalhes completos.",
+     "Falta de informações detalhadas sobre a ocupação e dívidas do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com alta tolerância a risco que consigam acessar a página oficial para verificar os dados completos antes de enviar propostas."
+   }
   },
   {
    "cat": "imovel",
@@ -115694,7 +115795,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771436897423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 49 m² com 2 quartos e 1 vaga de garagem, localizado no bairro Chácaras e Mansões Santa Maria, em Valparaíso de Goiás/GO. O preço de venda é de R$ 71.240,37 frente a uma avaliação de R$ 150.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma barreira de segurança (CAPTCHA) que impede o acesso aos detalhes completos do edital",
+     "Falta de informações sobre a ocupação atual do imóvel",
+     "Ausência de dados sobre possíveis dívidas de IPTU e condomínio"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes dispostos a verificar o edital completo diretamente no site da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -115716,7 +115829,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771445642323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de verificação de segurança (CAPTCHA) da Caixa, sem detalhar as características do imóvel. Conforme os dados fornecidos no enunciado, trata-se de um apartamento de 2 quartos, 49 m² e 1 vaga em Valparaíso de Goiás/GO, com preço de R$ 69.815,56 frente a uma avaliação de R$ 147.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA, impedindo a leitura dos dados e editais diretamente pela fonte.",
+     "Ausência de informações sobre a situação de ocupação do imóvel.",
+     "Falta de dados sobre eventuais dívidas de condomínio ou IPTU de responsabilidade do comprador."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a assumir riscos de compra às cegas, sendo imprescindível acessar o edital completo da Caixa antes de enviar qualquer proposta."
+   }
   },
   {
    "cat": "imovel",
@@ -115738,7 +115863,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770505148323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial da página do imóvel contém apenas uma mensagem de bloqueio por CAPTCHA de segurança da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição interna do apartamento além do cabeçalho genérico fornecido pelo prompt.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência de dados cruciais sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada no momento devido à falta de acesso aos dados oficiais e à barreira de segurança na página."
+   }
   },
   {
    "cat": "imovel",
@@ -115760,7 +115896,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770645887023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa apresenta apenas uma tela de bloqueio de segurança (CAPTCHA) e não traz descrições detalhadas do imóvel. As informações disponíveis indicam um apartamento de 2 quartos, 91 m², 1 vaga em Valparaíso de Goiás/GO, com preço de venda de R$ 85.136,58 e avaliação de R$ 177.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impedindo a leitura dos detalhes e do edital",
+     "Falta de informações sobre a situação de ocupação do imóvel",
+     "Ausência de dados sobre eventuais dívidas de IPTU e condomínio"
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada sem antes acessar o edital completo da Caixa para verificar eventuais dívidas e a situação jurídica do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -115782,7 +115930,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855552640794023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição física, estado de ocupação ou condições da unidade além do que foi fornecido no cabeçalho do prompt.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência de dados oficiais detalhados sobre o edital, dívidas e estado do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a realização de uma nova consulta ao site da Caixa para contornar o bloqueio CAPTCHA e ler o edital completo antes de tomar qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -115804,7 +115963,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771560188523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Portanto, não é possível avaliar as características ou a oportunidade com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de dados oficiais do edital no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto da página contém apenas um bloqueio de segurança em vez das informações do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -115826,7 +115996,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771761946323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) do bot manager da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a verificação dos dados reais do edital.",
+     "Ausência de informações sobre a situação de ocupação e pendências financeiras do imóvel."
+    ],
+    "veredito": "Esta oportunidade exige cautela e acesso prévio ao edital completo da Caixa, pois a página oficial atualmente apresenta um bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -115848,7 +116029,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443040398523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa não contém informações sobre as características do imóvel, apresentando apenas uma tela de verificação de segurança CAPTCHA (Radware Bot Manager). Portanto, não é possível descrever detalhes do apartamento ou avaliar a oportunidade com base estritamente no texto.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança CAPTCHA",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página oficial do imóvel está bloqueada por uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -115870,7 +116062,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771447706423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a situação física ou jurídica do apartamento no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema CAPTCHA de segurança",
+     "Ausência de dados sobre o estado de ocupação e eventuais dívidas do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela adicional e nova consulta ao site da Caixa para contornar o bloqueio de segurança e verificar os dados completos do edital."
+   }
   },
   {
    "cat": "imovel",
@@ -115892,7 +116095,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770969421423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa não contém informações detalhadas sobre o apartamento de 2 quartos e 50 m² em Valparaíso de Goiás, pois a página foi bloqueada por um sistema de verificação de segurança (CAPTCHA). Portanto, não é possível descrever as características específicas do imóvel ou avaliar a oportunidade com base apenas no conteúdo disponibilizado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA, impedindo a leitura dos dados completos.",
+     "Ausência de informações sobre ocupação, dívidas e edital do leilão no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto disponível refere-se apenas a uma página de bloqueio de segurança e não aos dados reais do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -115914,7 +116128,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770800554723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes sobre as características físicas do imóvel, exibindo apenas uma tela de bloqueio de segurança CAPTCHA da Caixa Econômica Federal. No entanto, o sistema indica que se trata de uma oportunidade de leilão com preço consideravelmente abaixo do valor de avaliação.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA",
+     "Ausência de dados detalhados sobre o estado e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a contornar o bloqueio do site para analisar o edital completo e verificar possíveis pendências ocultas."
+   }
   },
   {
    "cat": "imovel",
@@ -115936,7 +116161,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770619951423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Com base apenas nas informações fornecidas pelo texto, não é possível detalhar as características do imóvel mencionado no prompt.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à ausência de dados válidos no texto da página, que exibe apenas uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -115958,7 +116194,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770146768523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido contém apenas uma mensagem de bloqueio CAPTCHA de segurança (Radware Bot Manager) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou comerciais do imóvel na página apresentada, exceto pelos dados básicos informados no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA",
+     "Falta de dados descritivos no texto da página fornecida"
+    ],
+    "veredito": "Não é possível avaliar a oportunidade com segurança devido ao bloqueio de acesso na página do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -115980,7 +116227,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770674831323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, 49 m² e 1 vaga localizado no Setor de Chácaras Anhanguera C, em Valparaíso de Goiás (GO). O preço anunciado é de R$ 58.040,22, enquanto o valor de avaliação é de R$ 118.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Texto da página contém apenas um bloqueio de segurança CAPTCHA da Caixa Econômica Federal",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site oficial da Caixa a real disponibilidade e as condições do imóvel, visto que a página fornecida contém apenas um bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -116002,7 +116260,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770459279023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 48 m² e 1 vaga de garagem, localizado em Chaceras e Mansoes Santa Maria, Valparaiso de Goias/GO. O preço ofertado é de R$ 60.991,41, enquanto o valor de avaliação é de R$ 124.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta uma verificação de segurança (CAPTCHA/Bot Manager), impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações cruciais sobre o status de ocupação e eventuais dívidas do imóvel."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes dispostos a verificar o edital completo diretamente no site da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -116024,7 +116293,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001020674823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido refere-se apenas a uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não contém os detalhes descritivos do imóvel mencionado. Consequentemente, não é possível extrair informações detalhadas sobre a unidade de 2 quartos em Vila Isabel, Valparaíso de Goiás.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados oficiais confirmados no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente pois o texto fornecido contém apenas um bloqueio de segurança em vez dos dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -116046,7 +116326,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001020675023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos e 54 m² localizado em Vila Isabel, Valparaíso de Goiás/GO, com preço de R$ 26.585,52 e valor de avaliação de R$ 54.000,00. No entanto, o texto da página oficial fornecido contém apenas uma mensagem de bloqueio CAPTCHA de segurança, impedindo o acesso aos detalhes completos da venda.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio CAPTCHA de segurança, impedindo a verificação dos dados reais do imóvel.",
+     "Falta de informações cruciais sobre ocupação, dívidas e estado de conservação no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e nova consulta direta ao site da Caixa, pois o texto disponível não permite verificar a real situação jurídica e física do imóvel devido a um bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -116068,7 +116359,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442861597023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa de 2 quartos e 90 m² localizada no Parque Esplanada V, em Valparaíso de Goiás/GO, com preço de venda de R$ 78.232,85 e avaliação de R$ 158.000,00. No entanto, a página oficial não traz detalhes descritivos da oportunidade devido a uma tela de verificação de segurança (CAPTCHA).",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados sobre a ocupação atual do imóvel",
+     "Falta de informações sobre dívidas de IPTU, condomínio e ônus"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a normalização da página oficial da Caixa para verificar a viabilidade e o status real do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -116090,7 +116393,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771571599623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 49 m² e 1 vaga de garagem localizado em Chacaras e Mansoes Santa Maria, Valparaiso de Goias/GO. O preço anunciado é de R$ 76.895,96, enquanto a avaliação é de R$ 155.300,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial exibe uma tela de verificação de segurança (CAPTCHA/Bot Manager), o que impede a leitura completa dos detalhes do edital.",
+     "Falta de informações cruciais sobre ocupação, dívidas e formas de pagamento no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no portal da Caixa as condições do edital e eventuais riscos de ocupação ou dívidas anteriores."
+   }
   },
   {
    "cat": "imovel",
@@ -116112,7 +116426,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770536717023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 49 m² e 1 vaga de garagem, localizado no Setor de Chacaras Anhanguera C, em Valparaíso de Goiás/GO. O preço anunciado é de R$ 63.157,39, enquanto o valor de avaliação é de R$ 127.000,0, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Falta de informações detalhadas sobre o estado de ocupação e dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site oficial da Caixa a situação jurídica e física do imóvel, devido à restrição de dados na página atual."
+   }
   },
   {
    "cat": "imovel",
@@ -116134,7 +116459,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770813494023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos e 49 m² localizado em Valparaíso de Goiás/GO (Chacaras e Mansoes Santa Maria). O preço ofertado é de R$ 67.135,80 frente a uma avaliação de R$ 135.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Texto da página refere-se a um bloqueio de CAPTCHA/segurança (Radware Bot Manager)",
+     "Falta de informações detalhadas sobre a situação física e jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com capital à vista que possam verificar presencialmente a situação do imóvel, devido ao alto desconto em relação ao valor de avaliação."
+   }
   },
   {
    "cat": "imovel",
@@ -116156,7 +116492,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771748260323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Nenhuma característica específica do imóvel ou da oportunidade de leilão pôde ser extraída da página fornecida além dos dados básicos do cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de segurança (CAPTCHA)",
+     "Ausência de dados essenciais sobre o edital, dívidas e estado de ocupação no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada no momento, pois o acesso à página oficial está bloqueado por verificação de segurança, impedindo a checagem de dados críticos do edital."
+   }
   },
   {
    "cat": "imovel",
@@ -116178,7 +116525,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770582657423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz informações detalhadas sobre as características do imóvel, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Consta no cabeçalho externo que se trata de um apartamento de 2 quartos, 45 m² e 1 vaga em Valparaíso de Goiás/GO, avaliado em R$ 123.500,00 e ofertado por R$ 61.945,00. Trata-se de um desconto expressivo, porém sem dados técnicos adicionais na fonte.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a verificação direta do edital e das condições do imóvel.",
+     "Ausência de informações sobre a situação de ocupação do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a auditar o edital completo e assumir os riscos inerentes à falta de dados iniciais na página."
+   }
   },
   {
    "cat": "imovel",
@@ -116200,7 +116559,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770593674423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido não contém dados descritivos do imóvel, pois exibe apenas uma página de verificação de segurança CAPTCHA da Caixa. No entanto, o cabeçalho menciona um apartamento de 2 quartos, 45 m² e 1 vaga em Valparaíso de Goiás/GO, avaliado em R$ 122.100,00 e ofertado por R$ 61.242,79.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a leitura dos detalhes e do edital completo",
+     "Falta de informações sobre a ocupação atual do imóvel",
+     "Ausência de dados sobre dívidas pendentes de IPTU e condomínio"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a normalização do site da Caixa para verificar o edital completo e os riscos jurídicos da aquisição."
+   }
   },
   {
    "cat": "imovel",
@@ -116222,7 +116593,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771712690423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, 74 m² e 1 vaga localizado em Valparaíso de Goiás/GO. O preço de venda anunciado é de R$ 62.195,78, frente a uma avaliação de R$ 124.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe uma verificação de segurança (CAPTCHA) e o texto disponível não contém detalhes contratuais ou sobre a situação jurídica do imóvel."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa as condições do edital, devido à falta de dados detalhados no texto."
+   }
   },
   {
    "cat": "imovel",
@@ -116244,7 +116625,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770171043123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, 45 m² e 1 vaga de garagem localizado no Setor de Chácaras Anhanguera A, em Valparaíso de Goiás/GO. O preço anunciado é de R$ 72.916,61, enquanto o valor de avaliação é de R$ 145.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA/segurança, indicando que o acesso automatizado foi barrado",
+     "Falta de informações detalhadas sobre a ocupação e dívidas pendentes no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com capital à vista dispostos a verificar a situação jurídica e física do imóvel diretamente com a Caixa, devido ao alto desconto em relação à avaliação."
+   }
   },
   {
    "cat": "imovel",
@@ -116266,7 +116658,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771022836123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa não contém informações detalhadas sobre o apartamento de 2 quartos e 50 m² em Valparaíso de Goiás/GO, pois exibe apenas uma página de verificação de segurança CAPTCHA. Portanto, não é possível descrever as características específicas ou as condições reais da oportunidade com base estritamente no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança CAPTCHA, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de dados sobre a situação de ocupação do imóvel.",
+     "Falta de informações sobre débitos pendentes de IPTU e condomínio."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o acesso ao edital e aos detalhes oficiais está bloqueado por uma verificação de segurança na página da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -116288,7 +116692,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443000082123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa contém apenas uma tela de bloqueio de segurança (CAPTCHA) e não apresenta os detalhes descritivos do imóvel. Com base nas informações complementares do prompt, trata-se de um apartamento de 2 quartos, 60 m² e 1 vaga em Valparaíso de Goiás/GO, avaliado em R$ 153.000,00 e ofertado por R$ 76.939,59.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA, impedindo a verificação direta dos dados do edital.",
+     "Falta de informações detalhadas sobre a ocupação atual do imóvel.",
+     "Ausência de dados sobre possíveis débitos pendentes de condomínio e IPTU."
+    ],
+    "veredito": "Essa oportunidade faz sentido apenas para investidores com apetite a risco e capital para averiguação presencial, visto que a página oficial está bloqueada por CAPTCHA e faltam dados essenciais."
+   }
   },
   {
    "cat": "imovel",
@@ -116310,7 +116726,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440419741923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos e 90 m² localizado em Pacaembu, Valparaíso de Goiás/GO, ofertado por R$ 68.426,63 com valor de avaliação de R$ 135.000,00. No entanto, o texto oficial da página contém apenas uma mensagem de verificação de segurança (CAPTCHA) da Caixa Econômica Federal.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA de segurança.",
+     "Ausência de detalhes cruciais sobre o estado de ocupação, dívidas e condições de venda no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não faz sentido no momento atual devido à falta de acesso aos dados completos do imóvel e ao bloqueio da página por verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -116332,7 +116759,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770438291523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de CAPTCHA, impedindo a verificação dos dados reais do imóvel.",
+     "Ausência de informações sobre a situação de ocupação e pendências financeiras do imóvel."
+    ],
+    "veredito": "A oportunidade não pode ser avaliada com segurança no momento devido ao bloqueio da página oficial por CAPTCHA."
+   }
   },
   {
    "cat": "imovel",
@@ -116354,7 +116792,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770982240923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos e 49 m² localizado em Chaceras e Mansões Santa Maria, Valparaíso de Goiás/GO. O preço ofertado é de R$ 69.440,35, enquanto o valor de avaliação é de R$ 137.000,0, representando um desconto significativo. Contudo, o texto da página oficial não contém detalhes descritivos do imóvel, pois exibe apenas uma página de verificação de segurança (CAPTCHA).",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA), impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre a ocupação atual do imóvel.",
+     "Falta de dados sobre possíveis débitos pendentes de IPTU e condomínio."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa as condições do edital e eventuais custos ocultos, devido à falta de dados na página atual."
+   }
   },
   {
    "cat": "imovel",
@@ -545929,5 +546379,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-21 18:47"
+ "iaAtualizadoEm": "2026-12-22 16:35"
 }

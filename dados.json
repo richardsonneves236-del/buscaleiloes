@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-23 16:26",
+ "atualizadoEm": "2026-12-24 16:15",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -118153,7 +118153,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770041556823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos e 43 m² com 1 vaga de garagem localizado em Valparaíso de Goiás/GO. O preço de venda anunciado é de R$ 63.942,61 frente a uma avaliação de R$ 120.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta uma tela de bloqueio de segurança CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre a ocupação e estado de conservação no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com apetite a risco dispostos a verificar os detalhes diretamente no site da Caixa devido ao bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -118175,7 +118186,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770097564423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido não contém informações detalhadas sobre o imóvel, pois foi interceptado por uma verificação de segurança (CAPTCHA). Consta apenas que se trata de um apartamento de 2 quartos e 47 m² em Valparaíso de Goiás/GO, ofertado por R$ 71.800,90 com avaliação de R$ 134.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de dados oficiais sobre o edital e estado do imóvel no texto fornecido"
+    ],
+    "veredito": "A oportunidade não pode ser validada no momento devido ao bloqueio da página oficial por CAPTCHA, exigindo nova consulta para análise de riscos."
+   }
   },
   {
    "cat": "imovel",
@@ -118197,7 +118219,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770152716523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 47 m² com 2 quartos e 1 vaga de garagem, localizado no Setor de Chácaras Anhanguera C, em Valparaíso de Goiás/GO. O preço anunciado é de R$ 69.657,58, enquanto o valor de avaliação é de R$ 130.000,00, representando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma barreira de segurança CAPTCHA da Caixa, impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações cruciais sobre a ocupação atual do imóvel.",
+     "Ausência de dados sobre possíveis dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com capital à vista dispostos a verificar o edital completo diretamente no portal da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -118219,7 +118253,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771625226423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 49 m² e 1 vaga de garagem, localizado no bairro Chacaras e Mansões Santa Maria, em Valparaíso de Goiás/GO. O preço anunciado é de R$ 86.013,70 frente a uma avaliação de R$ 160.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Presença de CAPTCHA e bloqueio antibot na página oficial",
+     "Falta de informações detalhadas sobre a ocupação e dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a averiguar presencialmente a situação jurídica e de ocupação do imóvel devido à restrição de dados na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -118241,7 +118286,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771171422723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, 51 m² e 1 vaga localizado em Chácaras Anhanguera, Valparaíso de Goiás/GO. O preço anunciado é de R$ 70.575,48, com valor de avaliação de R$ 131.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial da Caixa apresenta um bloqueio de CAPTCHA de segurança",
+     "Falta de informações detalhadas sobre o estado de ocupação e dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade pode fazer sentido para investidores com cautela, desde que verifiquem os dados completos diretamente no sistema da Caixa após a resolução da verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -118263,7 +118319,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441003173023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa não contém os detalhes descritivos do imóvel, exibindo apenas uma página de verificação de segurança (CAPTCHA). Portanto, não é possível extrair informações detalhadas sobre o apartamento em Valparaíso de Goiás/GO com base exclusivamente no texto da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos e editalícios no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o link fornecido exige verificação de segurança e não exibe os dados oficiais do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -118285,7 +118352,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771092846023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos e 50 m², localizado no Setor de Chácaras Anhanguera B, em Valparaíso de Goiás/GO. O preço ofertado é de R$ 77.442,11, enquanto o valor de avaliação é de R$ 143.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Texto da página indisponível devido a bloqueio de segurança (CAPTCHA)",
+     "Falta de informações detalhadas sobre a ocupação e dívidas pendentes"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com capital à vista dispostos a arriscar, pois o texto oficial não fornece detalhes cruciais sobre a situação legal e física do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -118307,7 +118385,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771193529023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não contém informações detalhadas sobre o imóvel, apresentando apenas uma página de verificação de segurança (CAPTCHA). O título indica um apartamento de 2 quartos e 50 m² em Valparaíso de Goiás/GO, com preço de R$ 75.817,45 e avaliação de R$ 140.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a leitura dos dados completos do edital.",
+     "Falta de informações sobre ocupação, dívidas e estado de conservação do imóvel."
+    ],
+    "veredito": "Esta oportunidade só faz sentido após a resolução do bloqueio da página para consulta completa do edital e verificação de eventuais ônus e dívidas."
+   }
   },
   {
    "cat": "imovel",
@@ -118329,7 +118418,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770360374823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial da página fornecido contém apenas uma mensagem de bloqueio CAPTCHA de segurança da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou comerciais do imóvel na página apresentada, além do que consta no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados textuais na página para auditoria do leilão",
+     "Impossibilidade de verificar o edital e as condições reais da venda"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada agora pois a página oficial exige resolução de CAPTCHA e não exibe os dados necessários."
+   }
   },
   {
    "cat": "imovel",
@@ -118351,7 +118452,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553544484523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre o imóvel além do título básico que menciona um apartamento de 2 quartos em Valparaíso de Goiás/GO avaliado em R$ 140.000,00 e ofertado por R$ 75.817,45.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados completos sobre o estado do imóvel e custos adicionais no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta sem o bloqueio de segurança para verificar a real situação documental e física do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -118373,7 +118485,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770637676923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou comerciais do imóvel na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de dados oficiais detalhados no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à falta de dados no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -118395,7 +118518,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770713194823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível extrair detalhes adicionais sobre o apartamento além do título fornecido, que menciona um imóvel de 2 quartos e 50 m² em Valparaíso de Goiás/GO.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA)",
+     "Falta de informações detalhadas sobre o estado do imóvel e edital"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à falta de dados no texto oficial e à necessidade de resolver a verificação de segurança no site da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -118417,7 +118551,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551951727223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 78 m², com 1 vaga de garagem, localizado em Parque Esplanade II, Valparaíso de Goiás/GO. O preço anunciado é de R$ 115.250,85 frente a uma avaliação de R$ 210.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta uma barreira de segurança (CAPTCHA/bot manager), impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações sobre a ocupação atual do imóvel.",
+     "Ausência de dados sobre possíveis dívidas de IPTU e condomínio."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa após a resolução do bloqueio de segurança e que aceitam os riscos inerentes à falta de dados prévios."
+   }
   },
   {
    "cat": "imovel",
@@ -118439,7 +118585,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771716218823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal e não exibe os detalhes do imóvel. Com base nas informações fornecidas no cabeçalho, trata-se de um apartamento de 2 quartos com 74 m² e 1 vaga em Valparaíso de Goiás/GO, oferecido por R$ 108.665,08 frente a uma avaliação de R$ 198.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a leitura das condições reais do edital",
+     "Falta de informações sobre a situação de ocupação do imóvel",
+     "Ausência de dados sobre eventuais dívidas de IPTU e condomínio"
+    ],
+    "veredito": "Esta oportunidade só faz sentido para investidores dispostos a aguardar a normalização do site da Caixa para verificar o edital completo e avaliar os riscos jurídicos e possessórios envolvidos."
+   }
   },
   {
    "cat": "imovel",
@@ -122927,7 +123085,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440562275123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é um terreno localizado no Centro de Açailândia/MA, ofertado por R$ 231.029.33, com valor de avaliação de R$ 989.191.42. O texto da página oficial contém apenas uma mensagem de bloqueio CAPTCHA de segurança.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA",
+     "Falta de informações detalhadas sobre a situação física e jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela adicional e verificação direta no site da Caixa devido ao bloqueio de acesso apresentado no texto."
+   }
   },
   {
    "cat": "imovel",
@@ -122949,7 +123118,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440563617523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o terreno localizado na Vila Ildemar, em Açailândia/MA. A página exibe apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Falta de informações detalhadas sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à ausência de dados no texto da página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -122971,7 +123151,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001021447923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido refere-se apenas a uma página de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não contém a descrição detalhada do imóvel. As informações disponíveis são de um terreno de 140 m² localizado em Açailândia, MA, com preço de R$ 132.500,05 e avaliação de R$ 248.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA), impedindo a leitura dos detalhes oficiais do imóvel",
+     "Falta de informações cruciais sobre o estado de conservação, documentação e eventuais dívidas"
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada no momento, pois o acesso à página oficial do imóvel foi bloqueado por segurança, exigindo nova verificação antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -122993,7 +123184,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440616436623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o terreno localizado em Monte Sinai, Açailândia/MA. Apenas o preço de venda de R$ 211.572,65 e o valor de avaliação de R$ 396.000,00 estão disponíveis.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe uma tela de verificação de segurança (CAPTCHA/Bot Manager), impedindo o acesso aos detalhes completos do imóvel.",
+     "Ausência de informações sobre a situação documental, física e de dívidas do terreno."
+    ],
+    "veredito": "A oportunidade exige cautela e novas tentativas de acesso direto ao portal da Caixa para verificar os editais e anexos antes de qualquer tomada de decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -123125,7 +123327,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442120210723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) do sistema da Caixa. Não há informações detalhadas sobre a casa de 2 quartos em Mangueirao, Apicum-Acu/MA, além do preço de R$ 55.499,75 e avaliação de R$ 105.000,00 fornecidos no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a leitura do edital e verificação de eventuais ônus.",
+     "Falta de informações cruciais sobre o estado de conservação e situação jurídica do imóvel."
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada no momento atual devido à impossibilidade de acessar os dados oficiais do edital por causa do bloqueio de segurança na página."
+   }
   },
   {
    "cat": "imovel",
@@ -123147,7 +123360,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440602269323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que consta no cabeçalho genérico fornecido. Portanto, não é possível avaliar a oportunidade com base estritamente no texto da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto oficial fornecido"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser analisada no momento atual devido à falta de dados e ao bloqueio de acesso na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -123169,7 +123393,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001021580623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes descritivos sobre o imóvel, apresentando apenas uma mensagem de bloqueio por segurança (CAPTCHA) da Caixa Econômica Federal. Consta apenas que se trata de uma casa com 356 m² localizada em Esperança, Bacabal/MA, avaliada em R$ 1.277.000,00 e ofertada por R$ 701.761,77.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA)",
+     "Ausência de informações detalhadas sobre a situação física e jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de acesso na página oficial, exigindo nova tentativa de consulta quando o site estiver acessível."
+   }
   },
   {
    "cat": "imovel",
@@ -123411,7 +123646,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441593059723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 80 m² e 1 vaga de garagem, localizada no Centro de Buriticupu/MA. O preço ofertado é de R$ 63.198,30 frente a uma avaliação de R$ 116.000,00, representando um desconto expressivo. No entanto, a página oficial apresenta apenas um bloqueio de segurança CAPTCHA da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de CAPTCHA, impedindo a leitura dos detalhes completos do imóvel.",
+     "Ausência de informações sobre estado de conservação, ocupação e eventuais dívidas."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a liberação do site oficial para checar a situação jurídica e física do bem devido ao bloqueio atual."
+   }
   },
   {
    "cat": "imovel",
@@ -123455,7 +123701,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155550811920523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "Imóvel residencial do tipo casa com 3 quartos, 133 m² de área e 1 vaga de garagem, localizado em São José, Chapadinha (MA). O preço anunciado é de R$ 76.242,60 frente a uma avaliação de R$ 230.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA, impedindo a leitura de detalhes adicionais.",
+     "Falta de informações sobre o status de ocupação e eventuais dívidas."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com apetite a risco, dispostos a verificar a situação jurídica e física do imóvel diretamente com a Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -123477,7 +123734,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001021134023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno localizado no Parque Moisés Amorim, em Chapadinha (MA). O preço de leilão é R$ 50.941,49, enquanto a avaliação é de R$ 126.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel apresenta um bloqueio de segurança CAPTCHA (Radware Bot Manager), impedindo o acesso aos detalhes completos.",
+     "Falta de informações cruciais sobre ocupação, dívidas e formas de pagamento no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta direta ao site oficial da Caixa após a resolução do bloqueio de segurança para verificar a viabilidade e os riscos."
+   }
   },
   {
    "cat": "imovel",
@@ -123499,7 +123767,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001021133323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes específicos sobre as características do terreno em Chapadinha/MA, exibindo apenas uma mensagem de bloqueio por CAPTCHA da Caixa. No entanto, o imóvel possui um preço atrativo de R$ 45.292,81 frente ao valor de avaliação de R$ 106.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site oficial da Caixa a situação atual e o edital completo do terreno."
+   }
   },
   {
    "cat": "imovel",
@@ -123631,7 +123910,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443129282623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 65 m² e 1 vaga de garagem localizada em Cururupu, Maranhão. O preço de venda anunciado é de R$ 96.800,32, enquanto o valor de avaliação é de R$ 181.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel apresenta um bloqueio de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos da venda",
+     "Falta de informações cruciais sobre o status de ocupação",
+     "Ausência de dados sobre eventuais dívidas de IPTU, condomínio ou ônus incidentes sobre o bem"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a liberação do site oficial para checar a viabilidade e os riscos detalhados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -123653,7 +123944,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442009148423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa contém apenas uma tela de bloqueio de segurança (CAPTCHA) e não exibe os detalhes do imóvel. Portanto, não é possível avaliar a oportunidade de compra da casa localizada em Cururupu, MA.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados concretos sobre a situação legal, física e financeira do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página oficial exibe apenas um bloqueio de segurança, exigindo acesso direto ao site para verificar os dados reais."
+   }
   },
   {
    "cat": "imovel",
@@ -123675,7 +123977,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443303994023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido refere-se apenas a uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não contém detalhes descritivos sobre o imóvel. As únicas informações disponíveis indicam que se trata de um terreno com 2 quartos e 1 vaga localizado no Centro de Cururupu/MA, com preço de R$ 83.399,20 e avaliação de R$ 154.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA de segurança",
+     "Ausência de dados textuais detalhados sobre o estado do imóvel e condições de venda"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a acessar diretamente o site da Caixa e contornar a verificação de segurança para obter o edital completo."
+   }
   },
   {
    "cat": "imovel",
@@ -123785,7 +124098,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155551418198723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos e 70 m² de área, localizada no Centro de Governador Archer/MA. O preço anunciado é de R$ 53.901,48, com valor de avaliação de R$ 116.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe uma verificação de segurança (CAPTCHA/Bot Manager), indicando bloqueio temporário de acesso ao edital completo.",
+     "Falta de informações detalhadas sobre a situação física e jurídica do imóvel no texto fornecido."
+    ],
+    "veredito": "A oportunidade exige cautela e a consulta posterior do edital completo da Caixa para verificar a situação de ocupação e eventuais dívidas antes de qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -123807,7 +124131,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440732890723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta detalhes descritivos sobre o imóvel. As informações disponíveis indicam uma casa de 2 quartos, 60 m², localizada no Centro de Humberto de Campos/MA. O preço de venda é R$ 95.724,08 frente a uma avaliação de R$ 180.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança CAPTCHA",
+     "Ausência de dados textuais detalhados sobre o estado e a documentação do imóvel na fonte fornecida"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no portal da Caixa após a resolução do bloqueio de segurança, devido à falta de informações detalhadas no texto atual."
+   }
   },
   {
    "cat": "imovel",
@@ -123829,7 +124164,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440704774623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Consta apenas que se trata de uma casa localizada em Humberto de Campos/MA, com preço de R$ 79.710,16 e avaliação de R$ 149.224,22.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de CAPTCHA, impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações cruciais sobre o estado de conservação e situação jurídica do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente com base apenas no texto de segurança fornecido, sendo necessário acessar a página oficial sem o bloqueio CAPTCHA para verificar o edital completo."
+   }
   },
   {
    "cat": "imovel",
@@ -124027,7 +124373,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155553403419023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características, estado de conservação ou condições da oportunidade do imóvel além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA, impedindo a verificação direta dos dados.",
+     "Ausência de informações cruciais sobre o estado de ocupação e pendências financeiras no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade só faz sentido após contornar a verificação de segurança da página da Caixa para analisar o edital completo e confirmar a viabilidade do investimento."
+   }
   },
   {
    "cat": "imovel",
@@ -124049,7 +124406,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441642703123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, estado de conservação ou condições comerciais do imóvel além do título fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação de segurança (CAPTCHA), impedindo a leitura dos detalhes da venda.",
+     "Ausência de dados oficiais sobre dívidas, ocupação e situação jurídica do imóvel no texto fornecido."
+    ],
+    "veredito": "Essa oportunidade exige cautela e a resolução do bloqueio de segurança na página da Caixa para acessar o edital completo antes de tomar qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -124269,7 +124637,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440154132123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Portanto, não é possível avaliar as características ou a oportunidade com base estritamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto da página exibe apenas uma verificação de segurança em vez das informações do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -124291,7 +124670,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001021105823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa Econômica Federal contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) e não apresenta a descrição detalhada do imóvel. Portanto, não é possível avaliar as características físicas ou o potencial comercial do terreno em Pinheiro/MA.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não faz sentido no momento, pois o acesso à página oficial está bloqueado por verificação de segurança, impedindo a análise prévia dos dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -124533,7 +124923,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441765562323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a verificação de editais e ônus",
+     "Falta de informações detalhadas sobre a situação física e jurídica do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de acesso à página oficial do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -124555,7 +124956,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440754923523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa de 2 quartos e 69 m² localizada em Monte Dourado, Santa Luzia do Paruá (MA), com preço de venda de R$ 45.660,26 e avaliação de R$ 94.500,00. Contudo, o texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa, sem detalhes adicionais.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um CAPTCHA de segurança",
+     "Falta de informações detalhadas sobre a situação física e jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a resolução do bloqueio de segurança na página da Caixa para verificar a real situação do imóvel antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -124599,7 +125011,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440682161623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos e 48 m² localizada no loteamento Nova Conquista, em Santa Rita/MA. O preço de venda anunciado é de R$ 34.360,12, com valor de avaliação de R$ 77.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta uma verificação de segurança (CAPTCHA/Bot Manager), indicando bloqueio temporário de acesso direto ao edital.",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com disponibilidade para verificar o edital completo diretamente no site da Caixa, visando a compra abaixo do valor de avaliação."
+   }
   },
   {
    "cat": "imovel",
@@ -125303,7 +125726,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001001193823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido não contém informações sobre o imóvel, pois foi interceptado por uma verificação de segurança CAPTCHA da Caixa. Dessa forma, não é possível detalhar o terreno localizado no Filipinho em São Luís/MA além dos dados básicos informados na introdução.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impedindo a leitura do edital e das condições reais do imóvel",
+     "Ausência de informações sobre dívidas, ocupação e situação jurídica"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada no momento, pois a falta de acesso ao edital completo expõe o comprador a riscos desconhecidos."
+   }
   },
   {
    "cat": "imovel",
@@ -125325,7 +125759,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155552700729823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido contém apenas uma mensagem de bloqueio CAPTCHA da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Portanto, não é possível avaliar as características ou a oportunidade com base estritamente no conteúdo disponibilizado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de dados e ao bloqueio de acesso na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -546826,5 +547271,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-23 16:26"
+ "iaAtualizadoEm": "2026-12-24 16:15"
 }

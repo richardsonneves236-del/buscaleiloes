@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-25 16:24",
+ "atualizadoEm": "2026-12-26 15:36",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -128102,7 +128102,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440909440723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O imóvel é uma casa comum com 4 quartos e 209 m² localizada em Tutoia, MA, avaliada em R$ 596.000,00 e ofertada por R$ 318.427,53. O texto fornecido da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa, sem detalhes adicionais sobre o estado do imóvel.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma verificação de segurança (CAPTCHA) e não exibe os detalhes completos do edital",
+     "Ausência de informações sobre o estado de ocupação e eventuais dívidas de IPTU ou condomínio"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site oficial da Caixa a regularidade do edital, devido à falta de dados detalhados no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -128124,7 +128135,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441159613723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página fornecido refere-se apenas a uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, estado de conservação ou condições da oportunidade do imóvel além do que foi informado no cabeçalho do prompt.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de segurança (CAPTCHA)",
+     "Ausência de dados oficiais detalhados sobre o edital e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -128146,7 +128168,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155552793704023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-10-13"
+   "coletadoEm": "2026-10-13",
+   "ia": {
+    "resumo": "O texto da página oficial não contém detalhes sobre o terreno em Picarreira, Viana/MA, pois exibe apenas uma página de verificação de segurança (CAPTCHA) da Caixa. Portanto, não é possível avaliar as características ou o potencial dessa oportunidade com base estritamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque o texto disponível restringe-se a uma barreira de segurança da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -128168,7 +128201,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442894169023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa Econômica Federal contém apenas uma mensagem de bloqueio por CAPTCHA (Radware Bot Manager), sem exibir os detalhes descritivos do imóvel além do cabeçalho genérico fornecido no prompt. Portanto, não é possível analisar os dados específicos da propriedade com base exclusivamente no texto da página.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência de dados descritivos e editais detalhados no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento devido à ausência de informações detalhadas e ao bloqueio de acesso à página oficial do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -128190,7 +128234,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442633930523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível avaliar as características físicas ou o potencial da oportunidade através deste conteúdo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página exibe uma verificação de segurança em vez dos dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -128212,7 +128267,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442977150023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos e 57 m² localizada no bairro Salgado, em Acorizal/MT. O preço anunciado é de R$ 76.842,01, enquanto o valor de avaliação é de R$ 150.000,00, indicando um desconto considerável.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA de segurança (Radware Bot Manager)",
+     "Falta de informações detalhadas sobre o estado de conservação e ocupação devido à interrupção do acesso"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com alta tolerância a riscos que consigam acessar posteriormente os dados completos do edital e verificar a situação jurídica e física do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -128234,7 +128300,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441988757423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial da página do imóvel não contém descrições sobre características físicas ou valores de avaliação, apresentando apenas uma tela de bloqueio de segurança (CAPTCHA). Conforme os dados fornecidos no cabeçalho, trata-se de uma casa com 2 quartos e 61 m² em Acorizal/MT, avaliada em R$ 175.000,00 e ofertada por R$ 93.065,08.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta bloqueio CAPTCHA, impedindo a verificação direta dos detalhes do edital.",
+     "Ausência de informações sobre estado de conservação e eventuais dívidas no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar o edital completo diretamente no portal da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -128344,7 +128421,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442871352223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 5 quartos, 259 m² e 1 vaga de garagem situada no Centro de Arenápolis/MT, avaliada em R$ 587.000,00 e ofertada por R$ 197.131,98. No entanto, a página oficial apresenta apenas uma tela de verificação de segurança (CAPTCHA), impedindo o acesso aos detalhes completos da oportunidade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação CAPTCHA, impedindo a leitura dos dados completos do edital.",
+     "Ausência de informações sobre a situação de ocupação do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada no momento, pois o acesso à página oficial está bloqueado por CAPTCHA, exigindo a resolução da verificação para confirmar a veracidade e as condições do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -128366,7 +128455,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144442110449223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página do imóvel contém apenas uma mensagem de bloqueio CAPTCHA da Caixa Econômica Federal e não apresenta os detalhes descritivos da propriedade. Desta forma, não é possível avaliar as características, o valor de avaliação ou a oportunidade do imóvel com base estritamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados descritivos e jurídicos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso à página oficial foi bloqueado por verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -128784,7 +128884,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000000001755223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Dessa forma, não é possível avaliar as características ou a oportunidade com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Conteúdo da página bloqueado por verificação de segurança (CAPTCHA)",
+     "Ausência de dados descritivos e legais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto da página contém apenas um bloqueio de segurança em vez das informações do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -128982,7 +129093,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001017079923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Trata-se de um terreno localizado no bairro Pascoal Ramos, em Cuiabá, MT, ofertado por R$ 341.572,31 frente a uma avaliação de R$ 900.000,00. Contudo, o texto oficial da página contém apenas um bloqueio de segurança CAPTCHA da Caixa, sem maiores detalhes descritivos sobre o lote.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial exibe bloqueio de segurança CAPTCHA",
+     "Ausência de detalhes sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento devido à falta de dados textuais e à presença de um bloqueio CAPTCHA na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -129004,7 +129126,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441214201623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos da casa de 32 m² localizada no Jardim Novo Milênio, em Cuiabá/MT, avaliada em R$ 184.000,00 e ofertada por R$ 99.808,49. A página exibida é apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível avaliar a oportunidade com base nos dados fornecidos.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA), impedindo o acesso aos detalhes do imóvel",
+     "Ausência de informações sobre a situação física e jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o link de acesso está bloqueado por uma verificação de segurança da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -129972,7 +130105,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441471528723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o terreno localizado no Setor Industrial em Itaúba/MT. A única informação disponível na fonte é o preço de venda de R$ 195.391,77 frente a uma avaliação de R$ 771.700,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma barreira de segurança CAPTCHA da Caixa",
+     "Ausência de descrição detalhada das características e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa as condições completas do terreno, devido à falta de dados no texto atual."
+   }
   },
   {
    "cat": "imovel",
@@ -130038,7 +130182,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442408739223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do preço de leilão e avaliação informados pelo sistema.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio CAPTCHA, impedindo o acesso aos dados reais e ao edital do imóvel.",
+     "Ausência de confirmação sobre a situação jurídica, ocupacional e de débitos pendentes."
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada no momento, pois o acesso à página oficial está bloqueado por segurança, exigindo nova tentativa de acesso para verificar o edital."
+   }
   },
   {
    "cat": "imovel",
@@ -130170,7 +130325,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001021069323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes do imóvel. Portanto, não é possível avaliar a oportunidade com base exclusivamente nas informações fornecidas.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página protegida por CAPTCHA impedindo o acesso aos dados do imóvel",
+     "Ausência de informações sobre estado de ocupação, dívidas e edital oficial"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à ausência de dados na página oficial acessada."
+   }
   },
   {
    "cat": "imovel",
@@ -130258,7 +130424,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F306140000315323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial do imóvel não contém informações detalhadas sobre o apartamento além de sua identificação básica no sistema da Caixa. Trata-se de uma página de bloqueio por CAPTCHA, o que impede a leitura das características completas da oportunidade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Falta de informações detalhadas sobre o estado e documentação do imóvel",
+     "Impossibilidade de verificar ônus e débitos pendentes através do texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de segurança na página oficial, exigindo nova consulta posterior."
+   }
   },
   {
    "cat": "imovel",
@@ -130280,7 +130458,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441875807023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial da página do imóvel contém apenas uma mensagem de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição física ou características da casa além dos dados básicos do cabeçalho. Trata-se de uma falha de acesso à página de detalhes do leilão devido a um bloqueio antibot.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema CAPTCHA, impedindo a leitura dos dados completos do edital",
+     "Ausência de informações cruciais sobre o estado de conservação, ocupação e dívidas do imóvel",
+     "Risco de perda de prazos ou condições do leilão devido à impossibilidade de acessar o portal da Caixa"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada no momento, pois o acesso às informações oficiais está bloqueado por segurança, exigindo resolução do CAPTCHA antes de qualquer tomada de decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -130302,7 +130492,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144442154324023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa localizada no Condomínio do Bosque, em Rondonópolis/MT, com 4 quartos, 312 m² e 2 vagas de garagem. O preço anunciado é de R$ 1.857.443,06, frente a uma avaliação de R$ 3.380.000,00, indicando um potencial desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA) da Caixa, impedindo a leitura detalhada do edital",
+     "Ausência de informações sobre ocupação atual do imóvel",
+     "Falta de dados sobre eventuais dívidas de IPTU e condomínio"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com capital à vista que possam verificar diretamente no edital oficial da Caixa a situação jurídica e física do imóvel antes de dar qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -130720,7 +130922,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442126849323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes sobre as características físicas do imóvel, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. No entanto, dados básicos indicam uma casa de 2 quartos, 64 m² e 1 vaga em Santo Antonio do Leverger/MT, com preço de R$ 60.991,41 e avaliação de R$ 124.000,00. Trata-se de um desconto expressivo, porém inacessível no momento devido ao bloqueio de acesso.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA/Bot Manager), impedindo a leitura dos detalhes completos do edital.",
+     "Ausência de informações sobre a situação de ocupação do imóvel.",
+     "Desconhecimento de eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade só faz sentido para investidores pacientes que aguardem a normalização do acesso ao site da Caixa para verificar o edital completo e os riscos associados."
+   }
   },
   {
    "cat": "imovel",
@@ -132172,7 +132386,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001019806123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página fornecido contém apenas uma mensagem de bloqueio CAPTCHA de segurança do site da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, localização exata ou estado de conservação do terreno em Campo Grande/MS, além do preço de venda de R$ 1.297.523,51 e avaliação de R$ 4.250.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de acesso aos dados oficiais do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -132194,7 +132419,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441887665023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição interna, estado de conservação ou características específicas do imóvel além do cabeçalho genérico.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio CAPTCHA, impedindo o acesso aos dados completos do edital",
+     "Ausência de informações sobre ocupação e dívidas pendentes"
+    ],
+    "veredito": "Esta oportunidade exige cautela e nova tentativa de acesso à página oficial para desbloquear o CAPTCHA e ler o edital completo antes de tomar qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -132216,7 +132452,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442994577023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não exibe os detalhes do imóvel. Portanto, não é possível avaliar a oportunidade com base estritamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de informações detalhadas sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página oficial exibe apenas um bloqueio de segurança em vez dos dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -132238,7 +132485,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441670448523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 66 m² e 1 vaga de garagem localizada no bairro Centenário, em Campo Grande/MS. O preço anunciado é de R$ 78.873,08, enquanto o valor de avaliação é de R$ 152.000,00, representando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA (Radware Bot Manager), impedindo o acesso aos detalhes completos do imóvel.",
+     "Ausência de informações detalhadas sobre a situação de ocupação e eventuais dívidas pendentes de IPTU ou condomínio."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes dispostos a verificar presencialmente a situação jurídica e física do imóvel, devido à falta de dados detalhados na página."
+   }
   },
   {
    "cat": "imovel",
@@ -132260,7 +132518,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441908714423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 43 m² com 2 quartos e 1 vaga de garagem localizado em Campo Grande/MS, no empreendimento Varandas do Campo. O preço de venda anunciado é de R$ 72.925,16, enquanto o valor de avaliação é de R$ 136.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel apresenta um bloqueio de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos.",
+     "Falta de informações cruciais sobre a ocupação atual do imóvel.",
+     "Ausência de dados sobre possíveis dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar manualmente os detalhes do edital e eventuais pendências jurídicas ou de ocupação diretamente com a Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -132282,7 +132552,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441662771523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes sobre o imóvel em si, pois apresenta apenas uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. A única informação disponível externamente ao texto da página indica que se trata de uma casa com 90 m² e 1 vaga em Campo Grande/MS, avaliada em R$ 186.944,28 e ofertada por R$ 101.405,58.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de segurança (CAPTCHA)",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e nova consulta direta ao site da Caixa após a resolução do bloqueio de segurança para confirmar todas as condições do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -132304,7 +132585,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441035446623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança CAPTCHA da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição física, estado de conservação ou características reais do imóvel além do título fornecido. A página indica que o acesso foi interceptado por um sistema anti-robô.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a verificação dos detalhes e edital do leilão.",
+     "Ausência de dados sobre dívidas de IPTU, condomínio ou situação jurídica no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página oficial exige verificação de segurança (CAPTCHA) e não fornece dados essenciais."
+   }
   },
   {
    "cat": "imovel",
@@ -132326,7 +132618,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440532760023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto fornecido da página oficial refere-se a uma tela de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não há dados descritivos adicionais sobre o imóvel além do título fornecido, que indica uma casa de 142 m² no Jardim Centenário em Campo Grande/MS.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação de segurança (CAPTCHA).",
+     "Ausência de dados detalhados sobre o estado de conservação e situação jurídica do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta direta ao site da Caixa após a resolução do bloqueio de segurança para verificar a viabilidade da compra."
+   }
   },
   {
    "cat": "imovel",
@@ -134724,7 +135027,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440692587123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel de Coronel Sapucaia/MS. Portanto, não é possível avaliar as características reais da casa com base exclusivamente no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de segurança (CAPTCHA)",
+     "Ausência de dados descritivos e edital para verificação no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página oficial exige verificação de segurança (CAPTCHA) e não fornece dados sobre o imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -136066,7 +136380,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440357095723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos com 64 m² localizada em Betel, Aimorés/MG, ofertada pelo preço de R$ 54.612,07 frente a uma avaliação de R$ 176.000,00. Contudo, o texto da página oficial fornece apenas uma tela de bloqueio de segurança CAPTCHA da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Acesso à página oficial bloqueado por CAPTCHA de segurança",
+     "Falta de informações detalhadas sobre a matrícula e estado físico do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta sem bloqueio de CAPTCHA para confirmar a veracidade e as condições reais do imóvel antes de qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -136110,7 +136435,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155553999906123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não contém informações detalhadas sobre o imóvel além de sua identificação básica na URL, pois foi interceptado por uma verificação de segurança CAPTCHA. Trata-se de um apartamento de 1 quarto e 310 m² localizado no Centro de Almenara/MG, com preço de R$ 158.145,21 e avaliação de R$ 370.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema CAPTCHA, impedindo a leitura das condições do edital e detalhes do imóvel.",
+     "Ausência de dados sobre ocupação, dívidas e estado de conservação no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada sem antes acessar o edital completo da Caixa para verificar eventuais dívidas e a situação jurídica do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -136484,7 +136820,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441414757023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança CAPTCHA da Caixa. A oferta refere-se a uma casa de 2 quartos e 48 m² em Areado/MG, avaliada em R$ 100.000,00 e com preço de leilão de R$ 52.843,66.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio CAPTCHA, impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações sobre a situação de ocupação do imóvel.",
+     "Ausência de dados sobre possíveis débitos pendentes de IPTU e condomínio."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar o edital completo no site oficial após a liberação do CAPTCHA, devido à falta de dados essenciais no momento."
+   }
   },
   {
    "cat": "imovel",
@@ -136506,7 +136854,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442161550923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa de 3 quartos e 69 m² situada em Rosário, Areado/MG, com preço de venda de R$ 50.729,91 e avaliação de R$ 96.000,00. No entanto, o texto da página oficial contém apenas uma tela de verificação de segurança (CAPTCHA) da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Falta de acesso aos detalhes e condições de venda do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a normalização do acesso à página oficial para verificar a viabilidade e a regularidade do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -136638,7 +136997,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001020810323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é um terreno de 309 m² localizado no Centro de Belo Horizonte/MG, ofertado por R$ 333.387,21 frente a uma avaliação de R$ 780.000,00. Contudo, o texto da página oficial não contém detalhes descritivos sobre o lote, pois exibe apenas uma tela de verificação de segurança (CAPTCHA) da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel apresenta um bloqueio de segurança (CAPTCHA), impedindo a leitura de editais e regras específicas.",
+     "Ausência de informações sobre eventuais dívidas de IPTU, condomínio ou ônus.",
+     "Falta de dados sobre a situação possessória e restrições urbanísticas do terreno."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes dispostos a aguardar a normalização do acesso ao portal da Caixa para auditar o edital e verificar eventuais pendências do terreno."
+   }
   },
   {
    "cat": "imovel",
@@ -136660,7 +137031,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440440221923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta a descrição detalhada do terreno. Com base apenas nas informações fornecidas no cabeçalho, trata-se de um terreno localizado em Nossa Senhora do Rosario, Belo Horizonte/MG, com preço de R$ 103.997,31 e avaliação de R$ 203.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a leitura dos detalhes completos do imóvel.",
+     "Ausência de informações sobre a situação jurídica, ocupacional e de débitos do terreno no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o acesso aos dados oficiais do imóvel está bloqueado por uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -139080,7 +139462,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155553758710623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não fornece detalhes sobre o terreno em Caetanópolis/MG. Consequentemente, não é possível avaliar as características ou o potencial da oportunidade com base exclusivamente no conteúdo apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação de segurança (CAPTCHA).",
+     "Ausência total de informações descritivas sobre o estado, documentação e restrições do terreno no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso aos dados oficiais do imóvel está impedido por uma barreira de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -139102,7 +139495,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001014252323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Trata-se de um terreno localizado em Caldas, MG, ofertado pela Caixa Econômica Federal. O imóvel possui preço de venda de R$ 170.328,87, representando um desconto significativo em relação ao valor de avaliação de R$ 338.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Informações detalhadas do imóvel bloqueadas por página de CAPTCHA",
+     "Falta de dados sobre a situação jurídica e física do terreno",
+     "Ausência de confirmação sobre dívidas de IPTU ou ônus"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta direta ao edital oficial da Caixa para verificar a real situação do terreno antes de qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -139278,7 +139683,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553653296923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno com 2 quartos localizado no bairro Tercio Wanderley, em Campo Florido/MG. O preço anunciado é de R$ 94.167,70, enquanto a avaliação oficial é de R$ 200.000,00, indicando um desconto considerável. No entanto, o texto da página oficial não contém detalhes descritivos adicionais, pois foi interceptado por uma verificação de segurança CAPTCHA.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança CAPTCHA (Radware Bot Manager), impossibilitando a leitura completa do edital e das condições do imóvel.",
+     "Ausência de informações sobre ocupação, dívidas anteriores e estado de conservação no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa as condições completas do edital após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -139322,7 +139738,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442710988523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não traz descrições detalhadas sobre o imóvel em questão, pois exibe apenas uma tela de verificação de segurança CAPTCHA. Consta nos dados básicos que se trata de uma casa com 1 quarto e 36 m² localizada no bairro Eldorado em Carangola/MG, com preço de venda de R$ 56.249,76 e avaliação de R$ 112.500,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA de segurança",
+     "Ausência de informações detalhadas sobre o estado de conservação",
+     "Falta de dados sobre dívidas e situação jurídica do bem"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a normalização do acesso ao site oficial para verificar todas as condições legais e físicas do imóvel antes de realizar qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -139432,7 +139860,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553480646823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, 52 m² e 1 vaga de garagem localizado no Loteamento Izaltino Silveira da Mata, em Caratinga/MG. O preço anunciado é de R$ 84.000,28, enquanto o valor de avaliação é de R$ 162.000,00, indicando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) e não exibe os detalhes completos do imóvel.",
+     "Ausência de informações sobre a ocupação atual do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa após a liberação do CAPTCHA, devido à falta de dados essenciais no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -139498,7 +139938,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442558488823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página fornecido refere-se apenas a uma página de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não contém detalhes específicos sobre o imóvel além do título. Portanto, não é possível avaliar a oportunidade com base nos dados apresentados.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados descritivos reais sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada agora, pois o texto disponível contém apenas uma barreira de segurança e nenhum dado concreto do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -547271,5 +547722,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-25 16:24"
+ "iaAtualizadoEm": "2026-12-26 15:36"
 }

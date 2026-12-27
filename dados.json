@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26 15:36",
+ "atualizadoEm": "2026-12-27 15:59",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -140015,7 +140015,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441894356023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 99 m² e 1 vaga de garagem localizada em Conceição da Aparecida/MG. O preço anunciado é de R$ 149.596,82, enquanto o valor de avaliação é de R$ 280.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel apresenta um bloqueio de segurança CAPTCHA (Radware Bot Manager), impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações cruciais sobre ocupação e dívidas no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação direta no site da Caixa após a resolução do CAPTCHA para confirmar a situação jurídica e física do imóvel antes de realizar qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -141797,7 +141808,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440661629023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes sobre as características do imóvel, pois exibe apenas uma tela de verificação de segurança CAPTCHA da Caixa. No entanto, o cabeçalho indica uma casa de 2 quartos e 47 m² em Esmeraldas/MG, com preço de R$ 79.223,14 frente a uma avaliação de R$ 160.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA), impedindo a leitura dos detalhes completos do edital.",
+     "Falta de informações sobre a situação de ocupação do imóvel.",
+     "Ausência de dados sobre eventuais dívidas de IPTU ou condomínio."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a acessar o portal oficial da Caixa superando a barreira de segurança para verificar o edital completo antes de ofertar."
+   }
   },
   {
    "cat": "imovel",
@@ -141819,7 +141842,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441474643123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido contém apenas uma mensagem de bloqueio CAPTCHA da Caixa Econômica Federal e não exibe os detalhes do imóvel. Portanto, não é possível extrair informações sobre a casa de 2 quartos em Esmeraldas/MG com base exclusivamente no conteúdo apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados descritivos no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto da página não traz informações detalhadas do imóvel devido a um bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -141841,7 +141875,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441081019423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 72 m² com 1 vaga de garagem, localizado no Vale das Esmeraldas 2 (Melo Viana), em Esmeraldas/MG. O preço de venda é de R$ 73.944,21 frente a uma avaliação de R$ 138.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Informações detalhadas do imóvel bloqueadas por página de CAPTCHA",
+     "Ausência de dados sobre ocupação e dívidas pendentes"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site oficial da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -141863,7 +141908,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441137866023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características, estado de conservação ou condições comerciais do imóvel na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de dados na página e à necessidade de resolver a verificação de segurança da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -142963,7 +143019,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440282304523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 76 m² e 1 vaga de garagem localizada em Espera Feliz/MG. O preço atual é de R$ 38.627,42, com valor de avaliação de R$ 75.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel apresenta um bloqueio de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos.",
+     "Falta de informações detalhadas sobre a situação de ocupação e dívidas pendentes no texto fornecido."
+    ],
+    "veredito": "A oportunidade exige cautela e verificação direta no site da Caixa após a resolução do CAPTCHA, sendo recomendada apenas para investidores dispostos a averiguar eventuais pendências presenciais ou documentais."
+   }
   },
   {
    "cat": "imovel",
@@ -142985,7 +143052,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440561724123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o imóvel, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Com base apenas nas informações fornecidas pelo cabeçalho, trata-se de uma casa com 2 quartos e 64 m² localizada em Formoso (MG), avaliada em R$ 99.000,00 e ofertada por R$ 51.429,64.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de CAPTCHA, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre a situação de ocupação do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação direta no portal da Caixa após a resolução do CAPTCHA, pois os dados textuais disponíveis são insuficientes para uma análise de risco segura."
+   }
   },
   {
    "cat": "imovel",
@@ -143975,7 +144054,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553143058023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 45 m² e 1 vaga de garagem localizada em Iturama/MG, na Pres Vera Lucia Elia. O preço de venda anunciado é de R$ 48.948,58 frente a uma avaliação de R$ 173.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre o estado de conservação",
+     "Ausência de dados sobre ocupação e dívidas pendentes no texto"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com capital à vista dispostos a verificar a situação presencialmente e assumir potenciais riscos judiciais ou possessórios devido à falta de dados no edital."
+   }
   },
   {
    "cat": "imovel",
@@ -143997,7 +144088,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553093917023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não fornece detalhes descritivos sobre o imóvel. As únicas informações disponíveis externamente indicam uma casa de 2 quartos, 47 m², com 1 vaga, localizada em Iturama/MG, avaliada em R$ 145.000,00 e ofertada por R$ 56.712,92.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio CAPTCHA, impedindo a leitura direta dos detalhes do edital.",
+     "Ausência de informações detalhadas sobre ocupação, dívidas de IPTU e condomínio no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação prévia do edital completo no site da Caixa para checar pendências judiciais, ocupação e custos adicionais antes de qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -144019,7 +144121,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442635372323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel além do que foi fornecido no cabeçalho. A falta de acesso ao edital completo impede uma análise aprofundada da oportunidade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de acesso ao edital e regras completas do leilão no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta manual do edital diretamente no site da Caixa, pois a página oficial está bloqueada por verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -144151,7 +144264,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440416840223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece a descrição do imóvel, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Com base apenas nas informações fornecidas, trata-se de um terreno localizado no Centro de Jaboticatubas/MG.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a leitura dos detalhes completos do imóvel.",
+     "Ausência de informações sobre dívidas, ocupação e condições de venda no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o acesso à página oficial está bloqueado por um sistema de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -144173,7 +144297,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440647211723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece a descrição detalhada do terreno localizado em Unidade Tenis, Jaboticatubas/MG. A página exibe apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-bot (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada com segurança devido à ausência de dados no texto fornecido, sendo necessário acessar a página oficial sem bloqueios."
+   }
   },
   {
    "cat": "imovel",
@@ -144195,7 +144330,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440715074123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é um terreno localizado no centro de Jaboticatubas, MG, ofertado pela Caixa Econômica Federal. O preço de venda é de R$ 50.506,10 frente a uma avaliação de R$ 100.000,00, representando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre a situação jurídica e física do terreno no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa os detalhes do edital e eventuais pendências do terreno."
+   }
   },
   {
    "cat": "imovel",
@@ -144217,7 +144363,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440504547923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece a descrição detalhada do terreno localizado na Reserva Real, em Jaboticatubas/MG. A única informação legível refere-se a uma mensagem de verificação de segurança (CAPTCHA) da Caixa Econômica Federal.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) que impede a leitura dos dados completos do imóvel.",
+     "Ausência de informações sobre a situação documental e física do terreno."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falha de acesso à página oficial do imóvel causada por um bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -144569,7 +144726,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155552536840423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto fornecido da página oficial da Caixa contém apenas uma mensagem de bloqueio de segurança (CAPTCHA/Bot Manager) e não apresenta os detalhes descritivos do imóvel. Com base nas informações complementares do prompt, trata-se de um terreno de 289 m² em Juiz de Fora/MG, oferecido por R$ 135.919,75 frente a uma avaliação de R$ 276.740,14.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA) e não exibe os dados completos do edital.",
+     "Ausência de informações detalhadas sobre a situação jurídica, ocupacional e eventuais dívidas do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar o edital completo diretamente no portal oficial da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -144591,7 +144759,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770141821823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página fornecido refere-se apenas a uma página de verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não contém os dados descritivos reais do imóvel. Portanto, não é possível analisar a oportunidade com base estritamente no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel no texto fornecido",
+     "Impossibilidade de verificar o edital e a situação legal"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto da página contém apenas um bloqueio de segurança e nenhuma informação sobre o imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -144613,7 +144793,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551454598723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição física, estado de conservação ou características reais do imóvel.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a verificação dos dados reais do imóvel.",
+     "Ausência de informações sobre dívidas, ocupação e situação jurídica no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada no momento, pois o acesso à página oficial está bloqueado por verificação de segurança, exigindo nova consulta sem a barreira do CAPTCHA."
+   }
   },
   {
    "cat": "imovel",
@@ -144635,7 +144826,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441233994423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 50 metros quadrados localizada em Juiz de Fora, Minas Gerais, com preço de venda de R$ 42.745,35 e valor de avaliação de R$ 82.000,00. A página oficial da Caixa apresenta um bloqueio de segurança do tipo CAPTCHA, impedindo o acesso aos detalhes completos da negociação.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impossibilitando a leitura dos detalhes e edital do imóvel",
+     "Falta de informações cruciais sobre o estado de ocupação e dívidas pendentes"
+    ],
+    "veredito": "Essa oportunidade só faz sentido para investidores com alta tolerância a risco que possam verificar presencialmente a situação jurídica e física do imóvel, visto que a página oficial encontra-se bloqueada."
+   }
   },
   {
    "cat": "imovel",
@@ -144657,7 +144859,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441087221123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição física, estado de conservação ou condições específicas do imóvel além do cabeçalho genérico.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA, impedindo a verificação de editais e regras atualizadas.",
+     "Ausência de dados essenciais sobre a situação jurídica, dívidas pendentes e estado de ocupação."
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada no momento, pois o acesso à página oficial está bloqueado por segurança e faltam dados cruciais."
+   }
   },
   {
    "cat": "imovel",
@@ -144679,7 +144892,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442693058523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança CAPTCHA da Caixa Econômica Federal e não exibe os detalhes do imóvel. Portanto, não é possível avaliar a oportunidade com base estritamente nas informações fornecidas.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Não é possível recomendar a compra ou avaliar o imóvel pois o texto fornecido contém apenas uma tela de CAPTCHA da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -144701,7 +144925,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440157142523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos e 72 m² localizado em Nova Era, Juiz de Fora (MG), com preço de venda de R$ 90.406,08 frente a uma avaliação de R$ 170.000,00. No entanto, a página oficial apresenta apenas um bloqueio de segurança CAPTCHA da Caixa, impossibilitando a leitura dos detalhes da oferta.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência de dados cruciais sobre o edital, estado de conservação e situação jurídica devido à falha de acesso"
+    ],
+    "veredito": "Esta oportunidade exige cautela e aguardar a normalização da página oficial da Caixa para verificar a real situação do imóvel antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -146703,7 +146938,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441731281523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 44 m² e 1 vaga de garagem localizada em Matozinhos/MG (Presidente). O preço de venda anunciado é de R$ 65.270,92 frente a uma avaliação de R$ 135.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA/Bot Manager), impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre a ocupação atual do imóvel.",
+     "Ausência de dados sobre possíveis dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta posterior do edital completo no site da Caixa, sendo recomendada apenas para investidores que consigam verificar a situação jurídica e física do imóvel sem os entraves da página de captura."
+   }
   },
   {
    "cat": "imovel",
@@ -146725,7 +146972,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441693925323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa Econômica Federal, sem exibir a descrição detalhada do imóvel. As únicas informações disponíveis sobre o bem são que se trata de uma casa com 2 quartos, 44 m², 1 vaga em Matozinhos/MG, com preço de R$ 59.146,92 e avaliação de R$ 117.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um CAPTCHA de segurança (Radware Bot Manager)",
+     "Ausência de dados completos sobre o edital e estado do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de segurança na página e à falta de informações cruciais sobre a situação jurídica e física do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -146747,7 +147005,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441470155123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 44 m² e 1 vaga de garagem localizada no Bairro Presidente, em Matozinhos/MG. O preço de venda é de R$ 52.459,26 frente a uma avaliação de R$ 100.000,00. Contudo, o texto oficial da página contém apenas uma mensagem de bloqueio por CAPTCHA de segurança da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Impossibilidade de verificar os detalhes oficiais do edital e condições do imóvel através do texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta direta ao site da Caixa para contornar o bloqueio de segurança e validar todas as informações antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -147033,7 +147302,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855553448622623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto fornecido da página oficial contém apenas uma mensagem de bloqueio CAPTCHA da Caixa Econômica Federal, sem exibir os detalhes descritivos do imóvel além do cabeçalho. Portanto, não é possível avaliar a oportunidade com base estritamente no conteúdo apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada no momento devido à página de CAPTCHA que impede o acesso aos dados reais do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -147429,7 +147709,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441302819523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características do imóvel, além do que consta no cabeçalho fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de CAPTCHA, impedindo a verificação direta dos detalhes e editais do imóvel.",
+     "Ausência de dados sobre a situação jurídica, ocupacional e eventuais dívidas do bem no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de acesso à página oficial, exigindo nova tentativa de consulta ao edital da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -148111,7 +148402,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441363472923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido não contém informações sobre o imóvel, pois apresenta apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível detalhar as características da casa ou avaliar a oportunidade com base estritamente no conteúdo apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de CAPTCHA",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o acesso à página do imóvel foi interrompido por uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -148551,7 +148853,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443073977023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos com 54 m² localizada no Centro de Prata, MG. O preço de venda é de R$ 80.807,60, frente a uma avaliação de R$ 168.000,00, indicando um desconto considerável. No entanto, o texto oficial da página contém apenas um bloqueio de segurança CAPTCHA da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por CAPTCHA, impedindo a verificação de editais e dados atualizados",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel"
+    ],
+    "veredito": "A oportunidade exige cautela e a resolução do CAPTCHA no site oficial da Caixa para confirmar a veracidade e os detalhes do leilão antes de qualquer tomada de decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -148727,7 +149040,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001016239623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio por CAPTCHA da Radware Bot Manager da Caixa Econômica Federal. Não há informações detalhadas sobre a descrição, características ou localização exata do terreno além do cabeçalho genérico.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-robô (CAPTCHA)",
+     "Falta de dados descritivos do imóvel na fonte fornecida"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento porque a página oficial está bloqueada por segurança, exigindo resolução de CAPTCHA para acesso aos dados reais."
+   }
   },
   {
    "cat": "imovel",
@@ -148749,7 +149073,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001019626823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno localizado na Sevilha 2ª Seção, em Ribeirão das Neves/MG, ofertado por R$ 47.001,97 frente a uma avaliação de R$ 110.000,00. Contudo, o texto oficial fornecido contém apenas uma página de verificação de segurança (CAPTCHA) da Caixa, sem detalhes adicionais.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados essenciais sobre a situação jurídica e física do terreno no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o texto da página não fornece informações suficientes além de uma tela de bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -148771,7 +149106,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001015645723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Trata-se de um terreno localizado na Sevilha 2a Seção, em Ribeirão das Neves/MG, ofertado por R$ 45.698,48, valor consideravelmente abaixo da avaliação de R$ 91.839,00. A página oficial da Caixa não apresenta a descrição detalhada do lote devido a um bloqueio de segurança por CAPTCHA. O desconto em relação ao valor de avaliação é o principal atrativo desta oportunidade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio por CAPTCHA, impedindo a leitura dos detalhes completos do imóvel",
+     "Ausência de informações sobre a situação física e jurídica do terreno",
+     "Desconhecimento de eventuais dívidas de IPTU ou ônus incidentes sobre o imóvel"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes dispostos a assumir riscos e investigar pessoalmente a situação do terreno, dado que o texto oficial não fornece detalhes essenciais."
+   }
   },
   {
    "cat": "imovel",
@@ -148793,7 +149140,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001015646523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Trata-se de um terreno localizado na região de Sevilha 2a Seção, em Ribeirão das Neves (MG), ofertado por R$ 42.350,82, valor significativamente abaixo da avaliação de R$ 85.111,31. No entanto, o texto oficial fornecido contém apenas uma página de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal, sem detalhes adicionais sobre o lote.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de segurança CAPTCHA",
+     "Ausência total de informações detalhadas sobre a situação jurídica, física e de dívidas do terreno no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta direta ao site oficial da Caixa para desbloquear as informações completas antes de qualquer tomada de decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -148815,7 +149173,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001015646623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Trata-se de um terreno localizado em Sevilha 2a Seção, em Ribeirão das Neves/MG, ofertado pela Caixa Econômica Federal. O imóvel possui preço de venda de R$ 68.216,54 frente a uma avaliação de R$ 137.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Informações detalhadas bloqueadas por sistema de segurança (CAPTCHA) na página oficial",
+     "Ausência de dados sobre a situação possessória e jurídica do terreno"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com apetite a risco que consigam inspecionar o local e verificar a situação jurídica diretamente com a Caixa antes de dar qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -148837,7 +149206,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001015662223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Trata-se de um terreno localizado no bairro Sevilha 2a Secao, em Ribeirao das Neves/MG, ofertado pela Caixa Econômica Federal. O preço de venda é de R$ 68.686,17 frente a uma avaliação de R$ 137.943,17.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Informações detalhadas do edital não disponíveis no texto da página",
+     "Presença de bloqueio de segurança (CAPTCHA) impedindo o acesso aos dados completos do imóvel"
+    ],
+    "veredito": "A oportunidade exige cautela e verificação direta no site oficial da Caixa após a solução do CAPTCHA, pois o texto fornecido contém apenas dados básicos de preço e localização."
+   }
   },
   {
    "cat": "imovel",
@@ -148859,7 +149239,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001015645823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno localizado na Sevilha 2a Seção, em Ribeirão das Neves/MG. O preço anunciado é de R$ 39.958,92, enquanto o valor de avaliação é de R$ 80.000,00, representando uma aparente oportunidade de desconto. No entanto, o texto da página oficial contém apenas um bloqueio de segurança CAPTCHA.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA, impedindo a verificação de detalhes cruciais.",
+     "Ausência de informações sobre a situação jurídica, dívidas de IPTU ou eventuais ônus do terreno."
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada no momento, pois o acesso aos dados oficiais do imóvel está bloqueado por segurança, exigindo nova consulta assim que a página estiver acessível."
+   }
   },
   {
    "cat": "imovel",
@@ -148881,7 +149272,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001015656723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Trata-se de um terreno localizado em Sevilha 2a Secao, em Ribeirao das Neves/MG, ofertado por R$ 39.958,92 frente a uma avaliação de R$ 80.000,00. No entanto, o texto da página oficial não traz detalhes adicionais sobre as características físicas ou jurídicas do lote devido a um bloqueio de segurança por CAPTCHA.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA), impedindo a leitura completa do edital e das condições do imóvel.",
+     "Ausência de informações detalhadas sobre a situação jurídica, restrições urbanísticas ou dívidas pendentes no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a acessar diretamente o site oficial da Caixa para verificar o edital completo e avaliar eventuais riscos ocultos antes de ofertar."
+   }
   },
   {
    "cat": "imovel",
@@ -148903,7 +149305,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001015656823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno localizado na Sevilha 2a Seção, em Ribeirão das Neves/MG, ofertado por R$ 33.965,09, com valor de avaliação de R$ 68.000,00. Contudo, o texto oficial fornecido contém apenas uma página de bloqueio de segurança (CAPTCHA) da Caixa, o que limita o acesso aos detalhes completos da venda.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA), impedindo a verificação de editais e regras específicas do leilão",
+     "Ausência de informações detalhadas sobre a situação jurídica e física do terreno"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a normalização do acesso ao site da Caixa para checar o edital completo antes de tomar qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -150047,7 +150460,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441595555723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos com 49 m² localizada em Rio Casca, MG, com preço de venda de R$ 64.610,23 e avaliação de R$ 120.000,00. Contudo, a página oficial apresenta apenas uma tela de verificação de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos da venda.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema de segurança CAPTCHA",
+     "Falta de acesso aos detalhes e editais oficiais do imóvel",
+     "Impossibilidade de verificar o estado de ocupação e eventuais dívidas"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada no momento, pois o acesso aos dados oficiais do leilão está bloqueado por uma barreira de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -150443,7 +150868,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001021171823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno localizado em Santa Vitória, MG, com preço de venda de R$ 208.824,95 e avaliação de R$ 380.000,00. O texto da página oficial não contém detalhes descritivos sobre o terreno devido a uma página de verificação de segurança (CAPTCHA).",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio por CAPTCHA, impedindo a leitura dos detalhes completos do edital",
+     "Falta de informações sobre a situação documental e física do terreno"
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação direta no site oficial da Caixa após a resolução do CAPTCHA para confirmar a viabilidade e os custos envolvidos."
+   }
   },
   {
    "cat": "imovel",
@@ -150641,7 +151077,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551557678923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa. Não há informações detalhadas sobre as características do imóvel, além do que consta na breve descrição inicial.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio por CAPTCHA, impedindo a verificação de detalhes e editais",
+     "Falta de informações cruciais sobre o estado de conservação e situação jurídica do imóvel"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à barreira de segurança no site oficial, exigindo acesso posterior para análise adequada."
+   }
   },
   {
    "cat": "imovel",
@@ -547722,5 +548169,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-26 15:36"
+ "iaAtualizadoEm": "2026-12-27 15:59"
 }

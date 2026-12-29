@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-28 19:55",
+ "atualizadoEm": "2026-12-29 17:02",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -151242,7 +151242,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441397479323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Apartamento de 1 quarto e 37 m² localizado no bairro Santa Terezinha, em Sao Joao Nepomuceno/MG. O preço anunciado é de R$ 38.142,81, enquanto o valor de avaliação é de R$ 103.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial contém apenas um bloqueio de segurança CAPTCHA da Caixa, sem dados detalhados do edital",
+     "Informações essenciais sobre ocupação, dívidas e estado de conservação ausentes no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige consulta direta ao edital completo no site da Caixa para verificar a situação jurídica e de ocupação antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -151396,7 +151407,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001000453223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes sobre as características físicas do terreno localizado no Centro de Serrania/MG. O preço anunciado é de R$ 302.243,58, frente a uma avaliação de R$ 600.000,00, indicando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe apenas uma tela de verificação de segurança (CAPTCHA) e não apresenta os dados completos do imóvel",
+     "Ausência de informações sobre a situação jurídica e física do terreno"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa os detalhes completos do edital após a resolução da barreira de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -151968,7 +151990,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000000001755623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do terreno. Portanto, não é possível avaliar as características ou a oportunidade do imóvel com base estritamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois o texto disponível refere-se apenas a um bloqueio de segurança e não à página informativa do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -152144,7 +152177,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144442171233623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página fornecido refere-se apenas a uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não contém detalhes descritivos sobre o imóvel em questão. As informações básicas de tipo, quartos, metragem, localização e preços foram extraídas do cabeçalho da instrução, mas a página oficial não pôde ser acessada para validar detalhes da oportunidade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Impossibilidade de verificar o edital completo e a situação jurídica do imóvel através do link fornecido"
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada no momento, pois o acesso aos dados oficiais do leilão está bloqueado por uma barreira de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -152254,7 +152298,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855552018546623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial da página fornecido contém apenas uma mensagem de bloqueio CAPTCHA de segurança da Caixa Econômica Federal e não apresenta os detalhes descritivos reais do imóvel. Portanto, não é possível avaliar as características ou a oportunidade com base estritamente no texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial exibe um CAPTCHA de segurança bloqueando o acesso direto aos dados.",
+     "Ausência de informações textuais confiáveis sobre o estado do imóvel na fonte fornecida."
+    ],
+    "veredito": "Esta oportunidade não pode ser validada no momento porque o link fornecido retornou uma página de verificação de segurança em vez dos dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -152276,7 +152331,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442595146523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) do Radware Bot Manager e não fornece detalhes sobre o imóvel. Apenas constam os dados básicos de que se trata de uma casa com 2 quartos e 45 m² em Uberaba/MG, com preço de R$ 67.262,90 e avaliação de R$ 131.600,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma barreira de segurança (CAPTCHA)",
+     "Ausência de informações detalhadas sobre o estado e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente com base apenas no texto fornecido, sendo necessário acessar a página completa da Caixa sem bloqueio de CAPTCHA para verificar a viabilidade."
+   }
   },
   {
    "cat": "imovel",
@@ -152298,7 +152364,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771827862723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é um apartamento de 2 quartos, 39 m² e 1 vaga localizado em Vila Arquelau, Uberaba/MG. O preço anunciado é de R$ 96.071,52, enquanto o valor de avaliação é de R$ 187.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial contém um bloqueio de segurança CAPTCHA da Caixa, impedindo a leitura detalhada do edital",
+     "Falta de informações cruciais sobre ocupação e dívidas pendentes"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta prévia do edital completo diretamente no site da Caixa para verificar a situação jurídica e de ocupação do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -152320,7 +152397,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442292063123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno localizado no bairro Alfredo Freire, em Uberaba/MG. O preço ofertado é de R$ 68.071,43, enquanto o valor de avaliação é de R$ 125.000,00, representando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta uma verificação de segurança (CAPTCHA) que impede o acesso aos detalhes completos do edital.",
+     "Ausência de informações detalhadas sobre a situação jurídica, dívidas e estado do terreno no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com apetite a risco que consigam acessar o edital completo diretamente no site da Caixa para verificar eventuais restrições e custos adicionais."
+   }
   },
   {
    "cat": "imovel",
@@ -152342,7 +152430,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440814872423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Não informado",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por CAPTCHA de segurança da Caixa Econômica Federal",
+     "Impossibilidade de ler os detalhes oficiais do imóvel devido a bloqueio de acesso"
+    ],
+    "veredito": "Não é possível avaliar a oportunidade no momento devido ao bloqueio de acesso à página oficial do imóvel por sistema anti-robô."
+   }
   },
   {
    "cat": "imovel",
@@ -155004,7 +155103,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770865830323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não contém informações detalhadas sobre o imóvel, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa. A descrição básica indica um apartamento de 41 m² com 1 vaga no Loteamento Residencial Pequis, em Uberlândia/MG, com preço de R$ 85.511,40 e avaliação de R$ 156.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Falta de dados essenciais sobre o estado do imóvel e dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente com base apenas no texto fornecido, sendo necessário acessar a página oficial sem barreiras de segurança para confirmar as condições reais do leilão."
+   }
   },
   {
    "cat": "imovel",
@@ -157996,7 +158106,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144442083613923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA/Radware Bot Manager) e não apresenta detalhes descritivos sobre o terreno no Jardim Indaia, em Varginha/MG. A única informação disponível na página é o link de acesso e dados de bloqueio de segurança do sistema.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação de segurança (CAPTCHA)",
+     "Ausência total de informações detalhadas sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o acesso à página oficial está bloqueado por um CAPTCHA de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -158678,7 +158799,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441630743523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos e 120 m² localizada em Altamira/PA, ofertada por R$ 125.593,51 frente a uma avaliação de R$ 239.000,00. No entanto, o texto da página oficial contém apenas uma mensagem de bloqueio por CAPTCHA de segurança (Radware Bot Manager), sem detalhar as características físicas ou condições comerciais do bem.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados oficiais detalhados sobre o estado de conservação, ocupação e eventuais dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento, pois o acesso à página oficial da Caixa está bloqueado por verificação de robô."
+   }
   },
   {
    "cat": "imovel",
@@ -158788,7 +158920,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001000763023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto fornecido da página não contém informações detalhadas sobre o imóvel, pois foi interceptado por uma tela de verificação CAPTCHA da Caixa. Apenas constam dados básicos de um terreno na Fazenda São José, em Anajás/PA, com preço de venda de R$ 2.012.942,24 e avaliação de R$ 4.400.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página exibiu um bloqueio de segurança CAPTCHA, impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações sobre a situação documental, física e ocupacional do terreno."
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, sendo necessário acessar a página oficial da Caixa sem bloqueios para verificar o edital completo antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -159536,7 +159679,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441697721023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Imóvel do tipo casa com 2 quartos e 57 m² localizado no Centro de Augusto Corrêa/PA. O preço ofertado é de R$ 47.226,45 frente a uma avaliação de R$ 102.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Texto da página contém bloqueio de CAPTCHA, indicando possível instabilidade no acesso aos dados oficiais",
+     "Falta de informações detalhadas sobre o estado de conservação",
+     "Ausência de dados sobre ocupação e dívidas pendentes"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar presencialmente a situação jurídica e física do imóvel, devido à escassez de dados no edital."
+   }
   },
   {
    "cat": "imovel",
@@ -159580,7 +159735,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855551449330823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Imóvel do tipo casa com 2 quartos e 50 m², localizado em Santa Cruz, Augusto Corrêa/PA. O preço ofertado é de R$ 55.369,88, com valor de avaliação de R$ 107.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial contém um bloqueio de segurança CAPTCHA da Caixa, impedindo a leitura completa dos detalhes do edital.",
+     "Ausência de informações sobre a ocupação atual do imóvel.",
+     "Falta de dados sobre possíveis dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta direta ao site da Caixa após a resolução do CAPTCHA para verificar o edital completo antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -159602,7 +159769,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440940241023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. A base de dados indica que se trata de uma casa com 2 quartos e 75 m² em Augusto Corrêa/PA, avaliada em R$ 90.000,00 e ofertada por R$ 47.213,33.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados textuais oficiais sobre o edital, estado de conservação, ocupação e dívidas no conteúdo fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta direta ao site oficial da Caixa após a resolução do CAPTCHA para confirmar a veracidade e as condições reais do leilão antes de qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -159624,7 +159802,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440781361723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou jurídicas do imóvel na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página de CAPTCHA bloqueando o acesso aos dados oficiais do imóvel",
+     "Ausência de informações sobre estado de ocupação e pendências financeiras"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à ausência de dados no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -159756,7 +159945,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440148143423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 80 m² localizada no bairro Vila Nova, em Aurora do Pará/PA. O preço de venda é R$ 43.303,05, enquanto o valor de avaliação é de R$ 88.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial contém um bloqueio de CAPTCHA de segurança, impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações detalhadas sobre a ocupação e eventuais dívidas do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade pode fazer sentido para investidores com apetite a risco que consigam acessar posteriormente o edital completo da Caixa para verificar a situação jurídica e física do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -159866,7 +160066,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F000001000477123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno localizado na Cabanagem, em Belém/PA, com preço de venda de R$ 170.012,01 e avaliação de R$ 750.000,00. Contudo, o texto oficial da página fornecido contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA",
+     "Falta de informações detalhadas sobre a situação jurídica e física do terreno",
+     "Dados insuficientes para análise de viabilidade devido ao erro de acesso"
+    ],
+    "veredito": "Esta oportunidade não faz sentido no momento atual, pois o acesso aos dados oficiais está bloqueado por uma verificação de segurança, exigindo nova consulta assim que a página estiver disponível."
+   }
   },
   {
    "cat": "imovel",
@@ -159888,7 +160100,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440762781523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre a casa de 8 quartos e 553 m² em Belém/PA além dos dados básicos do cabeçalho. A avaliação do imóvel é de R$ 979.000,00 e o preço anunciado é R$ 358.666,02.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial exibe um bloqueio CAPTCHA, impedindo a leitura dos detalhes da venda.",
+     "Ausência de dados sobre o status de ocupação e dívidas pendentes no texto fornecido."
+    ],
+    "veredito": "A oportunidade exige cautela e uma nova consulta à página oficial para contornar o bloqueio e verificar o edital completo antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -159910,7 +160133,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440032002123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o imóvel, apresentando apenas uma tela de bloqueio de segurança (CAPTCHA). A avaliação do imóvel é de R$ 1.086.000,00 e o preço anunciado é R$ 596.799,75.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA, impedindo a leitura dos detalhes e editais.",
+     "Ausência de informações sobre estado de conservação, ocupação e dívidas."
+    ],
+    "veredito": "A oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de acesso à página oficial do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -160658,7 +160892,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440956419323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 70 m² e 1 vaga situada em Breu Branco/PA, bairro Continental. O preço anunciado é de R$ 101.978,24, frente a uma avaliação de R$ 188.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "Texto da página indisponível por bloqueio de CAPTCHA da Caixa",
+     "Falta de informações cruciais como ocupação e dívidas"
+    ],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -160746,7 +160991,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440646624723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. Portanto, não é possível avaliar as características físicas ou a oportunidade comercial com base exclusivamente no conteúdo apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de dados descritivos reais do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento, pois a página de acesso exige verificação humana e não exibe os dados do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -161098,7 +161354,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440526029923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o terreno localizado na Vila Kennedy, em Capitão Poço/PA. A página exibe apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Presença de bloqueio CAPTCHA impedindo o acesso aos dados oficiais do imóvel",
+     "Falta de informações detalhadas sobre a situação física e jurídica do terreno"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à indisponibilidade de dados na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -161120,7 +161387,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440530780523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não fornece detalhes descritivos sobre o imóvel. Apenas constam o tipo (terreno), localização em Vila Kennedy, Capitao Poco/PA, e os valores de preço e avaliação.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança CAPTCHA",
+     "Ausência completa de informações detalhadas sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à falta de dados descritivos na página."
+   }
   },
   {
    "cat": "imovel",
@@ -161142,7 +161420,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440525507423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o terreno localizado na Vila Kennedy, em Capitão Poço/PA, pois a requisição foi bloqueada por uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal. O imóvel possui preço de venda de R$ 211.570,50 frente a uma avaliação de R$ 480.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de informações detalhadas sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento, pois o acesso aos dados oficiais do leilão foi bloqueado por uma barreira de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -161164,7 +161453,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440526122823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno localizado na Vila Kennedy, em Capitão Poço/PA, ofertado por R$ 211.570,50 frente a uma avaliação de R$ 480.000,00. Contudo, o texto da página oficial não fornece detalhes descritivos sobre o lote, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por uma verificação de segurança (CAPTCHA), impedindo a leitura dos dados completos.",
+     "Ausência de informações detalhadas sobre a situação jurídica, física e de dívidas do terreno no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e a consulta posterior da página desbloqueada para verificar a viabilidade e a regularidade do terreno antes de qualquer lance."
+   }
   },
   {
    "cat": "imovel",
@@ -161472,7 +161772,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155553084183023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial da página do imóvel contém apenas uma mensagem de bloqueio CAPTCHA de segurança da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou condições da casa em Curuçá/PA além do preço básico.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados descritivos reais sobre o estado do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de dados e ao bloqueio de acesso na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -161494,7 +161805,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440277302123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não fornece os detalhes descritivos do imóvel. Portanto, não é possível avaliar as características ou a oportunidade com base estritamente no conteúdo apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por CAPTCHA, impedindo a leitura dos dados reais do imóvel.",
+     "Ausência total de informações sobre a situação jurídica, ocupacional e física do bem no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade não faz sentido ser avaliada agora, pois o acesso à página oficial está bloqueado por segurança e faltam dados essenciais."
+   }
   },
   {
    "cat": "imovel",
@@ -161670,7 +161992,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440676762023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa não contém informações detalhadas sobre o imóvel, pois foi interceptado por uma página de verificação de segurança CAPTCHA (Radware Bot Manager). Com base apenas nos dados fornecidos na introdução do prompt, trata-se de uma casa com 2 quartos e 73 m² localizada no Distrito Novo Horizonte, em Ipixuna do Pará/PA. O preço de venda é de R$ 29.629,37, frente a uma avaliação de R$ 104.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por CAPTCHA, impedindo a leitura dos termos e condições reais.",
+     "Falta de informações sobre a situação de ocupação e estado de conservação do imóvel."
+    ],
+    "veredito": "Essa oportunidade só faz sentido após a verificação direta no site oficial da Caixa para confirmar a regularidade do edital e a situação jurídica do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -161692,7 +162025,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440694875623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma tela de bloqueio de segurança do Captcha da Caixa Econômica Federal. Portanto, não é possível extrair detalhes sobre o imóvel de 2 quartos em Ipixuna do Pará a partir do texto fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de segurança Captcha",
+     "Ausência de dados descritivos reais no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente sem acessar o conteúdo real da página do imóvel, sendo necessário contornar a verificação de segurança da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -161714,7 +162058,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442822769523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página do imóvel contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não há dados descritivos sobre o estado do imóvel, exceto pelas informações básicas fornecidas no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA",
+     "Ausência de informações detalhadas sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada adequadamente no momento, pois o acesso aos detalhes do leilão foi bloqueado por uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -161780,7 +162135,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144440292382323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um terreno localizado em Itaituba/PA, na região de Piracana. É oferecido por um preço de leilão de R$ 67.900,00, com valor de avaliação estimado em R$ 679.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma barreira de segurança (CAPTCHA) que impediu o acesso aos detalhes completos do edital",
+     "Falta de informações detalhadas sobre a situação jurídica e física do terreno"
+    ],
+    "veredito": "A oportunidade exige cautela e a consulta prévia do edital completo diretamente no site oficial da Caixa para verificar eventuais restrições, pois a página atual contém apenas um bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -161802,7 +162168,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441956229223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não traz detalhes sobre a descrição interna ou o estado do imóvel, apresentando apenas uma tela de bloqueio CAPTCHA da Caixa. A propriedade é anunciada por R$ 499.622,88, frente a uma avaliação de R$ 1.091.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Acesso à página bloqueado por CAPTCHA da Caixa",
+     "Ausência de dados descritivos sobre o estado físico e jurídico do imóvel no texto"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento devido à falta de dados acessíveis na página."
+   }
   },
   {
    "cat": "imovel",
@@ -161824,7 +162201,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F144441923712023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 121 m² localizada em Campo Belo, Itaituba/PA, avaliada em R$ 398.000,00 e com preço de leilão de R$ 182.263,89. Contudo, a página oficial apresenta apenas uma mensagem de bloqueio CAPTCHA, impedindo o acesso aos detalhes completos da venda.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Impossibilidade de verificar o edital completo e as condições reais do bem"
+    ],
+    "veredito": "Esta oportunidade não faz sentido no momento atual devido à impossibilidade de acessar as informações oficiais e o edital do imóvel na página da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -161912,7 +162300,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441263256023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido não contém informações sobre as características do imóvel, apresentando apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não é possível detalhar a oportunidade com base exclusivamente no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de dados no texto da página, que exibe apenas uma verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -161934,7 +162333,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441727363123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Imóvel do tipo casa com 2 quartos, 70 m² e 1 vaga de garagem localizado no Bairro Santa Rita em Jacundá/PA. O preço de venda é R$ 94.077,48 frente a uma avaliação de R$ 175.000,00, representando um desconto expressivo. No entanto, o texto da página oficial contém apenas uma mensagem de bloqueio por CAPTCHA de segurança.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de detalhes sobre estado de conservação e ocupação",
+     "Falta de informações sobre dívidas de IPTU e condomínio"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a aguardar a liberação do acesso ao site da Caixa para verificar os editais completos e confirmar a viabilidade da compra."
+   }
   },
   {
    "cat": "imovel",
@@ -161956,7 +162367,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440841293423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece detalhes descritivos sobre o imóvel, apresentando apenas uma tela de bloqueio de segurança CAPTCHA da Caixa. Consta que se trata de uma casa com 2 quartos e 66 m² em Mãe do Rio/PA, com preço de R$ 45.795,48 e avaliação de R$ 137.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA), impedindo a leitura dos dados completos do edital.",
+     "Falta de informações sobre a situação de ocupação do imóvel.",
+     "Ausência de detalhes sobre débitos pendentes de IPTU, condomínio ou outras custas."
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação direta no site oficial da Caixa após a liberação do acesso, pois os dados textuais disponíveis são insuficientes para uma análise segura."
+   }
   },
   {
    "cat": "imovel",
@@ -161978,7 +162401,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441390185923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial fornecido não contém informações detalhadas sobre o imóvel, pois foi bloqueado por uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Apenas os dados básicos de tipo, quartos, metragem, localização e preço constam no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Falta de acesso ao edital completo e regras do leilão",
+     "Ausência de informações sobre a situação física e jurídica do imóvel"
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada no momento, pois o acesso aos dados oficiais foi bloqueado por segurança, exigindo uma nova consulta diretamente no site da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -162000,7 +162435,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440869442523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto fornecido da página oficial não contém os detalhes descritivos do imóvel, pois exibe apenas uma página de verificação de segurança CAPTCHA da Caixa. Consta na chamada que se trata de uma casa com 2 quartos e 66 m² em Mãe do Rio/PA, avaliada em R$ 127.000,0 com preço de R$ 64.182,23.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema de segurança CAPTCHA",
+     "Ausência de dados essenciais no texto da página",
+     "Possíveis custos adicionais não descritos"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à falta de dados e ao bloqueio por CAPTCHA na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -548169,5 +548616,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-28 19:55"
+ "iaAtualizadoEm": "2026-12-29 17:02"
 }

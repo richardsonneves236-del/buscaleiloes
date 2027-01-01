@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31 17:03",
+ "atualizadoEm": "2027-01-01 17:14",
  "totalLotes": 23861,
  "fontes": [
   "Caixa"
@@ -163879,7 +163879,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440538768823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou comerciais do imóvel além do que foi fornecido no cabeçalho.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados oficiais detalhados sobre o estado e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta à página oficial após a resolução do bloqueio CAPTCHA para confirmar todas as informações antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -164077,7 +164088,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770204636523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, com 54 m² e 1 vaga de garagem, localizada em Ponto Certo, São Domingos do Capim/PA. O preço ofertado é de R$ 47.847,55, sendo que a avaliação original é de R$ 87.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta uma barreira de segurança (CAPTCHA) que impediu o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre o estado de ocupação e eventuais dívidas pendentes no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar manualmente o edital completo no site da Caixa, devido à falta de dados detalhados no texto."
+   }
   },
   {
    "cat": "imovel",
@@ -164275,7 +164297,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441441753523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 51 m² de área e 1 vaga de garagem, localizada na região de Quatro Bocas em Tomé-Açu/PA. O preço anunciado é de R$ 77.354,29, frente a uma avaliação de R$ 151.000,0.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança CAPTCHA",
+     "Falta de informações detalhadas sobre a ocupação e dívidas no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade pode fazer sentido para investidores com apetite a risco dispostos a verificar a situação jurídica e física diretamente com a Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -165091,7 +165124,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440618364423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 60 m² e 1 vaga de garagem, localizada no loteamento Sonho Verde, em Bayeux/PB. O preço anunciado é de R$ 42.896,00, enquanto o valor de avaliação é de R$ 109.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança por CAPTCHA (Radware Bot Manager)",
+     "Falta de informações detalhadas sobre a situação jurídica e física do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores dispostos a verificar diretamente no site da Caixa a situação legal e de ocupação do bem devido à restrição de acesso na página."
+   }
   },
   {
    "cat": "imovel",
@@ -165311,7 +165355,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440430870923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 47 m² de área e 1 vaga de garagem, localizada no bairro Comercial Norte, em Bayeux/PB. O preço de venda anunciado é de R$ 39.754,46, frente a uma avaliação de R$ 95.990,00, indicando um potencial desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de CAPTCHA de segurança, impedindo a leitura completa dos detalhes do leilão",
+     "Ausência de informações sobre a situação de ocupação do imóvel",
+     "Falta de dados sobre possíveis débitos de IPTU, condomínio ou outras pendências"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores experientes que consigam acessar diretamente o portal da Caixa e verificar a totalidade do edital e a regularidade jurídica do bem."
+   }
   },
   {
    "cat": "imovel",
@@ -165333,7 +165389,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440425797723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas, estado de conservação ou situação legal do imóvel na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema de segurança (CAPTCHA)",
+     "Falta de dados essenciais sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança neste momento, pois a página oficial apresenta apenas uma verificação de robô em vez dos dados do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -165355,7 +165422,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F855550951056923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, com 54 m² e 1 vaga de garagem, localizada na Comercial Norte em Bayeux/PB. O preço ofertado é de R$ 56.775,34 frente a uma avaliação de R$ 137.000,00, representando um desconto expressivo. No entanto, o texto oficial da página contém apenas um bloqueio de segurança (CAPTCHA) e não fornece detalhes adicionais sobre o estado do bem.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA/Bot Manager), impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações sobre a ocupação atual do imóvel.",
+     "Ausência de dados sobre possíveis débitos de IPTU, condomínio ou outras pendências legais."
+    ],
+    "veredito": "Essa oportunidade faz sentido apenas para investidores com alta tolerância a riscos e capacidade de realizar uma pesquisa presencial e jurídica profunda, visto que os dados detalhados online estão bloqueados."
+   }
   },
   {
    "cat": "imovel",
@@ -165377,7 +165456,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440616148923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 52 m² e 1 vaga de garagem situada em Comercial Norte, Bayeux/PB, com preço listado em R$ 41.992,21 e avaliação de R$ 97.000,00. No entanto, o texto fornecido da página oficial refere-se apenas a uma verificação de segurança (CAPTCHA) da Caixa Econômica Federal e não contém detalhes adicionais sobre as características da propriedade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) impedindo o acesso aos dados completos do imóvel",
+     "Ausência de informações sobre a situação de ocupação e pendências financeiras no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta direta ao site da Caixa após a resolução do CAPTCHA, pois os dados atuais são insuficientes para uma análise segura."
+   }
   },
   {
    "cat": "imovel",
@@ -165399,7 +165489,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440133048723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 47 m² e 1 vaga de garagem localizada no Centro de Bayeux/PB, com preço de R$ 38.156,36 e avaliação de R$ 81.000,00. No entanto, o texto da página oficial contém apenas uma tela de verificação de segurança (CAPTCHA) e não detalha as características da propriedade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) impedindo o acesso aos detalhes completos do imóvel",
+     "Ausência de informações sobre o estado de ocupação e eventuais dívidas"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada com segurança no momento devido ao bloqueio de acesso na página oficial da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -165421,7 +165522,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440240087023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial da página da Caixa não contém os detalhes descritivos do imóvel, pois exibe apenas uma página de verificação de segurança (CAPTCHA/Bot Manager). A avaliação e o preço exibidos externamente indicam um desconto expressivo, mas a análise técnica fica comprometida pela falta de dados no link.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por sistema anti-bot da Caixa",
+     "Ausência de dados oficiais sobre o estado de conservação e ocupação",
+     "Possíveis dívidas de IPTU e condomínio não verificadas"
+    ],
+    "veredito": "Esta oportunidade só faz sentido para investidores com paciência para aguardar a liberação do acesso ao sistema da Caixa, visto que a página atual impede a verificação dos dados essenciais do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -165443,7 +165556,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440666637823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página da Caixa refere-se apenas a uma tela de bloqueio de segurança (CAPTCHA) e não contém os detalhes descritivos do imóvel mencionado. Portanto, não é possível avaliar as características físicas ou a oportunidade comercial com base exclusivamente no texto apresentado.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial da Caixa está bloqueada por sistema anti-robô (CAPTCHA)",
+     "Ausência de dados reais sobre o imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido ao bloqueio de acesso à página oficial do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -165465,7 +165589,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441393747023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 72 m² e 1 vaga de garagem, localizada no bairro Comercial Norte, em Bayeux/PB. O preço de venda anunciado é de R$ 67.456,34, enquanto o valor de avaliação é de R$ 137.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta uma verificação de segurança (CAPTCHA/Radware Bot Manager), o que impede o acesso aos detalhes completos do edital no momento."
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores que consigam acessar o edital completo da Caixa para verificar eventuais dívidas e a situação de ocupação do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -165487,7 +165621,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441703412223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto fornecido da página oficial não contém informações detalhadas sobre o imóvel além de sua identificação básica, pois foi bloqueado por uma página de verificação de segurança CAPTCHA da Caixa. Trata-se de uma tentativa de acesso automatizada que impediu a leitura dos dados completos da oportunidade.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de CAPTCHA, impedindo a verificação de dados cruciais.",
+     "Ausência de informações sobre ocupação, dívidas e edital do leilão no texto fornecido."
+    ],
+    "veredito": "Não informado"
+   }
   },
   {
    "cat": "imovel",
@@ -165509,7 +165654,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878771013858323.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é um apartamento de 2 quartos, 53 m² e 1 vaga de garagem localizado na Comercial Norte, Bayeux/PB, ofertado por R$ 70.402,24, com valor de avaliação de R$ 140.000,00. Contudo, o texto oficial da página fornecido contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há dados detalhados sobre as condições físicas ou jurídicas do bem.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados textuais sobre o status de ocupação",
+     "Falta de informações sobre débitos de IPTU, condomínio ou outras pendências"
+    ],
+    "veredito": "Esta oportunidade não faz sentido no momento, pois a página oficial apresenta um bloqueio de segurança que impede a análise completa dos dados essenciais do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -165531,7 +165688,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440864662523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 54 m² e 1 vaga de garagem localizada na região de Aeroporto, em Bayeux/PB. O preço de venda é de R$ 54.416,64, enquanto o valor de avaliação é de R$ 108.000,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos do edital",
+     "Possibilidade de o imóvel estar ocupado",
+     "Possíveis débitos pendentes de IPTU e condomínio não informados no texto"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar os detalhes diretamente no portal oficial da Caixa após a liberação do CAPTCHA, devido ao alto desconto em relação ao valor de avaliação."
+   }
   },
   {
    "cat": "imovel",
@@ -165553,7 +165722,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440454761423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 47 m² de área e 1 vaga de garagem, localizada na Comercial Norte, em Bayeux/PB. O preço de venda é R$ 53.912,78, enquanto o valor de avaliação é de R$ 107.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma tela de bloqueio por CAPTCHA (Radware Bot Manager), impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre a situação de ocupação do imóvel.",
+     "Falta de dados sobre possíveis débitos de IPTU, condomínio ou outras pendências legais."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com alta tolerância a riscos que possam verificar presencialmente a situação jurídica e física do imóvel, já que os dados detalhados não estão disponíveis na página."
+   }
   },
   {
    "cat": "imovel",
@@ -165575,7 +165756,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442552499023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto fornecido da página oficial não contém detalhes descritivos sobre o imóvel, apresentando apenas uma tela de bloqueio de segurança (CAPTCHA) da Caixa. Apenas constam dados básicos externos como o preço de leilão de R$ 53.408,92 e avaliação de R$ 106.000,00 para uma casa de 2 quartos em Bayeux/PB.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA",
+     "Falta de acesso direto aos detalhes do edital pelo texto fornecido",
+     "Informações de ocupação e dívidas ausentes no texto da página"
+    ],
+    "veredito": "Esta oportunidade exige cautela e a verificação manual diretamente no site da Caixa, pois a página fornecida bloqueou o acesso aos detalhes do edital."
+   }
   },
   {
    "cat": "imovel",
@@ -165597,7 +165790,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440537198623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto oficial fornecido da página do imóvel contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Portanto, não há dados descritivos adicionais sobre a casa de 2 quartos e 46 m² em Bayeux/PB além do preço de leilão.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio CAPTCHA, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre estado de conservação e situação jurídica do imóvel no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta direta ao site da Caixa para acessar o edital completo e verificar possíveis débitos e restrições antes de qualquer decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -165619,7 +165823,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441478954823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "Casa com 2 quartos, 47 m² e 1 vaga de garagem localizada em Comercial Norte, Bayeux/PB. O imóvel possui preço de venda de R$ 44.533,17 frente a uma avaliação de R$ 87.914,14, representando um desconto significativo. No entanto, o texto oficial da página contém apenas um bloqueio de segurança (CAPTCHA).",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) e não exibe os detalhes completos do imóvel",
+     "Ausência de informações sobre a ocupação atual do imóvel",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa após a resolução do CAPTCHA, devido ao alto desconto em relação ao valor de avaliação."
+   }
   },
   {
    "cat": "imovel",
@@ -165641,7 +165857,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440240094223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 47 m² e 1 vaga de garagem localizada na Comercial Norte, em Bayeux/PB, com preço de venda de R$ 36.909,42 e avaliação de R$ 72.000,00. No entanto, o texto fornecido da página oficial contém apenas um bloqueio de segurança (CAPTCHA) da Caixa, sem detalhes adicionais sobre as características reais ou estado de conservação do bem.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA), impedindo o acesso aos detalhes completos do imóvel.",
+     "Ausência de informações sobre a situação de ocupação e eventuais dívidas de IPTU ou condomínio no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade exige cautela e verificação direta no site da Caixa após a resolução do CAPTCHA, pois os dados textuais disponíveis no momento são insuficientes para uma análise segura."
+   }
   },
   {
    "cat": "imovel",
@@ -165663,7 +165890,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440448198223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não contém informações sobre as características do imóvel, pois exibe apenas uma página de verificação de segurança CAPTCHA da Caixa. A análise detalhada fica comprometida pela falta de dados descritivos no conteúdo fornecido.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página bloqueada por CAPTCHA impedindo o acesso aos dados oficiais do imóvel",
+     "Falta de informações sobre situação de ocupação e dívidas pendentes"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada adequadamente no momento devido à ausência de dados no texto fornecido."
+   }
   },
   {
    "cat": "imovel",
@@ -165685,7 +165923,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440303162223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou o estado do imóvel além do cabeçalho genérico fornecido no prompt.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial está bloqueada por um sistema de verificação CAPTCHA",
+     "Ausência de dados concretos sobre o estado de ocupação e dívidas do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta direta ao site da Caixa para contornar o bloqueio CAPTCHA antes de tomar qualquer decisão de compra."
+   }
   },
   {
    "cat": "imovel",
@@ -165707,7 +165956,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440797731823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 47 m² de área e 1 vaga de garagem, localizada no loteamento Colina Verde, em Bayeux/PB. O preço ofertado é de R$ 58.813,71, enquanto o valor de avaliação é de R$ 114.000,00, representando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial contém um bloqueio de segurança CAPTCHA da Caixa, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre a situação de ocupação do imóvel.",
+     "Falta de dados sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade exige cautela e só faz sentido após a liberação do acesso ao site da Caixa para conferir o edital completo e verificar a real situação jurídica e física do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -165729,7 +165990,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441621442923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 47 m² e 1 vaga de garagem, localizada em Comercial Norte, Bayeux/PB. O preço ofertado é de R$ 56.197,84, enquanto o valor de avaliação é de R$ 108.600,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos do edital.",
+     "Falta de informações cruciais sobre ocupação, dívidas de IPTU/condomínio e estado de conservação no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa os detalhes do edital e eventuais custos ocultos, devido à falta de informações no texto atual."
+   }
   },
   {
    "cat": "imovel",
@@ -165751,7 +166023,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844441564987123.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa de 2 quartos, 53 m² e 1 vaga de garagem localizada no Centro de Bayeux/PB. O preço de venda é de R$ 60.172,93, enquanto o valor de avaliação é de R$ 115.897,22, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial contém um bloqueio de segurança CAPTCHA da Caixa, impedindo o acesso aos detalhes completos do edital.",
+     "Ausência de informações sobre ocupação e dívidas no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido para investidores com capital à vista que possam verificar manualmente a situação legal e física do imóvel diretamente com a Caixa, devido à falta de dados no texto."
+   }
   },
   {
    "cat": "imovel",
@@ -165773,7 +166056,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440597280723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel ofertado é uma casa com 2 quartos, 47 m² de área e 1 vaga de garagem, localizada no bairro Imaculada, em Bayeux/PB. O preço de venda é de R$ 47.413,36, enquanto o valor de avaliação é de R$ 91.000,00, representando uma oportunidade abaixo da avaliação oficial.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta uma barreira de segurança (CAPTCHA) que impede o acesso direto aos detalhes completos do edital.",
+     "Ausência de informações sobre a situação de ocupação e eventuais dívidas de IPTU ou condomínio no texto fornecido."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar os detalhes diretamente no portal da Caixa após a resolução do CAPTCHA, devido ao desconto em relação à avaliação."
+   }
   },
   {
    "cat": "imovel",
@@ -165795,7 +166089,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440777018723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 47 m² e 1 vaga de garagem, localizada no bairro Imaculada, em Bayeux/PB. O preço anunciado é de R$ 48.976,44 frente a uma avaliação de R$ 94.000,00, representando um desconto significativo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança CAPTCHA da Caixa",
+     "Falta de informações detalhadas sobre a ocupação e estado de conservação no texto fornecido"
+    ],
+    "veredito": "A oportunidade faz sentido para investidores com apetite a risco que consigam acessar os detalhes completos do edital diretamente no site da Caixa após a verificação de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -165817,7 +166122,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440797835723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel ofertado é uma casa com 2 quartos, 47 m² e 1 vaga de garagem, localizada no bairro Imaculada, em Bayeux/PB, com preço de R$ 46.892,34 frente a uma avaliação de R$ 90.000,00. Contudo, o texto da página oficial não traz detalhes descritivos da oportunidade, pois foi interceptado por uma tela de verificação de segurança CAPTCHA da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por uma verificação de segurança (CAPTCHA)",
+     "Ausência de dados cruciais sobre o estado de conservação e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não deve ser avaliada sem antes acessar a página oficial sem bloqueios para confirmar todas as condições de venda e a real situação do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -165839,7 +166155,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440734969423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página fornecido contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel. A única informação disponível refere-se a uma casa de 3 quartos, 69 m², com 1 vaga, localizada em Comercial Norte, Bayeux/PB, ofertada por R$ 66.732,26 com avaliação de R$ 128.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um sistema de verificação CAPTCHA, impedindo a leitura dos detalhes e editais.",
+     "Falta de informações cruciais sobre a situação jurídica e de ocupação do imóvel."
+    ],
+    "veredito": "Essa oportunidade exige cautela e a consulta posterior do edital completo na página oficial da Caixa, após a resolução do bloqueio de segurança, para validar as condições reais de compra."
+   }
   },
   {
    "cat": "imovel",
@@ -165861,7 +166188,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440756106523.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio de segurança (CAPTCHA) da Caixa Econômica Federal. Não há informações detalhadas sobre as características físicas ou jurídicas do imóvel na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial exibe um bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados detalhados do edital no texto fornecido"
+    ],
+    "veredito": "A oportunidade não pode ser avaliada adequadamente no momento devido ao bloqueio de acesso na página oficial."
+   }
   },
   {
    "cat": "imovel",
@@ -165883,7 +166221,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442652475723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 56 m² e 1 vaga de garagem localizada no Jardim Aeroporto, em Bayeux/PB. O preço ofertado é de R$ 55.589,27, enquanto a avaliação é de R$ 105.169,34.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Informações detalhadas bloqueadas por CAPTCHA na página oficial",
+     "Situação de ocupação desconhecida",
+     "Possíveis débitos pendentes não informados no texto"
+    ],
+    "veredito": "A oportunidade exige cautela e verificação direta no site da Caixa, pois o texto disponível contém apenas bloqueio de segurança e faltam dados essenciais sobre a situação jurídica e física do imóvel."
+   }
   },
   {
    "cat": "imovel",
@@ -165905,7 +166255,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844443278435823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 54 m², 2 quartos e 1 vaga de garagem, localizada na Comercial Norte, em Bayeux/PB. O preço de leilão é R$ 79.441,16, frente a uma avaliação de R$ 149.660,10, representando um desconto expressivo. No entanto, o texto da página oficial contém apenas uma mensagem de bloqueio por CAPTCHA da segurança da Caixa.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial do imóvel está bloqueada por um CAPTCHA de segurança",
+     "Ausência de dados cruciais como situação de ocupação, dívidas e condições de venda no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e depende de nova consulta à página oficial para desbloqueio e verificação completa do edital antes de qualquer tomada de decisão."
+   }
   },
   {
    "cat": "imovel",
@@ -165927,7 +166288,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442952667023.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial não fornece os detalhes descritivos do imóvel, pois exibe apenas uma tela de verificação de segurança (CAPTCHA) da Caixa Econômica Federal. Com base apenas nas informações fornecidas pelo prompt, trata-se de uma casa com 3 quartos e 72 m² localizada em Bayeux/PB, avaliada em R$ 161.000,00 e ofertada por R$ 85.866,95.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA), impedindo a leitura direta dos detalhes da venda.",
+     "Ausência de dados sobre a situação de ocupação do imóvel.",
+     "Falta de informações sobre eventuais dívidas de IPTU, condomínio ou ônus."
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar o edital completo no site oficial da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -165949,7 +166322,17 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440755983423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos, 47 m² e 1 vaga de garagem localizada em Imaculada, Bayeux/PB. O preço anunciado é de R$ 68.050,10, com avaliação de R$ 127.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado (aceita financiamento/FGTS?)",
+    "riscos": [
+     "A página oficial apresenta uma verificação de segurança (CAPTCHA/bot), impedindo o acesso aos detalhes completos do edital."
+    ],
+    "veredito": "Essa oportunidade faz sentido para investidores ou compradores dispostos a verificar os detalhes diretamente no portal da Caixa após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -166191,7 +166574,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440728932223.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 90 m² e 1 vaga de garagem localizada no Centro de Bom Sucesso/PB. O preço de venda é R$ 42.039,02, frente a uma avaliação de R$ 100.000,00, representando um desconto expressivo. No entanto, o texto fornecido contém apenas dados de bloqueio de segurança (CAPTCHA), sem informações detalhadas sobre a situação do imóvel.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Falta de informações detalhadas sobre a situação física e jurídica devido ao bloqueio da página por CAPTCHA",
+     "Possíveis dívidas de IPTU e condomínio não informadas",
+     "Status de ocupação desconhecido"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar presencialmente e aprofundar a pesquisa jurídica, visto que a página oficial apresentou bloqueio de segurança e faltam dados essenciais."
+   }
   },
   {
    "cat": "imovel",
@@ -166213,7 +166608,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844440483819823.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa de 2 quartos com 79 m², localizada no centro de Bom Sucesso/PB. O preço ofertado é de R$ 56.739,79, enquanto a avaliação é de R$ 113.122,35, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "Página oficial bloqueada por sistema de segurança (CAPTCHA)",
+     "Ausência de detalhes sobre estado de conservação",
+     "Falta de informações sobre dívidas e ocupação"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores com alta tolerância a risco e capital à vista, pois o acesso aos dados oficiais do leilão foi bloqueado pelo sistema de segurança da Caixa."
+   }
   },
   {
    "cat": "imovel",
@@ -166235,7 +166642,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F155551855505923.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O texto da página oficial contém apenas uma mensagem de bloqueio por segurança (CAPTCHA) da Caixa Econômica Federal e não apresenta os detalhes descritivos do imóvel além do título. Portanto, não é possível avaliar a oportunidade com base exclusivamente na página fornecida.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta bloqueio de segurança (CAPTCHA)",
+     "Ausência de dados descritivos no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade não pode ser avaliada no momento devido à falta de informações acessíveis no texto da página."
+   }
   },
   {
    "cat": "imovel",
@@ -166279,7 +166697,19 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F844442450938623.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel em questão é uma casa com 2 quartos, 60 m² e 1 vaga de garagem, localizada no Centro de Caaporã, PB. O preço de venda é de R$ 68.817,64 frente a uma avaliação de R$ 132.000,00.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) da Caixa, impedindo o acesso aos detalhes completos do edital",
+     "Falta de informações sobre a ocupação atual do imóvel",
+     "Ausência de dados sobre eventuais dívidas de IPTU ou condomínio"
+    ],
+    "veredito": "Esta oportunidade faz sentido apenas para investidores dispostos a verificar diretamente no site da Caixa após a resolução do bloqueio de segurança e a consulta completa do edital."
+   }
   },
   {
    "cat": "imovel",
@@ -166323,7 +166753,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770543542723.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos, 50 m² e 1 vaga de garagem localizada em Campina Grande/PB. O preço de leilão é R$ 25.065,77 frente a uma avaliação de R$ 95.400,00, representando um desconto expressivo.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança (CAPTCHA) e não exibe os detalhes completos do imóvel.",
+     "Ausência de informações sobre a ocupação atual e eventuais dívidas de IPTU ou condomínio no texto fornecido."
+    ],
+    "veredito": "Essa oportunidade faz sentido apenas para investidores experientes dispostos a verificar diretamente no site da Caixa a situação jurídica e física do bem após a resolução do bloqueio de segurança."
+   }
   },
   {
    "cat": "imovel",
@@ -166345,7 +166786,18 @@
     "https://venda-imoveis.caixa.gov.br/fotos/F878770749311423.jpg"
    ],
    "real": true,
-   "coletadoEm": "2026-08-10"
+   "coletadoEm": "2026-08-10",
+   "ia": {
+    "resumo": "O imóvel é uma casa com 2 quartos e 50 m² localizada em Campina Grande, PB. O preço de venda é de R$ 38.855,28 frente a uma avaliação de R$ 115.000,0, indicando um alto potencial de desconto, porém o texto oficial da página contém apenas um bloqueio de segurança CAPTCHA.",
+    "ocupacao": "Não informado",
+    "dividas": "Não informado",
+    "financiamento": "Não informado",
+    "riscos": [
+     "A página oficial apresenta um bloqueio de segurança CAPTCHA (Radware Bot Manager)",
+     "Ausência de detalhes adicionais sobre o estado de conservação e situação jurídica do imóvel no texto fornecido"
+    ],
+    "veredito": "Esta oportunidade exige cautela e uma nova consulta direta ao site da Caixa para contornar o bloqueio CAPTCHA e verificar a viabilidade da compra."
+   }
   },
   {
    "cat": "imovel",
@@ -549016,5 +549468,5 @@
    "coletadoEm": "2026-08-10"
   }
  ],
- "iaAtualizadoEm": "2026-12-31 17:03"
+ "iaAtualizadoEm": "2027-01-01 17:14"
 }
